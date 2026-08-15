@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Jupyter / local tooling
+.ipynb_checkpoints/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build and generated files
+build/
+Debug/
+Release/
+*.o
+*.elf
+*.map
+*.list
+
+# STM32CubeIDE / CubeMX generated workspace metadata
+.metadata/
+.settings/
+.project
+.cproject
+.mxproject
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+
+# Local experiment outputs that should remain outside the repository unless explicitly selected
+FINAL_RUN_RESULT/
+workspace/
+
+# Large datasets should not be committed by default
+datasets/
+*.zip
+*.tar
+*.tar.gz
