@@ -1,0 +1,31 @@
+STM32Cube.AI Analyze Result
+
+Board:
+NUCLEO-F401RE
+
+Target:
+STM32F401xD/E Cortex-M4 @84MHz
+
+Model:
+resulting_model.tflite
+
+MACC:
+2,766,138
+
+Weights:
+74,588 bytes
+
+Activations:
+12,140 bytes
+
+Total Flash:
+117,524 bytes (114.77 KiB)
+
+Total RAM:
+17,348 bytes (16.94 KiB)
+
+Input:
+(1,32,32,3) uint8
+
+Output:
+(1,10) uint8

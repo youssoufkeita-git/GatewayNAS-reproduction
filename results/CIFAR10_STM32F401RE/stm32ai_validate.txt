@@ -1,0 +1,47 @@
+STM32Cube.AI Validate on Target
+
+Board:
+NUCLEO-F401RE
+
+Communication:
+COM7
+115200 baud
+
+Device:
+STM32F401xD/E
+Cortex-M4 @84MHz
+
+Model:
+resulting_model.tflite
+
+
+Profiling:
+
+Samples:
+10
+
+Inference time:
+112.269 ms/sample
+
+MACC:
+2,766,138
+
+Cycles/MACC:
+3.41
+
+
+Validation:
+
+Reference vs C-model
+
+Accuracy:
+100%
+
+RMSE:
+0
+
+MAE:
+0
+
+Cosine similarity:
+100%

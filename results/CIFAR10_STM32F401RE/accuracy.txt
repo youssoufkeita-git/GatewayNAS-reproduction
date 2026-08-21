@@ -1,0 +1,20 @@
+GatewayNAS CIFAR-10 Final Evaluation
+
+Model:
+resulting_model.tflite
+
+Dataset:
+CIFAR-10 test set
+
+Test samples:
+10000
+
+Correct predictions:
+7118
+
+Accuracy:
+71.18%
+
+Evaluation:
+TensorFlow Lite Interpreter
+Quantized UINT8 model

@@ -1,0 +1,33 @@
+Hardware Deployment Summary
+
+Dataset:
+CIFAR-10
+
+Model:
+GatewayNAS resulting_model
+
+Board:
+NUCLEO-F401RE
+
+MCU:
+STM32F401RE
+ARM Cortex-M4
+84 MHz
+
+Flash:
+117.52 KB
+
+RAM:
+17.35 KB
+
+Inference latency:
+112.269 ms
+
+MAC operations:
+2.766M
+
+Accuracy on host:
+71.18%
+
+STM32 validation:
+Successful
