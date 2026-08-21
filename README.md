@@ -57,6 +57,67 @@ The STM32 AI validation used 10 generated random input samples. The reported 100
 └── logs/
 ```
 
+## CIFAR-10 reproduction and STM32F401RE deployment
+
+The second reproduction phase was completed on the **CIFAR-10 image-classification task** using the GatewayNAS pipeline.
+
+### Completed
+
+- GatewayNAS search and architecture generation for CIFAR-10
+- Final model training and preservation
+- TensorFlow Lite UINT8 quantized conversion
+- CIFAR-10 test evaluation
+- STM32F401RE deployment using STM32CubeMX / X-CUBE-AI
+- On-target inference validation on NUCLEO-F401RE
+
+### Final CIFAR-10 model
+
+- Dataset: CIFAR-10
+- Test samples: 10,000
+- Input: `(1, 32, 32, 3)` uint8
+- Output: `(1, 10)` uint8
+- Model format: TensorFlow Lite UINT8
+- Model size: 86 KB
+- Test accuracy: 71.18%
+
+### STM32F401RE hardware results
+
+| Metric | Value |
+|---|---:|
+| Board | NUCLEO-F401RE |
+| MCU | STM32F401xD/E |
+| Core | ARM Cortex-M4 |
+| Clock frequency | 84 MHz |
+| MACC | 2,766,138 |
+| Flash | 117.52 KB |
+| RAM | 17.35 KB |
+| Activations | 12.14 KB |
+| On-target inference latency | 112.269 ms |
+
+### STM32 validation
+
+The generated STM32 C model was validated against the TensorFlow Lite reference model using X-CUBE-AI.
+
+Validation results:
+
+- Samples: 10 random inputs
+- Cross accuracy: 100%
+- RMSE: 0
+- MAE: 0
+- Cosine similarity: 100%
+
+The cross accuracy represents numerical agreement between the reference model and the STM32 implementation. It does not represent the CIFAR-10 classification accuracy.
+
+Detailed results are available in:
+results/CIFAR10_STM32F401RE/
+├── accuracy.txt
+├── hardware_results.txt
+├── resulting_model.tflite
+├── stm32ai_analyze.txt
+└── stm32ai_validate.txt
+
+
+
 The repository will be extended as additional datasets and experiments are reproduced. In particular, the paper includes VWW, CIFAR-10, Melanoma Skin Cancer, and CWRU time-series data; the CWRU experiment is associated with the time-series evaluation in Table VIII.
 
 ## Reproducibility policy
