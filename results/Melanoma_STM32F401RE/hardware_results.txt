@@ -1,0 +1,24 @@
+Hardware Deployment Summary
+
+Dataset:
+Melanoma
+
+Model:
+GatewayNAS resulting_model_melanoma
+
+Board:
+NUCLEO-F401RE
+
+MCU:
+STM32F401RE
+ARM Cortex-M4
+84 MHz
+
+MAC operations:
+1.862M
+
+Inference latency:
+72.535 ms
+
+STM32 validation:
+Successful

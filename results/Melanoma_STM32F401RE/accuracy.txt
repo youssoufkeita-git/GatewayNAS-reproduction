@@ -1,0 +1,8 @@
+Dataset:
+Melanoma
+
+Model:
+GatewayNAS resulting_model_melanoma
+
+Test Accuracy:
+92.10%
