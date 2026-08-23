@@ -1,0 +1,13 @@
+{
+  "dataset": "Melanoma Skin Cancer",
+  "target_mcu": "STM32F401RE",
+  "ram_max_bytes": 40960,
+  "flash_max_bytes": 131072,
+  "macc_max": 2740000,
+  "peak_power_w": 2.8,
+  "input_shape": [32, 32, 3],
+  "resulting_architecture": {"k": 12, "c": 5},
+  "resulting_val_acc": 0.909,
+  "training": {"batch_size": 16, "learning_rate": 0.01, "epochs": 100},
+  "note": "Same RAM/Flash/MACC/power bounds as VWW and CIFAR-10 (STM32L412KBU3-class constraints), confirmed from the Melanoma experiment notes. Target hardware for deployment/validation was NUCLEO-F401RE."
+}

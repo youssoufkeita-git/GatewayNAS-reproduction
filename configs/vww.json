@@ -1,0 +1,15 @@
+{
+  "dataset": "Visual Wake Words (VWW)",
+  "target_mcu": "STM32L412KBU3",
+  "ram_max_bytes": 40960,
+  "flash_max_bytes": 131072,
+  "macc_max": 2740000,
+  "peak_power_w": 2.8,
+  "time_budget_s": 216000,
+  "energy_budget_ws": 604800,
+  "val_split": 0.3,
+  "input_shape": [50, 50, 3],
+  "resulting_architecture": {"k": 7, "c": 2},
+  "source_script": "OFFICIAL_RUN/FINAL_RUN_RESULT/search_with_images_stratified_reproduction.py",
+  "note": "STM32L412KBU3 target constraints (274 CoreMark, 40 KiB RAM, 128 KiB Flash). Final training used the full VWW dataset (visual_wake_words_full) with stratified train/validation splits, 100 epochs, batch size 16, learning rate 0.01."
+}

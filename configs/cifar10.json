@@ -1,0 +1,15 @@
+{
+  "dataset": "CIFAR-10",
+  "target_mcu": "STM32L412KBU3",
+  "ram_max_bytes": 40960,
+  "flash_max_bytes": 131072,
+  "macc_max": 2740000,
+  "peak_power_w": 2.8,
+  "time_budget_s": 518400,
+  "energy_budget_ws": 1451520,
+  "val_split": 0.3,
+  "input_shape": [32, 32, 3],
+  "resulting_architecture": {"k": 15, "c": 4},
+  "source_script": "results/CIFAR10_L412KBU3/search_with_images_used.py (in ~/GatewayNAS-CIFAR10)",
+  "note": "STM32L412KBU3 target constraints (274 CoreMark, 40 KiB RAM, 128 KiB Flash), same bounds as VWW and Melanoma. Confirmed directly from the preserved search script used for this run."
+}
