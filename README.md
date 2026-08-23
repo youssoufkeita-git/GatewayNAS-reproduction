@@ -33,6 +33,10 @@ and [`docs/tables/`](docs/tables/).
 ├── LICENSE
 ├── environment.yml           # conda environment (Python 3.11)
 ├── requirements.txt          # pinned pip dependencies (TensorFlow 2.15, tf-keras 2.15, ...)
+├── configs/                  # NAS search constraints per dataset (RAM/Flash/MACC/power)
+│   ├── vww.json
+│   ├── cifar10.json
+│   └── melanoma.json
 ├── .gitignore
 ├── src/
 │   ├── nas_search.py               # GatewayNAS architecture search

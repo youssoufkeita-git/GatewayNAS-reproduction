@@ -146,3 +146,11 @@ confirming deployment correctness. Classification accuracy is at or above the
 paper's closest comparable configuration for CIFAR-10 and Melanoma. The VWW
 result requires the accuracy discrepancy above to be resolved before drawing
 a final conclusion.
+
+## NAS search constraints
+
+All three datasets were searched under the same STM32L412KBU3-class
+constraints (RAM 40,960 B, Flash 131,072 B, MACC 2,740,000, peak power 2.8 W).
+These bounds are fixed by the target MCU class, not by the dataset — see
+configs/vww.json, configs/cifar10.json, and configs/melanoma.json for the
+full parameters and source script references.
