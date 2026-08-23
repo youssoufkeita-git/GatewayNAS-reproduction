@@ -39,23 +39,20 @@ The first reproduction phase has been completed on the **Visual Wake Words (VWW)
 
 The STM32 AI validation used 10 generated random input samples. The reported 100% cross accuracy refers to numerical agreement between the reference TFLite model and the generated STM32 C model for those validation samples; it is **not** the classification accuracy of the model on the VWW test set.
 
-## Repository organization
 
-```text
-.
-├── README.md
-├── .gitignore
-├── docs/
-│   ├── reproduction_status.md
-│   └── tables/
-│       ├── table_IV.md
-│       └── table_V.md
-├── models/
-├── experiments/
-├── stm32/
-├── results/
-└── logs/
+## Environment setup
+
+```bash
+conda env create -f environment.yml
+conda activate gatewaynas
+pip install -r requirements.txt
 ```
+
+The environment uses Python 3.11 with TensorFlow 2.15 / tf-keras 2.15.
+`environment.yml` defines the base conda environment; `requirements.txt`
+pins the exact pip-installed package versions (TensorFlow, scikit-learn,
+pycocotools, etc.) used for this reproduction.
+
 
 ## CIFAR-10 reproduction and STM32F401RE deployment
 
