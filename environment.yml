@@ -1,18 +1,6 @@
-name: base
+name: gatewaynas
 channels:
   - defaults
 dependencies:
-  - python=3.14
-  - conda=26.5.3
-  - setuptools
-  - pip
-  - wheel
-  - conda-anaconda-telemetry[version='>=0.3.0']
-  - conda-anaconda-tos[version='>=0.2.2']
-  - conda-content-trust
-  - conda-libmamba-solver
-  - menuinst
-  - anaconda-anon-usage
-  - anaconda-channel-guide
-  - anaconda-auth[version='>=0.15.1']
-prefix: /home/youss/miniconda3
+  - python=3.11
+prefix: /home/youss/miniconda3/envs/gatewaynas
