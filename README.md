@@ -1,44 +1,70 @@
 # GatewayNAS Reproduction
 
-Reproduction study of **GatewayNAS: Searching Neural Architectures for Sensor Nodes on IoT Gateways**, including neural architecture search, model training, STM32 deployment, and hardware validation.
+Reproduction study of **GatewayNAS: Searching Neural Architectures for Sensor
+Nodes on IoT Gateways** (Garavagno et al., IEEE Internet of Things Journal,
+2025), covering neural architecture search, model training, TensorFlow Lite
+conversion, STM32 embedded deployment, and on-target hardware validation.
 
-## Current status
+## Status overview
 
-The first reproduction phase has been completed on the **Visual Wake Words (VWW)** image-classification task.
+| Dataset | NAS search | Training | TFLite conversion | STM32 deployment | On-target validation | Status |
+|---|:---:|:---:|:---:|:---:|:---:|---|
+| Visual Wake Words (VWW) | Done | Done | Done | Done | Done | Completed |
+| CIFAR-10 | Done | Done | Done | Done | Done | Completed |
+| Melanoma Skin Cancer | Done | Done | Done | Done | Done | Completed |
+| CWRU (time series, Table VIII) | Not started | Not started | Not started | Not started | Not started | Not started |
 
-### Completed
+Detailed results, per-dataset metrics, and paper-vs-reproduction comparisons
+are tracked in [`docs/reproduction_status.md`](docs/reproduction_status.md)
+and [`docs/tables/`](docs/tables/).
 
-- GatewayNAS search and model generation for VWW
-- Model training and TensorFlow Lite conversion
-- Final model preservation and SHA-256 integrity verification
-- STM32F401RE deployment using STM32CubeMX / X-CUBE-AI
-- Physical validation on a NUCLEO-F401RE board
-- On-target inference profiling
-- Reproduction work associated with Tables IV and V
-
-### Current hardware target
+## Hardware target
 
 - Board: NUCLEO-F401RE
-- MCU: STM32F401RE / STM32F401xD/E
-- CPU: ARM Cortex-M4
-- Clock used for profiling: 84 MHz
-- Internal Flash: 512 KB
-- Internal RAM: 96 KB
-- X-CUBE-AI: 8.1.0
+- MCU: STM32F401RE / STM32F401xD/E, ARM Cortex-M4 @ 84 MHz
+- Internal Flash: 512 KB — Internal RAM: 96 KB — CoreMark: 285
+- X-CUBE-AI: 8.1.0 — STM32CubeIDE: 2.1.0 — STM32CubeMX: 6.17.0
 
-## Final VWW model currently preserved
+## Repository organization
 
-- Input: `(1, 50, 50, 3)` uint8
-- Output: `(1, 2)` uint8
-- Parameters: 3,803
-- Weights: 3,944 bytes
-- Activations/RAM reported by STM32 AI: 11,712 bytes
-- MACC: 1,448,482
-- On-target inference time: 74.478 ms per sample
-- Cycles/MACC: 4.32
-
-The STM32 AI validation used 10 generated random input samples. The reported 100% cross accuracy refers to numerical agreement between the reference TFLite model and the generated STM32 C model for those validation samples; it is **not** the classification accuracy of the model on the VWW test set.
-
+```text
+.
+├── README.md
+├── LICENSE
+├── environment.yml           # conda environment (Python 3.11)
+├── requirements.txt          # pinned pip dependencies (TensorFlow 2.15, tf-keras 2.15, ...)
+├── .gitignore
+├── src/
+│   ├── nas_search.py               # GatewayNAS architecture search
+│   └── search_stratified.py        # stratified-split search/training pipeline
+├── docs/
+│   ├── reproduction_status.md      # overall progress tracker
+│   └── tables/
+│       ├── table_IV.md             # VWW / CIFAR-10 / Melanoma vs. paper
+│       └── table_V.md              # state-of-the-art comparison
+├── models/
+│   └── VWW/
+│       ├── resulting_model.h5
+│       ├── resulting_model.tflite
+│       ├── resulting_architecture.json
+│       └── SHA256SUMS.txt
+└── results/
+    ├── VWW_STM32F401RE/
+    │   ├── README.md
+    │   └── hardware_results.md
+    ├── CIFAR10_STM32F401RE/
+    │   ├── accuracy.txt
+    │   ├── hardware_results.txt
+    │   ├── resulting_model.tflite
+    │   ├── stm32ai_analyze.txt
+    │   └── stm32ai_validate.txt
+    └── Melanoma_STM32F401RE/
+        ├── accuracy.txt
+        ├── hardware_results.txt
+        ├── resulting_model_melanoma.tflite
+        ├── stm32ai_analyze.txt
+        └── stm32ai_validate.txt
+```
 
 ## Environment setup
 
@@ -51,78 +77,65 @@ pip install -r requirements.txt
 The environment uses Python 3.11 with TensorFlow 2.15 / tf-keras 2.15.
 `environment.yml` defines the base conda environment; `requirements.txt`
 pins the exact pip-installed package versions (TensorFlow, scikit-learn,
-pycocotools, etc.) used for this reproduction.
+pycocotools, etc.) used throughout this reproduction.
 
+## Results summary
 
-## CIFAR-10 reproduction and STM32F401RE deployment
+Full comparison tables against the original paper are in
+[`docs/tables/table_IV.md`](docs/tables/table_IV.md). Short summary:
 
-The second reproduction phase was completed on the **CIFAR-10 image-classification task** using the GatewayNAS pipeline.
+| Dataset | Architecture (k, c) | Test Accuracy | On-target latency | Cross-validation |
+|---|:---:|---:|---:|---:|
+| VWW | (7, 2) | 76.14%* | 74.478 ms | 100% |
+| CIFAR-10 | (15, 4) | 71.18% | 112.269 ms | 100% |
+| Melanoma | (12, 5) | 92.10% | 72.535 ms | 100% |
 
-### Completed
+\* An earlier communicated figure of 76.5% is not traceable to a raw training
+log and is superseded by 76.14%, confirmed from the raw log value. This
+discrepancy is documented as an open item in
+[`docs/tables/table_IV.md`](docs/tables/table_IV.md).
 
-- GatewayNAS search and architecture generation for CIFAR-10
-- Final model training and preservation
-- TensorFlow Lite UINT8 quantized conversion
-- CIFAR-10 test evaluation
-- STM32F401RE deployment using STM32CubeMX / X-CUBE-AI
-- On-target inference validation on NUCLEO-F401RE
-
-### Final CIFAR-10 model
-
-- Dataset: CIFAR-10
-- Test samples: 10,000
-- Input: `(1, 32, 32, 3)` uint8
-- Output: `(1, 10)` uint8
-- Model format: TensorFlow Lite UINT8
-- Model size: 86 KB
-- Test accuracy: 71.18%
-
-### STM32F401RE hardware results
-
-| Metric | Value |
-|---|---:|
-| Board | NUCLEO-F401RE |
-| MCU | STM32F401xD/E |
-| Core | ARM Cortex-M4 |
-| Clock frequency | 84 MHz |
-| MACC | 2,766,138 |
-| Flash | 117.52 KB |
-| RAM | 17.35 KB |
-| Activations | 12.14 KB |
-| On-target inference latency | 112.269 ms |
-
-### STM32 validation
-
-The generated STM32 C model was validated against the TensorFlow Lite reference model using X-CUBE-AI.
-
-Validation results:
-
-- Samples: 10 random inputs
-- Cross accuracy: 100%
-- RMSE: 0
-- MAE: 0
-- Cosine similarity: 100%
-
-The cross accuracy represents numerical agreement between the reference model and the STM32 implementation. It does not represent the CIFAR-10 classification accuracy.
-
-Detailed results are available in:
-results/CIFAR10_STM32F401RE/
-├── accuracy.txt
-├── hardware_results.txt
-├── resulting_model.tflite
-├── stm32ai_analyze.txt
-└── stm32ai_validate.txt
-
-
-
-The repository will be extended as additional datasets and experiments are reproduced. In particular, the paper includes VWW, CIFAR-10, Melanoma Skin Cancer, and CWRU time-series data; the CWRU experiment is associated with the time-series evaluation in Table VIII.
+Cross-validation refers to numerical agreement between the TensorFlow Lite
+reference model and the deployed STM32 C model on 10 generated input
+samples — it is **not** the dataset classification accuracy.
 
 ## Reproducibility policy
 
 The repository distinguishes between:
 
-1. **final reproducible artifacts** used for the reported result;
-2. **development attempts and intermediate versions**, which are retained locally as research history but are not automatically included in the main repository;
-3. **paper reference values**, which are identified as values taken from the original paper rather than measurements performed in this reproduction.
+1. **Final reproducible artifacts** used for the reported results.
+2. **Development attempts and intermediate versions**, retained locally as
+   research history but not automatically included in the main repository.
+3. **Paper reference values**, always explicitly identified as values taken
+   from the original GatewayNAS paper rather than measurements performed in
+   this reproduction.
 
-Large datasets, temporary files, caches, and generated build directories are excluded unless they are specifically required and legally/technically appropriate to share.
+Large datasets, temporary files, caches, and generated build directories are
+excluded from version control unless specifically required and
+technically/legally appropriate to share.
+
+## Known scope limitations
+
+Some experiments from the original paper require hardware or measurement
+capabilities not currently available, including Raspberry Pi-based
+experiments (Table VII) and direct energy/power measurements. These are not
+reported as completed until the required setup is available.
+
+## Next steps
+
+- Build the CWRU time-series data pipeline for the Table VIII reproduction.
+- Complete Table V baseline comparisons.
+- Confirm hardware availability (Raspberry Pi + power meter) to unlock
+  Table VII.
+- Formally resolve and document the VWW 76.14% vs. 76.5% accuracy
+  discrepancy.
+
+## References
+
+- Garavagno et al., "GatewayNAS: Searching Neural Architectures for Sensor
+  Nodes on IoT Gateways," IEEE Internet of Things Journal, vol. 12, no. 21,
+  1 November 2025.
+- NanoNAS (same research group as GatewayNAS) — companion paper on
+  lightweight neural architecture search for constrained devices.
+- Tran, Lin, Hu, "ELASTIC," IEEE Transactions on Computers, 2026 —
+  companion paper on adaptive model compression for edge deployment.
