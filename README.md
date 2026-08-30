@@ -21,7 +21,7 @@ against the target microcontrollers evaluated in the paper.
 | CIFAR-10 | (15,4) | 71.18% | 112.269 ms |
 | Melanoma | (12,5) | 92.10% | 72.535 ms |
 
-Full detail: `docs/tables/table_IV.md`.
+Full detail: [`docs/tables/table_IV.md`](docs/tables/table_IV.md).
 
 **One open, non-blocking item**: an earlier, untraced note had listed
 VWW accuracy as 76.5%. Traced back to the raw training log
@@ -30,7 +30,7 @@ no traceable source and is discarded.
 
 ## Table V (VWW state-of-the-art comparison) — ✅ COMPLETE
 
-Reproduced. Detail: `docs/tables/table_V.md`.
+Reproduced. Detail: [`docs/tables/table_V.md`](docs/tables/table_V.md).
 
 ## Table VI/VII (Raspberry Pi energy/time budgets) — ⏳ BLOCKED
 
@@ -78,8 +78,8 @@ literal number 200.
    (unstratified `image_dataset_from_directory` split), which had
    caused a 76%→60% accuracy regression there.
 
-Patches: `src/patch_stratified_split_v3.py` (single fixed stratified
-split) and `src/patch_stratified_split_v4.py` (extends v3 to two
+Patches: [`src/patch_stratified_split_v3.py`](src/patch_stratified_split_v3.py) (single fixed stratified
+split) and [`src/patch_stratified_split_v4.py`](src/patch_stratified_split_v4.py) (extends v3 to two
 separate splits — 30% during search, 10% during final training, per the
 paper's exact text, which the single-split version had missed).
 
@@ -103,7 +103,7 @@ architecture (6,4), 99.5% accuracy, 13.5 KiB RAM.
 *(Run 6's `.json`/`.tflite` result files were lost to an archiving
 error before being committed — the model was overwritten by Run 5
 before being copied out. The exact code used for Run 6 is preserved in
-`results/run6_full_paper_config/`; the numeric result above is
+[`results/run6_full_paper_config/`](results/run6_full_paper_config/); the numeric result above is
 transcribed directly from the run's terminal log at the time.)*
 
 ### Conclusion so far
@@ -134,17 +134,17 @@ against.
 
 ## Repository structure
 
-- `docs/reproduction_status.md` — full dated log of every step, decision,
+- [`docs/reproduction_status.md`](docs/reproduction_status.md) — full dated log of every step, decision,
   and deviation, including confidence levels.
-- `docs/tables/` — final reproduced tables (IV, V).
-- `src/` — our scripts: `prepare_cwru.py` (CWRU raw `.mat` → `.npy`
-  pipeline), `patch_stratified_split_v3.py` /
-  `patch_stratified_split_v4.py` (fixes applied to the official
+- [`docs/tables/`](docs/tables/) — final reproduced tables (IV, V).
+- [`src/`](src/) — our scripts: [`prepare_cwru.py`](src/prepare_cwru.py) (CWRU raw `.mat` → `.npy`
+  pipeline), [`patch_stratified_split_v3.py`](src/patch_stratified_split_v3.py) /
+  [`patch_stratified_split_v4.py`](src/patch_stratified_split_v4.py) (fixes applied to the official
   `GatewayNAS.py`), plus earlier VWW/image-path scripts.
-- `results/run{1-6}_*/` — per-run archives: resulting architecture,
+- [`results/`](results/) (`run1_3epochs/` through `run6_full_paper_config/`) — per-run archives: resulting architecture,
   TFLite model (where preserved), and the exact modified `GatewayNAS.py`
   / `search_with_time_series.py` used for that run.
-- `configs/` — NAS hardware constraint configs per dataset.
+- [`configs/`](configs/) — NAS hardware constraint configs per dataset.
 
 ## Attribution
 
@@ -152,4 +152,4 @@ Builds on the official GatewayNAS repository
 (https://github.com/AndreaMattiaGaravagno/GatewayNAS) by Andrea Mattia
 Garavagno et al., released under CC-BY 4.0. Modified files
 (`GatewayNAS.py` variants under `results/*/`) retain that license;
-changes are documented inline and in `docs/reproduction_status.md`.
+changes are documented inline and in [`docs/reproduction_status.md`](docs/reproduction_status.md).
