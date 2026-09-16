@@ -1,0 +1,44 @@
+=== Step 3 v2: full-scale Policy B search (CORRECTED stratified pipeline) ===
+time_budget=10800s (3.0h), energy_budget=30240.0Ws
+Budget derivation: fixed_cost(726s, measured under corrected pipeline) + 61 x
+worst_observed_per_candidate(72s, from 24s/epoch x 3 independent epochs) = ~5118s (~1h25),
++ generous safety margin -> 3h.
+
+Number of architectures to evaluate: 60
+[POLICY_B_LOG] Algorithm 2 kept 60 candidate(s) in S_alpha after cropping
+
+Search trajectory (12 candidates evaluated, cross-validated against the 34-tag count):
+k: 1, c: 0, max val acc: 0.524
+k: 1, c: 1, max val acc: 0.528
+k: 1, c: 2, max val acc: 0.552
+k: 1, c: 3, max val acc: 0.592
+k: 1, c: 4, max val acc: 0.569
+k: 1, c: 5, max val acc: 0.543
+k: 2, c: 0, max val acc: 0.555
+k: 2, c: 1, max val acc: 0.58
+k: 2, c: 2, max val acc: 0.571
+k: 2, c: 3, max val acc: 0.582
+k: 2, c: 4, max val acc: 0.573
+k: 2, c: 5, max val acc: 0.557
+
+Resulting architecture: (k: 1, c: 3)
+
+Finished: elapsed 1191.9s (0.33h) -- natural exhaustion, no timeout
+  (grep 'Cause: resource depletion' step3_v2_log.txt -> empty)
+
+=== Post-run cross-check (all signals consistent) ===
+(a) Algorithm 2 kept: 60/61 -- exact match to the real official baseline run's coverage
+    (archive/paper_reproduction_manifests/OFFICIAL_RUN/FINAL_RUN_RESULT/run_output.txt)
+(b) Candidates evaluated by Policy B: 12 (matches 6+6 from the trajectory above)
+(c) Each of the 12 candidates: exactly 3 independent-run lines + 1 MEAN line (verified via
+    distinct [POLICY_B_LOG][tag] grouping, all counts = 4)
+(d) No "Cause: resource depletion" message -- natural exhaustion confirmed
+(e) Stratified pipeline confirmed active throughout (split="nas" detected and used on every
+    candidate; "NAS STRATIFIED DATASET" printed with Training images: 8066, Validation images:
+    3456, matching the repaired nas_10pct symlink count)
+
+=== resulting_architecture.json ===
+{"k": 1, "c": 3}
+
+RAM/Flash/MACC/params for (k=1,c=3), from Algorithm 1's feasibility check earlier in this run:
+{'k': 1, 'c': 3, 'RAM': 18432, 'Flash': 6184, 'MACC': 90422, 'params': 267}
