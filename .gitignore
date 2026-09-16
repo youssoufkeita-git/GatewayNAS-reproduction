@@ -46,3 +46,4 @@ datasets/
 *.zip
 *.tar
 *.tar.gz
+!docs/**/*.log
