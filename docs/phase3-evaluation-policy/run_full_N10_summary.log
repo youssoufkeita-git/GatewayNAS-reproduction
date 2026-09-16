@@ -1,0 +1,89 @@
+=== Architecture provenance (non-identical experimental conditions) ===
+  A_small (1, 1): results/run3_stratified_epochs3/resulting_architecture.json (stratified validation split, 3 epochs)
+  B_medium (4, 4): results/run4_stratified_epochs50/resulting_architecture.json (stratified validation split, 50 epochs)
+  C_large (7, 2): models/VWW/resulting_architecture.json (official documented VWW result, full search+train protocol; reported dataset accuracy 76.5% in results/VWW_STM32F401RE/README.md)
+
+=== Measuring architecture 'A_small' = (k=1, c=1) ===
+  [1,1] run 0: [0.5983279347419739, 0.595608651638031, 0.6184043288230896]
+  [1,1] run 1: [0.5651180148124695, 0.5786276459693909, 0.5996007919311523]
+  [1,1] run 2: [0.5823015570640564, 0.590575098991394, 0.588289737701416]
+  [1,1] run 3: [0.5718294382095337, 0.583458662033081, 0.5820701122283936]
+  [1,1] run 4: [0.5830826163291931, 0.6089157462120056, 0.6085686087608337]
+  [1,1] run 5: [0.5940175652503967, 0.6010761260986328, 0.5989933013916016]
+  [1,1] run 6: [0.6017993688583374, 0.6041715145111084, 0.5958690047264099]
+  [1,1] run 7: [0.5438845157623291, 0.5386773943901062, 0.5974311232566833]
+  [1,1] run 8: [0.5558898448944092, 0.5295649170875549, 0.5885500907897949]
+  [1,1] run 9: [0.571164071559906, 0.5945961475372314, 0.5823883414268494]
+  [1,1] done: 10/10 runs succeeded, 10 models created, 0 failures, 2218.2s wall-clock
+
+=== Measuring architecture 'B_medium' = (k=4, c=4) ===
+  [4,4] run 0: [0.6813816428184509, 0.6798484325408936, 0.686068058013916]
+  [4,4] run 1: [0.64212566614151, 0.651903510093689, 0.6887873411178589]
+  [4,4] run 2: [0.6817865967750549, 0.6653262972831726, 0.6993172764778137]
+  [4,4] run 3: [0.6561560034751892, 0.6862994432449341, 0.6974080204963684]
+  [4,4] run 4: [0.6755959391593933, 0.6881219744682312, 0.6998669505119324]
+  [4,4] run 5: [0.6290789246559143, 0.6836380362510681, 0.6670330762863159]
+  [4,4] run 6: [0.6828858852386475, 0.6822783946990967, 0.7000983357429504]
+  [4,4] run 7: [0.6457127928733826, 0.6411420702934265, 0.6455681324005127]
+  [4,4] run 8: [0.6668016910552979, 0.6848530173301697, 0.688729465007782]
+  [4,4] run 9: [0.6582677364349365, 0.6681323647499084, 0.6970030069351196]
+  [4,4] done: 10/10 runs succeeded, 10 models created, 0 failures, 3696.5s wall-clock
+
+=== Measuring architecture 'C_large' = (k=7, c=2) ===
+  [7,2] run 0: [0.6193299889564514, 0.6793566346168518, 0.6528581380844116]
+  [7,2] run 1: [0.6557509899139404, 0.6799930334091187, 0.6857209205627441]
+  [7,2] run 2: [0.6448449492454529, 0.6773316264152527, 0.6739469766616821]
+  [7,2] run 3: [0.6625491976737976, 0.6865308880805969, 0.6994040608406067]
+  [7,2] run 4: [0.6170735955238342, 0.6774762868881226, 0.6976683735847473]
+  [7,2] run 5: [0.5787433385848999, 0.6635038256645203, 0.6996065974235535]
+  [7,2] run 6: [0.6705334186553955, 0.671603798866272, 0.6823941469192505]
+  [7,2] run 7: [0.654102087020874, 0.6637063026428223, 0.6595984697341919]
+  [7,2] run 8: [0.578193724155426, 0.6808319687843323, 0.7018340826034546]
+  [7,2] run 9: [0.551666259765625, 0.6895973086357117, 0.6746702194213867]
+  [7,2] done: 10/10 runs succeeded, 10 models created, 0 failures, 3079.1s wall-clock
+
+--- A_small (k=1, c=1): descriptive dispersion indicators (NOT a noise decomposition) ---
+Dispersion of epoch-1 accuracy across independent runs: 0.000317
+Dispersion across the 3 epochs of one run (includes the learning-progression trend, not noise alone): 0.000189
+Ratio (descriptive only, not a noise-structure proof): 1.68
+
+Policy A -- mean: 0.5987  std: 0.0103  cost: 3 epochs (1 model)
+Policy B -- expected: 0.5767  std of the mean: 0.0108  cost: 3 epochs (3 models, 1 epoch each)
+
+--- B_medium (k=4, c=4): descriptive dispersion indicators (NOT a noise decomposition) ---
+Dispersion of epoch-1 accuracy across independent runs: 0.000320
+Dispersion across the 3 epochs of one run: 0.000196
+Ratio: 1.63
+
+Policy A -- mean: 0.6887  std: 0.0163  cost: 3 epochs (1 model)
+Policy B -- expected: 0.6620  std of the mean: 0.0109  cost: 3 epochs (3 models, 1 epoch each)
+
+--- C_large (k=7, c=2): descriptive dispersion indicators (NOT a noise decomposition) ---
+Dispersion of epoch-1 accuracy across independent runs: 0.001544
+Dispersion across the 3 epochs of one run: 0.001174
+Ratio: 1.32
+
+Policy A -- mean: 0.6877  std: 0.0123  cost: 3 epochs (1 model)
+Policy B -- expected: 0.6233  std of the mean: 0.0239  cost: 3 epochs (3 models, 1 epoch each)
+
+=== METHODOLOGICAL CAVEAT ===
+The reference ranking and both policies below are computed from the SAME
+collected traces (Policy A's max directly uses the same epoch-3 values that
+define the reference). This is a CONDITIONAL bootstrap stability estimate,
+not an independent validation. Read percentages accordingly.
+
+--- Ranking stability across ['A_small', 'B_medium', 'C_large'] (bootstrap, conditional on the 10 collected runs per architecture) ---
+Epoch-3-based reference ranking: ['A_small', 'C_large', 'B_medium']
+
+Metric                                            Policy A (max)    Policy B (mean)
+Full-ranking exact match rate                              55.5%              91.0%
+Concordant pairs                                           85.2%              97.0%
+Discordant pairs (true inversions)                         14.8%               3.0%
+Tied pairs (excluded from agreement)                        0.0%               0.0%
+Mean Spearman rank correlation (tie-aware)                 0.777              0.955
+
+--- Cost accounting ---
+Total models created: 30  |  Total failed runs: 0  |  Total wall-clock time: 8993.8s (149.9 min)
+Per-architecture cost PAID BY EACH POLICY during an actual search step is
+IDENTICAL: 3 epochs either way. Neither policy changes the deployed
+model's RAM, Flash, MACC, or latency -- those depend only on the confirmed (k,c).
