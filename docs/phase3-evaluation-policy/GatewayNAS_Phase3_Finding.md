@@ -4,6 +4,17 @@
 
 Youssouf Keita — M.Tech Thesis, VLSI Design and Embedded Systems, KIIT University — Supervisor: Dr. Deepak Rout
 
+> **⚠️ SUPERSEDED — read `GatewayNAS_Phase3_Final_Result.md` instead.**
+> The measurement in this note was run against the full VWW training set
+> (`maxi_train`, 115,228 images) before the stratified, manifest-based data
+> pipeline that the real Algorithm 3 search actually uses (a 10% subset,
+> `nas_10pct`, ~11,522 images) had been discovered. Once corrected and
+> re-measured on the real pipeline, the result **reverses**: Policy A
+> outperforms Policy B on every ranking metric, not the other way around.
+> This note is kept for the historical record and methodology only — its
+> numbers and conclusion below are not valid. See `GatewayNAS_Phase3_Final_Result.md`,
+> Sections 2–4, for the full correction and the corrected numbers.
+
 ## 1. Purpose and Scope
 
 This note documents a Phase-3 (own-contribution) exploration following the Algorithm 1-3 audit: whether the choice of f(k,c) evaluation policy used inside Algorithm 3's search loop affects the ranking stability of candidate architectures, at identical total training cost. This is not yet a proposal to patch the official GatewayNAS.py — it is a real-hardware measurement intended to establish whether the idea is worth pursuing further, following Deepak's directive to look for performance improvements that do not increase latency or cost.
@@ -91,4 +102,4 @@ The real-hardware evidence is substantially stronger than the exploratory simula
 - If time allows, repeat the ranking-stability measurement (Sections 4-5's protocol) on at least one more dataset (CIFAR-10 or Melanoma) to check whether the between-run-dominates-within-run pattern found here on VWW generalizes.
 - Share this note with Deepak alongside the Algorithm 1-3 audit note, since this finding builds directly on Finding A.1 (evaluation noise) identified there.
 
-**Outcome of the first two bullets above: see `GatewayNAS_Phase3_Final_Result.md` — the full search converged to a smaller, less accurate architecture than the baseline. Both this note and the final-result note should be read together.**
+**Outcome of the first two bullets above, and of the pipeline correction that invalidated this note's own ranking-stability numbers: see `GatewayNAS_Phase3_Final_Result.md`, the single authoritative source for this investigation's conclusion.**

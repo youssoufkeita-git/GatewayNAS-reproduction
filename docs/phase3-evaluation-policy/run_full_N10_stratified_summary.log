@@ -1,0 +1,50 @@
+=== Corrected N=10 ranking-stability re-measurement (real NAS 10% subset, split="nas") ===
+Confirms: [k,c] GatewayNAS.py supports split= parameter; using split=nas -- on every architecture.
+NAS STRATIFIED DATASET: Training images: 8066, Validation images: 3456 (matches nas_10pct).
+
+--- A_small (k=1, c=1): dispersion ---
+Between-run (epoch-1) dispersion: 0.000303
+Within-run (3-epoch) dispersion:  0.000159
+Ratio: 1.91
+Policy A -- mean: 0.5713  std: 0.0168
+Policy B -- expected: 0.5484  std of the mean: 0.0106
+
+--- B_medium (k=4, c=4): dispersion ---
+Between-run (epoch-1) dispersion: 0.000687
+Within-run (3-epoch) dispersion:  0.000867
+Ratio: 0.79
+Policy A -- mean: 0.6387  std: 0.0128
+Policy B -- expected: 0.5850  std of the mean: 0.0159
+
+--- C_large (k=7, c=2): dispersion ---
+Between-run (epoch-1) dispersion: 0.000820
+Within-run (3-epoch) dispersion:  0.001407
+Ratio: 0.58
+Policy A -- mean: 0.6327  std: 0.0146
+Policy B -- expected: 0.5504  std of the mean: 0.0174
+
+=== Ranking stability across ['A_small', 'B_medium', 'C_large'] (2000 bootstrap resamples) ===
+Epoch-3-based reference ranking: ['A_small', 'C_large', 'B_medium']
+
+Metric                                            Policy A (max)    Policy B (mean)
+Full-ranking exact match rate                              64.8%              48.1%
+Concordant pairs                                           88.3%              81.4%
+Discordant pairs (true inversions)                         11.7%              18.5%
+Tied pairs (excluded from agreement)                         0.0%               0.1%
+Mean Spearman rank correlation (tie-aware)                 0.824              0.705
+
+=== Cost accounting ===
+Total models created: 30  |  Total failed runs: 0  |  Total wall-clock time: 893.6s (14.9 min)
+(vs. 8993.8s / 149.9 min for the original wrong-pipeline N=10 -- consistent with training on
+roughly a tenth of the data per epoch on the real NAS 10% subset.)
+
+=== Comparison to the original (wrong-pipeline) N=10 result ===
+Metric                          Wrong pipeline (A / B)     Corrected pipeline (A / B)
+Full-ranking exact match        55.5% / 91.0%              64.8% / 48.1%
+Concordant pairs                85.2% / 97.0%              88.3% / 81.4%
+Discordant pairs (inversions)   14.8% / 3.0%               11.7% / 18.5%
+Spearman                        0.777 / 0.955              0.824 / 0.705
+
+CONCLUSION: reversed. Policy A outperforms Policy B on every ranking metric once measured on
+the real data pipeline the search actually uses. See GatewayNAS_Phase3_Final_Result.md, Section 4,
+for the full analysis.
