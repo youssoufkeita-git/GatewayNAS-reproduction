@@ -145,6 +145,35 @@ An initial claim that this triggers whenever the budget is merely "too small for
 
 Code analysis and the boundary tests above together indicate that the crash appears specifically when the budget remaining for Algorithm 2 — after subtracting the real wall-clock time and energy already spent by Algorithm 1's search-space construction and t̄ measurement — is zero or negative at the moment `limit_search_space_according_gateway_resources` begins, not merely smaller than one architecture's cost. Strictly positive budgets, even far below the cost of one architecture, were confirmed by direct testing (0.001, and 5-vs-90) to return an empty search space normally, without crashing. This condition follows from tracing the while loop's logic (line 341: the running cost starts at exactly 0, so the loop body executes at least once whenever the remaining budget is any positive number) and is corroborated at the two boundary points actually tested (0 and 1e-9); it has not been verified across the full continuum of possible real-valued budgets, so it is best read as the code's evident behaviour rather than an exhaustively proven if-and-only-if. In the paper's own experiments (Table VI), the tightest tested budget (one third of the maximum) still left comfortable room after Algorithm 1's cost, so this boundary was never hit in the reported runs. It remains a real, reproducible risk specifically for configurations where Algorithm 1's own construction time approaches or exceeds the total configured `time_budget` or `energy_budget` — for instance a very large search space combined with an aggressive overall budget.
 
+
+### C.2 — Fix Applied and Verified
+
+A minimal, one-line patch was applied to a working copy of `GatewayNAS.py` (the bundled official file itself is left unmodified, per the baseline-versus-contribution separation for this thesis). Line 348 changes from:
+
+```python
+number_of_architectures_to_evaluate -= 1
+```
+
+to:
+
+```python
+number_of_architectures_to_evaluate = max(0, number_of_architectures_to_evaluate - 1)
+```
+
+This is provably a no-op everywhere except the crash case: the while loop only ever leaves the counter at 0 pre-decrement when its body never executes even once — exactly the trigger condition identified above (budget already ≤ 0 at the first check). In every other case the counter is ≥ 1 pre-decrement, hence ≥ 0 post-decrement, and `max(0, x) = x` for any x ≥ 0. The `pop()` loop itself (lines 353-355) is untouched.
+
+Verified by replaying the same 5 boundary cases from the table above against both the unpatched and the patched file, executing the real, unmodified `limit_search_space_according_gateway_resources` method in each case (`test_c2_fix_regression.py`, bundled with this note, re-verified from a clean directory immediately before this update):
+
+| Case | Before | After | Verdict |
+|---|---|---|---|
+| Comfortable budget | `no_crash: 11` | `no_crash: 11` | Unchanged |
+| 5 vs 90 (positive, below cost) | `no_crash: 0` | `no_crash: 0` | Unchanged |
+| Tiny but strictly positive (0.001) | `no_crash: 0` | `no_crash: 0` | Unchanged |
+| Zero budget (0.0) | `CRASH: IndexError` | `no_crash: 0` | Fixed |
+| Extremely tiny (1e-9) | `CRASH: IndexError` | `no_crash: 0` | Fixed |
+
+All three previously-non-crashing cases are byte-identical before and after; both previously-crashing cases now return gracefully with an empty search space (0 architectures kept) — the correct semantics, since a zero or negative budget genuinely admits zero architectures, not an error. **Finding C.2 is considered closed by this fix.**
+
 ### C.3 Finding 8 — A positive refinement beyond the published pseudocode
 
 Lines 336-339 subtract the wall-clock time already spent by Algorithm 1 (building the full search space and measuring the largest architecture's per-epoch time) from the energy and time budgets before Algorithm 2 computes how many architectures fit. The published pseudocode does not describe this accounting — it treats ξ_Time and ξ_Energy as available in full for the cropping step alone. The code's behaviour is more realistic and more conservative than the literal pseudocode, and is worth preserving as-is in any future modification.
@@ -165,14 +194,14 @@ Lines 336-339 subtract the wall-clock time already spent by Algorithm 1 (buildin
 | B.2 | Unstated feasibility criterion | Spatial-collapse guard (`number_of_cells_limited`) not listed among the paper's four constraints | Underspecification (minor) |
 | B.3 | Monotonicity assumption | Early-stopping structure assumes monotonic feasibility in c and k — untested in this pass | Open item |
 | C.1 | Off-by-one undercount | Code returns exactly one fewer architecture than the literal pseudocode; confirmed both by re-implementation (5,000 trials) and direct execution of the real method (500 trials) | Fidelity bug — confirmed, systematic |
-| C.2 | Crash when pre-cropping budget ≤ 0 | Crash confirmed on the real method only when budget remaining after Algorithm 1's own cost is zero/negative, not merely small | Fidelity/robustness bug — confirmed, precise trigger |
+| C.2 | Crash when pre-cropping budget ≤ 0 | Crash confirmed on the real method only when budget remaining after Algorithm 1's own cost is zero/negative, not merely small | Fidelity/robustness bug — **FIXED** (see C.2 fix above), verified on the same 5 cases |
 | C.3 | Elapsed-time accounting | Code subtracts Algorithm 1's own time/energy cost from the budget before cropping; pseudocode does not | Positive refinement beyond the paper |
 
 ## Next Steps
 
 - Decide, with Deepak, whether the c=0-at-every-k̄ divergence (A.3b) changes the resulting architecture in the actual VWW/CIFAR/Melanoma/CWRU runs already completed.
-- Patch and re-test Finding C.2 (the crash bug) as a priority: it is a reproducible robustness failure, not merely a fidelity note, and could interrupt an unattended overnight run under a tight energy/time budget.
+- Finding C.2 (the crash bug) has been patched and re-tested (see C.2 fix above) — closed.
 - Decide whether to correct the off-by-one (C.1) in the reproduction fork, and document it as a deliberate deviation from the official code if so, per the baseline-versus-contribution separation established for this thesis.
 - Carry forward Findings A.1 (evaluation noise) and A.2 (seed control) as candidate levers for the thesis's own contribution: a more reliable f(k,c) estimator could change which architectures Algorithm 3 confirms, without touching the deployed model's RAM/Flash/MACC/latency.
 - Resolve the open item B.3 (monotonicity) using the per-(k,c) feasibility logs already produced by past `build_search_space` runs, rather than a new synthetic test.
-- All code and comparison scripts used to produce the results in this note are bundled with it and retained for reproducibility: `compare_algo3.py`, `compare_algo3_factorial.py` (Part A); `GatewayNAS.py`, the official unmodified source, plus `test_xi_mem_mechanism.py` (Part B); `compare_algo2_5000trials.py`, `test_real_offbyone.py`, `test_real_crash.py` (Part C).
+- All code and comparison scripts used to produce the results in this note are bundled with it and retained for reproducibility: `compare_algo3.py`, `compare_algo3_factorial.py` (Part A); `GatewayNAS.py`, the official unmodified source, plus `test_xi_mem_mechanism.py` (Part B); `compare_algo2_5000trials.py`, `test_real_offbyone.py`, `test_real_crash.py`, `test_c2_fix_regression.py` (Part C).
