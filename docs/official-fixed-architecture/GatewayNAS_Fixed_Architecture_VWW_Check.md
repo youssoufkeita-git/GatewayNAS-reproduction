@@ -2,11 +2,11 @@
 
 *Does training the paper's own architecture, with the plain official code and nothing else changed, land close to the paper's claimed accuracy?*
 
-Youssouf Keita - M.Tech Thesis, VLSI Design and Embedded Systems, KIIT University - Supervisor: Dr. Deepak Rout
+Youssouf Keita - M.Tech Thesis, VLSI Design and Embedded Systems, KIIT University
 
 ## 1. Purpose and Scope
 
-In an in-person meeting, Dr. Rout gave a direct instruction: do not let Algorithm 1-3 search run. Fix the architecture to whatever the paper itself reports for Visual Wake Words, not whatever this project's own search found, and train it directly, repeated several times, to see the result.
+This experiment tests a fixed-architecture protocol: instead of letting the Algorithm 1-3 search run, the architecture is fixed directly to whatever the paper itself reports for Visual Wake Words, not whatever this project's own search found, and trained directly, repeated several times, to observe the result.
 
 The reason: this project's own Algorithm 3 search had previously converged to (k=7, c=2), reaching 76.14% test accuracy, against the paper's own reported 78.3% for its closest comparable architecture, (k=8, c=3) (Table IV, L412KBU3 target). This experiment isolates one variable: does the accuracy gap come from the search finding a different architecture than the paper's own, or does even the paper's own architecture, trained with the official code, fall short of 78.3%?
 
@@ -14,11 +14,11 @@ This is a separate line of work from the thesis's main investigation (the audit,
 
 ## 2. Methodology
 
-Per explicit instruction, this experiment uses 100% the official paper and the official repository, not any reconstruction or correction produced elsewhere in this project. Concretely:
+This experiment uses 100% the official paper and the official repository, not any reconstruction or correction produced elsewhere in this project. Concretely:
 
 - The GatewayNAS.py used is the plain, unmodified official file (the same one this project's audit documents as "the official, unmodified file, as cloned from AndreaMattiaGaravagno/GatewayNAS"), confirmed at the start of every run by checking that `load_training_and_validation_sets` has no `split` parameter. This file loads data with a single call to `tf.keras.utils.image_dataset_from_directory` on the full training folder, with an internal `validation_split`, seed 11, no manifests, no stratification.
 - Algorithm 1-3 search never runs. The architecture is written directly into `resulting_architecture.json` as `{"k": 8, "c": 3}` before each repeat, then the official, unmodified `train_resulting_architecture(16, 0.01, 100)` and `test_tflite_model` methods are called exactly as published, never re-implemented.
-- A dedicated, isolated working folder (separate from every other script in this project) was used, specifically to avoid the file mix-up this project has hit before, where a working copy of `GatewayNAS.py` gets silently replaced by a stratified version built for other experiments. This precaution caught a real instance of exactly that mistake before the first repeat: the copy of `GatewayNAS.py` had been locally modified to the stratified version, was caught by the split-parameter check, and was restored from source control before any repeat ran.
+- A dedicated, isolated working folder (separate from every other script in this project) was used, specifically to avoid a file mix-up this project has hit before, where a working copy of `GatewayNAS.py` gets silently replaced by a stratified version built for other experiments. This precaution caught a real instance of exactly that mistake before the first repeat: the copy of `GatewayNAS.py` had been locally modified to the stratified version, was caught by the split-parameter check, and was restored from source control before any repeat ran.
 - Each repeat's outputs (trained model, quantized TFLite model, RAM/Flash measurement) are saved to its own folder so no repeat overwrites another.
 - All five repeats used identical settings: same architecture, same training protocol, same real datasets, same machine, CPU only.
 
@@ -36,15 +36,15 @@ Per explicit instruction, this experiment uses 100% the official paper and the o
 
 ## 4. Results
 
-| Repeat | Test accuracy | Training wall-clock |
-|---|---|---|
-| 1 | 75.51% | 2h46 |
-| 2 | 74.82% | 2h43 |
-| 3 | 75.60% | 2h40 |
-| 4 | 74.23% | 3h15 |
-| 5 | 74.65% | 2h38 |
+| Repeat | Test accuracy | Gap to paper's 78.3% | Training wall-clock |
+|---|---|---|---|
+| 1 | 75.51% | -2.79 pp | 2h46 |
+| 2 | 74.82% | -3.48 pp | 2h43 |
+| 3 | 75.60% | -2.70 pp | 2h40 |
+| 4 | 74.23% | -4.07 pp | 3h15 |
+| 5 | 74.65% | -3.65 pp | 2h38 |
 
-**Mean: 74.96%. Spread (max-min): 1.38 percentage points. Standard deviation: 0.58 percentage points.**
+**Mean: 74.96%. Spread (max-min): 1.38 percentage points. Standard deviation: 0.58 percentage points. Zero of five repeats reach the paper's claimed value; the closest (Repeat 3) still falls 2.70 percentage points short.**
 
 RAM and Flash were identical across all five repeats (RAM 31,744 B, Flash 19,240 B, measured via `stm32tflm` on the actual deployed model), as expected since the architecture never changes.
 
@@ -53,16 +53,16 @@ RAM and Flash were identical across all five repeats (RAM 31,744 B, Flash 19,240
 | | Test accuracy | RAM | Flash | Latency | MACC |
 |---|---|---|---|---|---|
 | Paper's own claim for (8,3) (Table IV, L412KBU3 target) | 78.3% | 31 KiB (31,744 B) | 18.8 KiB (~19,251 B) | 79.1 ms | 2 MM |
-| This experiment, (8,3), mean of 5 repeats | 74.96% | 31,744 B | 19,240 B | not measured on-target here | not measured here |
+| This experiment, (8,3), range across 5 repeats | 74.23% - 75.60% (mean 74.96%) | 31,744 B | 19,240 B | not measured on-target here | not measured here |
 | This project's own search result, (7,2) | 76.14% | 28,672 B | 9,704 B | 74.478 ms | 1,448,482 |
 
 Paper values for (8,3) are transcribed from this project's own `docs/tables/table_IV.md`, itself sourced from the paper's Table IV; the paper's PDF text layer does not carry table cell values directly, only captions.
 
 ## 6. Observations
 
-These are observations on the numbers above, offered for discussion with Dr. Rout, not a settled conclusion.
+These are observations on the numbers above, not a settled conclusion.
 
-The five repeats of (8,3) cluster tightly among themselves (1.38 percentage points spread, 0.58 standard deviation) but sit consistently below the paper's claimed 78.3%, by roughly 3 to 4 points every time. Because the gap is stable across five independent training runs rather than appearing in only some of them, it looks more like a systematic difference between this reproduction and the paper's own setup than like ordinary training noise.
+The paper reports a single value, 78.3%, for (8,3); it is not itself an average of multiple runs. The relevant comparison is therefore not this experiment's mean against that single value, but whether 78.3% falls within the range this experiment actually produces across independent repeats. It does not: zero of five repeats reach 78.3%, and the closest repeat still falls 2.70 percentage points short. Because the gap holds on every one of five independent training runs rather than appearing in only some of them, it looks more like a systematic difference between this reproduction and the paper's own setup than like ordinary training noise.
 
 The RAM and Flash measured here for (8,3) match the paper's own claimed values for the same architecture almost exactly: 31,744 B measured here versus 31,744 B (31 KiB) claimed, and 19,240 B measured here versus approximately 19,251 B (18.8 KiB) claimed. Since this project's footprint measurement (via `stm32tflm` on the actual deployed `.tflite` file) independently lands on essentially the same numbers as the paper's own reported figures, the architecture itself and the quantized model's structure appear to match the paper's own (8,3) closely. This narrows the likely source of the accuracy gap away from a structural or measurement-tool difference and toward something in the training protocol, the data itself, or another factor not tested here.
 
@@ -79,4 +79,4 @@ A second observation: this project's own search, which found a different archite
 
 ## 8. Status
 
-Data collection complete for VWW at (k=8,c=3), five repeats. Not yet extended to CIFAR-10, Melanoma, or CWRU under the same fixed-architecture, official-code-only protocol - pending discussion with Dr. Rout on whether and how to extend this before the thesis write-up.
+Data collection complete for VWW at (k=8,c=3), five repeats. Extension to CIFAR-10, Melanoma, and CWRU under the same fixed-architecture, official-code-only protocol is planned as the next step, to be completed before the thesis write-up.
