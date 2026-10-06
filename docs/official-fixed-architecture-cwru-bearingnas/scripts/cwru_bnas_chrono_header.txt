@@ -1,0 +1,9 @@
+tag: bnas_chrono
+data_dir: /home/youss/workspace/GatewayNAS/active/datasets/CWRU_bearingnas_script_chronological
+started: 2026-10-05T20:51:41
+x_train (1600, 1, 512, 1), y_train (1600, 10), x_test (400, 1, 512, 1), y_test (400, 10)
+segments per class, train: [160, 160, 160, 160, 160, 160, 160, 160, 160, 160]
+segments per class, test: [40, 40, 40, 40, 40, 40, 40, 40, 40, 40]
+md5 of x_train.npy: 4cbf2a1c3a9b909d2161c5d944ce8cc7
+official GatewayNAS.py (no split parameter): confirmed
+protocol: batch_size=128, val_split=0.1 (default), epochs=500, lr=0.01, fixed architecture (6,4)

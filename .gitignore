@@ -47,3 +47,4 @@ datasets/
 *.tar
 *.tar.gz
 !docs/**/*.log
+docs/algorithm-audit/scripts/stm32tflm

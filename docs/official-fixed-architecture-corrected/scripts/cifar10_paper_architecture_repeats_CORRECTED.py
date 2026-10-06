@@ -16,15 +16,14 @@ unmodified train_resulting_architecture(16, 0.01, 100) and test_tflite_model.
 Each repeat's outputs are saved into its own repeat_N/ subfolder (prefixed cifar10_
 to avoid colliding with the VWW repeat_N/ folders already in this same directory).
 
-PROTOCOL CORRECTION: this script re-runs the same fixed-architecture check already
-done once for this dataset, but with the final-training protocol corrected. The
-first run (see the sibling docs/official-fixed-architecture/ folder) mistakenly
-used batch_size=16 and a 30% validation split, carried over from the search-phase
-convention. The paper's own stated final-training protocol (Section V-D) is
+PROTOCOL NOTE: this script re-runs the same fixed-architecture check already
+done once for this dataset, but with the final-training settings of the paper's text. The
+first run (see the sibling docs/official-fixed-architecture/ folder) followed the settings of the official image script
+(batch_size=16 and a 30% validation split). The paper's own stated final-training protocol (Section V) is
 batch_size=128, a 10% validation split, learning rate 1e-2, and 100 epochs (500
 for time series, not applicable here). This script uses batch_size=128 and leaves
 val_split at the GatewayNAS constructor's own default (0.1 = 10%), matching the
-paper's protocol, instead of overriding it to 0.3 as the first run did. Nothing
+paper's protocol, instead of the 0.3 used in the first run. Nothing
 else changes: same architecture, same official GatewayNAS.py, same data.
 """
 import sys, os, datetime, subprocess, re, json, shutil, inspect

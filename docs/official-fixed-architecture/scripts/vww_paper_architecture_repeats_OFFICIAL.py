@@ -9,7 +9,7 @@ self.path_to_images once for the training subset and once for the validation
 subset, both drawn from the SAME folder via validation_split=self.val_split,
 seed=11 -- this is the official code's own, one-and-only data-loading path.
 
-Deepak's instruction: do not let Algorithm 1-3 search run. Fix the architecture
+Design: do not let Algorithm 1-3 search run. Fix the architecture
 the PAPER itself found for VWW -- (k=8, c=3), the closest comparable row in
 Table IV (L412KBU3 target), 78.3% claimed accuracy -- and train it directly,
 repeated N_REPEATS times, to see the result. This isolates one variable: our

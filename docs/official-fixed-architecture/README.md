@@ -1,6 +1,6 @@
 # Fixed-Architecture Reproduction Check (Official Code Only)
 
-Separate line of work, distinct from the audit (`../algorithm-audit/`) and the Policy B/seed-control investigation (`../phase3-evaluation-policy/`). Uses none of this project's own corrections or reconstructions, only the plain official paper and official code.
+Separate line of work, distinct from the audit (`../algorithm-audit/`) and the Policy B/seed-control investigation (`../phase3-evaluation-policy/`). Uses none of this project's own corrections, only the plain official paper and official code. The CWRU data, which the official repository does not ship, was built with this project's own script (`src/prepare_cwru.py`).
 
 ## Read this first
 
@@ -11,11 +11,16 @@ Separate line of work, distinct from the audit (`../algorithm-audit/`) and the P
 
 All four render directly on GitHub. A Word copy (`.docx`) of each is also included for offline reading, same content.
 
+Follow-up work, in separate folders so that nothing here is overwritten:
+
+- **[`../official-fixed-architecture-corrected/`](../official-fixed-architecture-corrected/)** - the three image checks re-run with the final-training settings of the paper's text.
+- **[`../official-fixed-architecture-cwru-bearingnas/`](../official-fixed-architecture-cwru-bearingnas/)** - CWRU with the datasets built by BearingNAS's released script.
+
 ## The question
 
 For each dataset, Algorithm 1-3 search is not run. The architecture is fixed directly to whatever the paper itself reports for that dataset, not whatever this project's own search found, and trained directly with the plain official code, repeated several times. This isolates one variable: does the accuracy gap to the paper come from the search finding a different architecture, or does even the paper's own architecture fall short when trained here?
 
-## Results, all four datasets
+## Results, all four datasets (first round)
 
 | Dataset | Architecture | Mean accuracy | Range | Spread | Paper's value | Paper's value inside the range? |
 |---|---|---|---|---|---|---|
@@ -24,11 +29,11 @@ For each dataset, Algorithm 1-3 search is not run. The architecture is fixed dir
 | Melanoma | (k=9,c=4) | 90.98% | 90.80% - 91.40% | 0.60 pp | 90.0% | Below - 5 of 5 repeats exceed it |
 | CWRU | (k=6,c=4) | 94.00% | 86.25% - 97.92% | 11.67 pp | 99.5% | No - 0 of 5 repeats reach it |
 
-Four distinct patterns across four datasets, using the identical protocol each time. On VWW the paper's value is never reached, with a tight spread; on CIFAR-10 it falls inside the natural spread of outcomes; on Melanoma every repeat exceeds it; on CWRU it is never reached either, but with by far the widest spread of the four, consistent with CWRU's much smaller validation set. This is more consistent with something specific to each dataset than with a general property of the fixed-architecture protocol itself.
+Four distinct patterns across four datasets, using the same method each time (fixed architecture, official code, five repeats). On VWW the paper's value is never reached, with a tight spread; on CIFAR-10 it falls inside the natural spread of outcomes; on Melanoma every repeat exceeds it; on CWRU it is never reached either, but with by far the widest spread of the four, consistent with CWRU's much smaller validation set (about 95 segments). This is more consistent with something specific to each dataset than with a general property of the fixed-architecture protocol itself.
 
 On VWW, CIFAR-10, and Melanoma, Flash measured on the actual deployed model matches the paper's own claimed value almost exactly (within 37 bytes or less). RAM matches almost exactly on VWW and CIFAR-10, but on Melanoma the measured RAM is exactly half the paper's claimed value, an unexplained discrepancy. CWRU has no literal paper Flash or RAM figure to compare against; the only available reference is a corroborated estimate, not a Table VIII value. Full detail, protocol, and caveats are in each note above.
 
-Note: the VWW, CIFAR-10, and Melanoma checks used batch_size=16 and a 30% validation split for final training, mistakenly carried over from the search-phase convention rather than the paper's own stated final-training protocol (batch_size=128, 10% validation split). This was caught and corrected before the CWRU check was built, which uses the corrected protocol throughout. Whether to re-run the first three checks under the corrected protocol is an open decision.
+Final-training settings: for the three image datasets this round used the settings of the official script `search_with_images.py` (batch size 16, 30% validation split). The paper's text states different ones (batch size 128, 10% validation split), and the CWRU check of this round followed the paper's text. The three image checks were re-run with the paper's text and are compared repeat by repeat in [`../official-fixed-architecture-corrected/`](../official-fixed-architecture-corrected/). The CWRU result depends strongly on how the dataset is built; see [`../official-fixed-architecture-cwru-bearingnas/`](../official-fixed-architecture-cwru-bearingnas/).
 
 ## Reproducing this
 
@@ -38,4 +43,4 @@ This folder is kept isolated from every other script location in this project sp
 
 ## Status
 
-All four datasets complete, five repeats each. This line of work is done pending a decision on whether to re-run VWW, CIFAR-10, and Melanoma under the corrected final-training protocol.
+First round complete: all four datasets, five repeats each. The follow-up on the final-training settings is complete; the CWRU dataset follow-up is complete for the variants listed in its own README.
