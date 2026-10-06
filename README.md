@@ -18,7 +18,7 @@ This README is a short index. Each area of work has its own folder with its own 
 ## Repository structure
 
 - [`docs/reproduction_status.md`](docs/reproduction_status.md) - full dated log of every step, decision, and deviation in the paper reproduction, including confidence levels.
-- [`docs/tables/`](docs/tables/) - final reproduced tables (IV, V) from the paper reproduction.
+- [`docs/tables/`](docs/tables/) - final reproduced tables (IV, V) from the paper reproduction, and the CWRU search runs of Table VIII (`table_VIII.md`).
 - [`docs/algorithm-audit/`](docs/algorithm-audit/) - the 12-finding audit of Algorithms 1-3, the C.2 crash-bug fix, and supporting scripts.
 - [`docs/phase3-evaluation-policy/`](docs/phase3-evaluation-policy/) - the evaluation-averaging (Policy B) investigation, full arc from hypothesis to corrected negative result.
 - [`docs/official-fixed-architecture/`](docs/official-fixed-architecture/) - fixed-architecture reproduction checks using only the official paper and official code, per dataset (first round).
