@@ -14,6 +14,7 @@ This README is a short index. Each area of work has its own folder with its own 
 | Fixed-architecture reproduction checks | Trains the paper's own published architecture directly (no search), official code only, 5 repeats per dataset. First round: the three image datasets follow the official script's final-training settings (batch 16, 30% validation split), CWRU follows the paper's text | Complete, four datasets | [`docs/official-fixed-architecture/`](docs/official-fixed-architecture/) |
 | Final-training settings of the paper's text | Re-runs the three image checks with the paper's text (batch 128, 10% validation split) instead of the official script's settings, and compares the two repeat by repeat | Complete | [`docs/official-fixed-architecture-corrected/`](docs/official-fixed-architecture-corrected/) |
 | CWRU dataset construction | Same architecture, code and training on datasets built by the script released with BearingNAS (random split and chronological split), against the dataset built from the paper's text | Complete; variants isolating the sensor channel and the Normal recording not run | [`docs/official-fixed-architecture-cwru-bearingnas/`](docs/official-fixed-architecture-cwru-bearingnas/) |
+| Paper's architectures, paper's own protocol | Trains the paper's architectures directly, 3 runs per dataset on all four datasets, following the paper's text (min-max cell, augmentation, batch 128, 10% validation) and testing the int8 model; CWRU int8 loss analysed | Complete | [`docs/paper-protocol-reproduction/`](docs/paper-protocol-reproduction/) |
 
 ## Repository structure
 
@@ -24,6 +25,7 @@ This README is a short index. Each area of work has its own folder with its own 
 - [`docs/official-fixed-architecture/`](docs/official-fixed-architecture/) - fixed-architecture reproduction checks using only the official paper and official code, per dataset (first round).
 - [`docs/official-fixed-architecture-corrected/`](docs/official-fixed-architecture-corrected/) - the same checks on the three image datasets with the final-training settings of the paper's text, compared repeat by repeat with the first round.
 - [`docs/official-fixed-architecture-cwru-bearingnas/`](docs/official-fixed-architecture-cwru-bearingnas/) - CWRU checks with the datasets built by BearingNAS's released script, with scripts and dataset fingerprints.
+- [`docs/paper-protocol-reproduction/`](docs/paper-protocol-reproduction/) - the paper's architectures trained under the paper's own protocol (3 runs per dataset, int8 and float test), with scripts, raw results and the CWRU int8 analysis.
 - [`src/`](src/) - reproduction scripts: `prepare_cwru.py` (CWRU raw `.mat` to `.npy` pipeline), `patch_stratified_split_v3.py`/`v4.py` (fixes applied to the official `GatewayNAS.py`), plus earlier VWW/image-path scripts.
 - [`results/`](results/) - per-run archives (`run1_3epochs/` through `run6_full_paper_config/`): resulting architecture, TFLite model where preserved, and the exact modified `GatewayNAS.py`/`search_with_time_series.py` used for that run.
 - [`configs/`](configs/) - NAS hardware constraint configs per dataset.

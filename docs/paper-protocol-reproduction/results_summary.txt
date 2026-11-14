@@ -1,0 +1,12 @@
+cifar10 run1 : TEST int8  : 7220/10000 = 72.20 % TEST float : 7233/10000 = 72.33 %
+cifar10 run2 : TEST int8  : 7408/10000 = 74.08 % TEST float : 7385/10000 = 73.85 %
+cifar10 run3 : TEST int8  : 7235/10000 = 72.35 % TEST float : 7204/10000 = 72.04 %
+melanoma run1 : TEST int8  : 914/1000 = 91.40 % TEST float : 913/1000 = 91.30 %
+melanoma run2 : TEST int8  : 921/1000 = 92.10 % TEST float : 922/1000 = 92.20 %
+melanoma run3 : TEST int8  : 911/1000 = 91.10 % TEST float : 908/1000 = 90.80 %
+cwru run1 : TEST int8  : 202/240 = 84.17 % TEST float : 239/240 = 99.58 %
+cwru run2 : TEST int8  : 214/240 = 89.17 % TEST float : 239/240 = 99.58 %
+cwru run3 : TEST int8  : 193/240 = 80.42 % TEST float : 237/240 = 98.75 %
+vww run1 : TEST int8  : 6099/8059 = 75.68 % TEST float : 6200/8059 = 76.93 %
+vww run2 : TEST int8  : 6113/8059 = 75.85 % TEST float : 6097/8059 = 75.65 %
+vww run3 : TEST int8  : 6084/8059 = 75.49 % TEST float : 6181/8059 = 76.70 %
