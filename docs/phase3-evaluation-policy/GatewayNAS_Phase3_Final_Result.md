@@ -93,4 +93,5 @@ The full experimental chain — audit finding, initial (later corrected) ranking
 
 - Report this as a single, internally consistent negative result — the original positive ranking-stability finding does not survive the pipeline correction and should not be presented alongside this result as an open tension; it is superseded.
 - Finding A.2 (seed control) from the original audit remains untested as an alternative lever and has not been ruled out by this result.
+  *Update, 19 September 2026: A.2 was tested after this note and does not help; see [`A2_Seed_Control_Note.md`](./A2_Seed_Control_Note.md).*
 - The pipeline-mismatch discovery itself (Section 3) is a genuine, reportable methodological finding in its own right: it affected both the search and, as this note documents, the evaluation-policy measurement that motivated it — a caution for any future Phase-3-style experiment on this codebase to verify against the real, stratified pipeline from the start.

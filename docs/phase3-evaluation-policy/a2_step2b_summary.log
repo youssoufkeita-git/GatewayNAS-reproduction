@@ -1,0 +1,118 @@
+2026-09-19 07:25:43.592659: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-09-19 07:25:43.720103: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-09-19 07:25:44.173015: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-09-19 07:25:44.173206: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-09-19 07:25:44.266675: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-09-19 07:25:44.465883: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-09-19 07:25:44.468190: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-09-19 07:25:45.954969: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+=== A.2 Step 2b: minimal-hypothesis seed test (NO GatewayNAS.py changes) ===
+Architecture: (k=7, c=2)  N_RUNS=10  SEED=42 (same value, every run)
+CAUTION (worth stating before running, not after): this machine's TensorFlow
+already prints, on every import: "oneDNN custom operations are on. You may
+see slightly different numerical results due to floating-point round-off
+errors from different computation orders." This is a real, CPU-specific,
+thread-scheduling-dependent source of non-determinism that a random seed
+does NOT control. If this test fails to reproduce identical traces, that is
+a plausible reason -- not a bug in the seeding code.
+
+GatewayNAS.py supports split= parameter: True (must be True for this to be valid)
+
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  run 0: [0.5425347089767456, 0.5807291865348816, 0.5914351940155029]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  run 1: [0.5425347089767456, 0.5807291865348816, 0.5914351940155029]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  run 2: [0.5425347089767456, 0.5807291865348816, 0.5914351940155029]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  run 3: [0.5425347089767456, 0.5807291865348816, 0.5914351940155029]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  run 4: [0.5425347089767456, 0.5807291865348816, 0.5914351940155029]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  run 5: [0.5425347089767456, 0.5807291865348816, 0.5914351940155029]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  run 6: [0.5425347089767456, 0.5807291865348816, 0.5914351940155029]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  run 7: [0.5425347089767456, 0.5807291865348816, 0.5914351940155029]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  run 8: [0.5425347089767456, 0.5807291865348816, 0.5914351940155029]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  run 9: [0.5425347089767456, 0.5807291865348816, 0.5914351940155029]
+
+done: 10/10 runs, 312.0s wall-clock
+
+=== A.2 Step 2b results ===
+Per-run max_val_acc: [0.591435, 0.591435, 0.591435, 0.591435, 0.591435, 0.591435, 0.591435, 0.591435, 0.591435, 0.591435]
+Mean: 0.591435  Std: 0.000000
+Epoch 0: min=0.542535  max=0.542535  spread=0.000000
+Epoch 1: min=0.580729  max=0.580729  spread=0.000000
+Epoch 2: min=0.591435  max=0.591435  spread=0.000000
+
+=== Comparison to Step 2 (unseeded) baseline ===
+Step 2 (unseeded):  mean=0.6344  std=0.0105
+Step 2b (seeded):   mean=0.5914  std=0.0000
+Largest spread observed at any single epoch across the 10 'identically'-seeded runs: 0.000000
+
+CONCLUSION: runs are effectively IDENTICAL -- driver-level seeding (no GatewayNAS.py
+changes) already achieves determinism on this CPU-only machine. No dedicated A.2 copy needed.

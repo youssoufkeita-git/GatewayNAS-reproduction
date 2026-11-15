@@ -1,0 +1,121 @@
+2026-09-19 06:43:10.829736: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-09-19 06:43:10.943298: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-09-19 06:43:11.450260: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-09-19 06:43:11.450470: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-09-19 06:43:11.552993: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-09-19 06:43:11.764048: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-09-19 06:43:11.766609: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-09-19 06:43:18.499514: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+=== A.2 Step 2: Unseeded reproducibility baseline ===
+Architecture: (k=7, c=2) -- the official VWW baseline
+N_RUNS=10, epochs_per_run=3
+No np.random.seed(), no tf.random.set_seed(), no seeding of any kind is used
+anywhere in this script or in GatewayNAS.py -- this measures the CURRENT,
+UNMODIFIED official behavior, exactly as the real search already runs it.
+
+  [7,2] GatewayNAS.py supports split= parameter; using split=nas
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  [7,2] run 0: [0.5940393805503845, 0.6414930820465088, 0.6030092835426331]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  [7,2] run 1: [0.5873842835426331, 0.5769675970077515, 0.6467013955116272]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  [7,2] run 2: [0.5584490895271301, 0.5648148059844971, 0.6206597089767456]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  [7,2] run 3: [0.5393518805503845, 0.6223958134651184, 0.6504629850387573]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  [7,2] run 4: [0.5517939925193787, 0.6374421119689941, 0.6296296119689941]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  [7,2] run 5: [0.5364583134651184, 0.6388888955116272, 0.5147569179534912]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  [7,2] run 6: [0.5280671119689941, 0.6215277910232544, 0.6304976940155029]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  [7,2] run 7: [0.59375, 0.6310763955116272, 0.5989583134651184]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  [7,2] run 8: [0.5269097089767456, 0.5946180820465088, 0.6186342835426331]
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  [7,2] run 9: [0.6079282164573669, 0.5601851940155029, 0.6284722089767456]
+  [7,2] done: 10/10 runs succeeded, 10 models created, 0 failures, 318.1s wall-clock
+
+--- (k=7,c=2) UNSEEDED baseline: descriptive dispersion indicators (NOT a noise decomposition) ---
+Dispersion of epoch-1 accuracy across independent runs: 0.000845
+Dispersion across the 3 epochs of one run (includes the
+  learning-progression trend, not noise alone):         0.001354
+Ratio (descriptive only, not a noise-structure proof):  0.62
+
+--- Policy A (max, 3 cumulative epochs) vs. Policy B (mean, 3 independent 1-epoch runs) ---
+Policy A -- mean: 0.6344  std: 0.0105  cost: 3 epochs (1 model)
+Policy B -- expected: 0.5624  std of the mean: 0.0177  cost: 3 epochs (3 models, 1 epoch each)
+Same total epoch cost either way. Policy A's higher raw mean is expected and NOT
+evidence of being 'more accurate' -- max() carries an order-statistic bias, and
+Policy A also benefits from more cumulative learning per sample.
+
+=== A.2 Step 2 summary: per-run max_val_acc (the official metric) ===
+Values: [0.6415, 0.6467, 0.6207, 0.6505, 0.6374, 0.6389, 0.6305, 0.6311, 0.6186, 0.6285]
+Mean: 0.6344  Std: 0.0105
+
+Models created: 10  Failures: 0  Wall-clock: 318.1s (5.3 min)
+
+This Mean/Std pair is the UNSEEDED baseline. Step 3 will repeat this exact
+protocol with seeds fixed, on a dedicated A.2 copy of GatewayNAS.py -- the
+official one used here is never modified.

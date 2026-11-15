@@ -28,6 +28,13 @@ systematic off-by-one undercount in the same algorithm (Finding C.1),
 independently confirmed both by re-implementation (5,000 trials) and by
 executing the real, unmodified method directly (500 trials).
 
+Follow-up tests: Finding A.1 was tested as Policy B and Finding A.2 (seed
+control) as a separate three-step measurement; both are negative and are
+documented in [`../phase3-evaluation-policy/`](../phase3-evaluation-policy/)
+(A.2: [`A2_Seed_Control_Note.md`](../phase3-evaluation-policy/A2_Seed_Control_Note.md)).
+The A.2 scripts sit there, next to the stratified `GatewayNAS.py` they need;
+the `GatewayNAS.py` of this folder is the plain official file.
+
 ## Reproducing the findings
 
 All scripts are self-contained (the official, unmodified `GatewayNAS.py` is

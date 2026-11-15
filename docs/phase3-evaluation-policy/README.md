@@ -97,10 +97,23 @@ wrong-pipeline ranking-stability measurement),
 (search trajectory, all cross-checks), [`step4_summary.log`](./step4_summary.log)
 (training, test accuracy, RAM/Flash).
 
+## Seed control (Finding A.2)
+
+**[`A2_Seed_Control_Note.md`](./A2_Seed_Control_Note.md)** - does fixing the
+seed make the evaluation of a candidate more reliable? Same architecture
+(k=7, c=2), same stratified NAS subset and same `GatewayNAS.py` as above.
+A fixed seed makes one evaluation fully repeatable, but changing the seed
+value moves the score by about as much as the unseeded run-to-run spread, so
+seed control does not make the search's comparisons more reliable. Scripts:
+`scripts/a2_step2_unseeded_baseline.py`, `scripts/a2_step2b_seed_hypothesis_test.py`,
+`scripts/a2_step2c_seed_choice_variance.py`; log excerpts
+`a2_step2_summary.log`, `a2_step2b_summary.log`, `a2_step2c_summary.log`.
+
 ## Status
 
 Concluded. Single, internally consistent negative result — report it as such,
 not as two findings in tension. Finding A.2 (seed control) from the original
-audit remains an untested alternative lever. The pipeline-mismatch discovery
+audit was tested afterwards (19 September 2026) and does not help either: see
+[`A2_Seed_Control_Note.md`](./A2_Seed_Control_Note.md). The pipeline-mismatch discovery
 itself is a reportable methodological finding in its own right (see the
 note, Section 3).

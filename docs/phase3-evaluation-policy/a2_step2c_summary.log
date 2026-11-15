@@ -1,0 +1,112 @@
+2026-09-19 07:54:33.028506: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-09-19 07:54:33.148563: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-09-19 07:54:33.650944: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-09-19 07:54:33.651146: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-09-19 07:54:33.757393: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-09-19 07:54:33.967464: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-09-19 07:54:33.969681: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-09-19 07:54:35.501451: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+=== A.2 Step 2c: does the CHOICE of seed value matter? ===
+Architecture: (k=7, c=2)  Seeds to test: [0, 1, 7, 2024] (+ seed=42 reused from Step 2b)
+Reps per seed: 2 (just enough to reconfirm determinism per seed)
+
+GatewayNAS.py supports split= parameter: True (must be True)
+
+--- seed=0 ---
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  rep 0: trace=[0.559606, 0.648438, 0.644676]  max=0.648438
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  rep 1: trace=[0.559606, 0.648438, 0.644676]  max=0.648438
+  determinism check: spread across 2 reps = 0.000000 (CONFIRMED deterministic)
+--- seed=1 ---
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  rep 0: trace=[0.600405, 0.549479, 0.64265]  max=0.642650
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  rep 1: trace=[0.600405, 0.549479, 0.64265]  max=0.642650
+  determinism check: spread across 2 reps = 0.000000 (CONFIRMED deterministic)
+--- seed=7 ---
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  rep 0: trace=[0.578125, 0.589699, 0.640625]  max=0.640625
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  rep 1: trace=[0.578125, 0.589699, 0.640625]  max=0.640625
+  determinism check: spread across 2 reps = 0.000000 (CONFIRMED deterministic)
+--- seed=2024 ---
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  rep 0: trace=[0.582465, 0.635417, 0.657986]  max=0.657986
+
+NAS STRATIFIED DATASET
+==================================================
+Training images   : 8066
+Validation images : 3456
+Training classes  : notperson=4021, person=4045
+Validation classes: notperson=1723, person=1733
+  rep 1: trace=[0.582465, 0.635417, 0.657986]  max=0.657986
+  determinism check: spread across 2 reps = 0.000000 (CONFIRMED deterministic)
+
+done: 4 new seeds x 2 reps = 8 runs, 247.9s wall-clock
+
+=== A.2 Step 2c summary: per-seed mean max_val_acc (5 seeds total) ===
+  seed=42: 0.591435
+  seed=0: 0.648438
+  seed=1: 0.642650
+  seed=7: 0.640625
+  seed=2024: 0.657986
+
+Across-seed mean:  0.636227
+Across-seed std:   0.025930
+Across-seed range: [0.591435, 0.657986]
+
+=== Comparison to the unseeded baseline (Step 2, N=10 independent runs) ===
+Unseeded:            mean=0.6344  std=0.0105  range=[0.6186, 0.6505]
+Across 5 fixed seeds: mean=0.6362  std=0.0259  range=[0.5914, 0.6580]
+
+Across-seed std / unseeded std ratio: 2.47
+
+CONCLUSION: the choice of seed value introduces variance COMPARABLE to the natural
+unseeded run-to-run variance. Seed control does NOT reduce uncertainty for Algorithm 3's
+purposes -- it only relabels 'run-to-run noise' as 'seed-choice noise', hidden behind an
+illusion of per-candidate determinism. A dedicated seeded GatewayNAS.py copy would not be
+expected to produce a more reliable search on this basis alone.
