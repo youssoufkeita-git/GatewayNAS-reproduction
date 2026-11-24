@@ -1,0 +1,5 @@
+criterion,best val acc (100 ep),mean val acc last 10 ep,test acc of best ckpt
+official score (max val acc, 3 ep),0.5750,0.5113,0.5648
+val acc epoch 3,0.4469,0.3850,0.4074
+TSE E=1 (minus train loss ep 3),0.8041,0.6647,0.7500
+TSE E=3 (minus sum train loss),0.7822,0.6737,0.7613
