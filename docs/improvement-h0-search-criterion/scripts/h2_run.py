@@ -10,13 +10,18 @@ Rule of the official search (GatewayNAS_official_copy.py, search_process):
 H2 (own idea): patience P = number of failed doubling rounds tolerated before switching to refinement.
 P = 0 is exactly the official search. P = 1 tries one more doubling after the first failure.
 
+Protocol fixed before any measurement: P = 1 is the main hypothesis, P = 2 is a sensitivity analysis. P is never
+chosen by looking at the test accuracy, which is only used afterwards to judge the selected cells.
+
 Step 1  space     : search space of the real Melanoma constraints (STM32L412KB), taken from the official code.
 Step 2  table     : evaluate every cell (k,c) of the space several times with the exact search evaluation
                     (same worker as H0: QAT, batch 16, lr 1e-3, 3 epochs, 30% validation, score = max val acc).
 Step 3  simulate  : replay the official rule and the patience variants many times by drawing, for each evaluation,
                     one of the measured scores of the cell (each real evaluation retrains from scratch, so draws are
-                    independent). Reports the distribution of the selected cell, the number of evaluations and,
-                    when final-training results exist (h0_train.jsonl), the expected final test accuracy.
+                    independent). One "world" = one measured score per cell, shared by all variants of a simulation (paired
+                    comparison: the variants differ only by the decision rule). Reports the distribution of the selected
+                    cell, the number of evaluations, the simulated search time (from the measured durations) and, when
+                    final-training results exist (h0_train.jsonl), the expected final accuracy (test and validation).
 
 Usage (from the scripts folder):
   python h2_run.py space
@@ -124,64 +129,94 @@ def search(space_set, ev, patience):
 
 
 def cell_scores(a):
-    S = load(a.out, "h0_search.jsonl")
-    d = {}
-    for r in S:
+    S = [r for r in load(a.out, "h0_search.jsonl") if r["rep"] < a.reps]
+    d, sec = {}, {}
+    for r in sorted(S, key=lambda r: r["rep"]):
         d.setdefault((r["k"], r["c"]), []).append(r["score"])
-    return d, S
+        sec.setdefault((r["k"], r["c"]), []).append(r["seconds"])
+    return d, {key: float(np.mean(v)) for key, v in sec.items()}
 
 
 def truth_table(a):
     T = load(a.out, "h0_train.jsonl")
-    d = {}
+    tabs = {"test": {}, "val_last10": {}}
+    ntr = {}
     for r in T:
+        key = (r["k"], r["c"])
         if r.get("test_acc") is not None:
-            d.setdefault((r["k"], r["c"]), []).append(r["test_acc"])
-    return {key: float(np.mean(v)) for key, v in d.items()}, {key: len(v) for key, v in d.items()}
+            tabs["test"].setdefault(key, []).append(r["test_acc"])
+            ntr[key] = ntr.get(key, 0) + 1
+        if r.get("val_last10") is not None:
+            tabs["val_last10"].setdefault(key, []).append(r["val_last10"])
+    return {m: {key: float(np.mean(v)) for key, v in d.items()} for m, d in tabs.items()}, ntr
 
 
 def simulate(a):
     cells = load_space(a)
-    sc, S = cell_scores(a)
-    missing = [c for c in cells if len(sc.get(c, [])) < 2]
+    sc, sec = cell_scores(a)
+    missing = [c for c in cells if len(sc.get(c, [])) < a.reps]
     if missing:
-        sys.exit(f"{len(missing)} cells have fewer than 2 evaluations (first: {missing[:5]}): run 'table' first")
-    nreps = min(len(sc[c]) for c in cells)
+        sys.exit(f"{len(missing)} cells have fewer than {a.reps} evaluations (first: {missing[:5]}): "
+                 f"run 'python h2_run.py table --reps {a.reps}' first")
     space_set = set(cells)
     rng = np.random.default_rng(a.seed)
     truth, ntrain = truth_table(a)
+    tt, tv = truth["test"], truth["val_last10"]
+    cn = json.load(open(os.path.join(a.out, "search_space.json")))["constraints"]
 
-    print(f"search space: {len(cells)} cells; evaluations per cell: min {nreps}, max {max(len(sc[c]) for c in cells)}")
+    print(f"search space: {len(cells)} cells; exactly {a.reps} evaluations per cell")
     sds = [np.std(sc[c], ddof=1) for c in cells]
     print(f"noise of the search score between repeats of the same cell: mean std = {np.mean(sds):.4f}, "
           f"max {np.max(sds):.4f}")
-    print(f"\nsimulations per variant: {a.sims}")
-    results = {}
-    for p in a.patiences:
-        ch, ne = Counter(), []
-        for _ in range(a.sims):
+    print(f"time budget of the search script: {cn['time_budget']} s (not binding if the simulated search is shorter)")
+    print(f"\nsimulated worlds: {a.sims} (each world is shared by all variants, paired comparison)")
+    chosen = {p: [] for p in a.patiences}
+    nev = {p: [] for p in a.patiences}
+    secs = {p: [] for p in a.patiences}
+    for _ in range(a.sims):
+        world = {c: sc[c][int(rng.integers(a.reps))] for c in cells}
+        for p in a.patiences:
+            acc = [0.0]
+
             def ev(k, c):
-                v = sc[(k, c)]
-                return v[int(rng.integers(len(v)))]
+                acc[0] += sec[(k, c)]
+                return world[(k, c)]
             cell, n = search(space_set, ev, p)
-            ch[cell] += 1
-            ne.append(n)
-        results[p] = (ch, float(np.mean(ne)))
-        tot = sum(ch.values())
+            chosen[p].append(cell)
+            nev[p].append(n)
+            secs[p].append(acc[0])
+    for p in a.patiences:
+        ch = Counter(chosen[p])
+        tot = a.sims
         print(f"\n=== patience {p}{' (official search)' if p == 0 else ''} ===")
-        print(f"mean number of evaluations: {np.mean(ne):.1f}  (min {min(ne)}, max {max(ne)})")
-        print("selected cell : probability | mean search score | final test acc (n trainings)")
+        print(f"mean evaluations: {np.mean(nev[p]):.1f} (min {min(nev[p])}, max {max(nev[p])}); "
+              f"mean simulated search time: {np.mean(secs[p]) / 60:.1f} min")
+        print("selected cell : probability | mean search score | final test acc (n trainings) | val last10")
         for cell, n in ch.most_common(a.top):
-            t = f"{truth[cell]:.4f} ({ntrain[cell]})" if cell in truth else "not trained"
-            print(f"  (k={cell[0]:2d}, c={cell[1]})   {n / tot:6.3f} | {np.mean(sc[cell]):.3f} | {t}")
-        cov = sum(n for cell, n in ch.items() if cell in truth) / tot
-        if cov > 0:
-            ex = sum(n * truth[cell] for cell, n in ch.items() if cell in truth) / sum(
-                n for cell, n in ch.items() if cell in truth)
-            print(f"expected final test accuracy of the selected cell: {ex:.4f} (probability mass with a known "
-                  f"truth: {cov:.2f})")
-    need = sorted({cell for p in a.patiences for cell, n in results[p][0].items()
-                   if n / a.sims >= a.min_prob and cell not in truth})
+            t = f"{tt[cell]:.4f} ({ntrain.get(cell, 0)})" if cell in tt else "not trained"
+            v = f"{tv[cell]:.4f}" if cell in tv else "n/a"
+            print(f"  (k={cell[0]:2d}, c={cell[1]})   {n / tot:6.3f} | {np.mean(sc[cell]):.3f} | {t} | {v}")
+        for name, tab in (("test", tt), ("val last10", tv)):
+            known = [tab[x] for x in chosen[p] if x in tab]
+            if known:
+                print(f"expected final accuracy ({name}) of the selected cell: {np.mean(known):.4f} "
+                      f"(worlds with a known truth: {len(known) / tot:.2f})")
+    if 0 in chosen:
+        for p in a.patiences:
+            if p == 0:
+                continue
+            same = np.mean([x == y for x, y in zip(chosen[0], chosen[p])])
+            print(f"\n--- paired comparison, patience {p} against official ---")
+            print(f"probability that the selected cell is the same: {same:.3f}")
+            for name, tab in (("test", tt), ("val last10", tv)):
+                d = [tab[y] - tab[x] for x, y in zip(chosen[0], chosen[p]) if x in tab and y in tab]
+                if d:
+                    print(f"final accuracy ({name}), patience {p} minus official, paired: mean {np.mean(d):+.4f}, "
+                          f"std {np.std(d):.4f}, share of worlds with a gain {np.mean([v > 0 for v in d]):.3f}, "
+                          f"share with a loss {np.mean([v < 0 for v in d]):.3f} (worlds with both truths known: "
+                          f"{len(d) / a.sims:.2f})")
+    need = sorted({cell for p in a.patiences for cell, n in Counter(chosen[p]).items()
+                   if n / a.sims >= a.min_prob and cell not in tt})
     if need:
         arg = ",".join(f"{k}:{c}" for k, c in need)
         print(f"\ncells selected with probability >= {a.min_prob} and without final training: {len(need)}")
@@ -189,9 +224,8 @@ def simulate(a):
         print(f"  python h0_run.py run --candidates {arg} --search-reps 0 --train-reps 3 --out {a.out}")
     rows = ["patience,k,c,probability"]
     for p in a.patiences:
-        tot = sum(results[p][0].values())
-        for cell, n in sorted(results[p][0].items()):
-            rows.append(f"{p},{cell[0]},{cell[1]},{n / tot:.4f}")
+        for cell, n in sorted(Counter(chosen[p]).items()):
+            rows.append(f"{p},{cell[0]},{cell[1]},{n / a.sims:.4f}")
     open(os.path.join(a.out, "h2_selection_probabilities.csv"), "w").write("\n".join(rows) + "\n")
 
 
