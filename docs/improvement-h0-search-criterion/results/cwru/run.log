@@ -1,0 +1,120 @@
+SEARCH k=1 c=1 rep=0 epochs=50 score=0.372
+SEARCH k=2 c=2 rep=0 epochs=50 score=0.719
+SEARCH k=2 c=4 rep=0 epochs=50 score=0.916
+SEARCH k=2 c=6 rep=0 epochs=50 score=0.754
+SEARCH k=3 c=3 rep=0 epochs=50 score=0.839
+SEARCH k=3 c=5 rep=0 epochs=50 score=0.716
+SEARCH k=4 c=3 rep=0 epochs=50 score=0.628
+SEARCH k=4 c=4 rep=0 epochs=50 score=0.712
+SEARCH k=4 c=6 rep=0 epochs=50 score=0.898
+SEARCH k=5 c=4 rep=0 epochs=50 score=0.895
+SEARCH k=6 c=3 rep=0 epochs=50 score=0.67
+SEARCH k=6 c=4 rep=0 epochs=50 score=0.723
+SEARCH k=6 c=6 rep=0 epochs=50 score=0.979
+SEARCH k=7 c=5 rep=0 epochs=50 score=0.993
+SEARCH k=8 c=4 rep=0 epochs=50 score=0.979
+SEARCH k=8 c=6 rep=0 epochs=50 score=0.989
+SEARCH k=9 c=5 rep=0 epochs=50 score=1.0
+SEARCH k=10 c=4 rep=0 epochs=50 score=1.0
+SEARCH k=12 c=5 rep=0 epochs=50 score=0.993
+SEARCH k=14 c=4 rep=0 epochs=50 score=0.993
+SEARCH k=1 c=1 rep=1 epochs=50 score=0.351
+SEARCH k=2 c=2 rep=1 epochs=50 score=0.565
+SEARCH k=2 c=4 rep=1 epochs=50 score=0.895
+SEARCH k=2 c=6 rep=1 epochs=50 score=0.884
+SEARCH k=3 c=3 rep=1 epochs=50 score=0.646
+SEARCH k=3 c=5 rep=1 epochs=50 score=0.961
+SEARCH k=4 c=3 rep=1 epochs=50 score=0.582
+SEARCH k=4 c=4 rep=1 epochs=50 score=0.723
+SEARCH k=4 c=6 rep=1 epochs=50 score=0.898
+SEARCH k=5 c=4 rep=1 epochs=50 score=0.6
+SEARCH k=6 c=3 rep=1 epochs=50 score=0.681
+SEARCH k=6 c=4 rep=1 epochs=50 score=0.905
+SEARCH k=6 c=6 rep=1 epochs=50 score=0.968
+SEARCH k=7 c=5 rep=1 epochs=50 score=0.982
+SEARCH k=8 c=4 rep=1 epochs=50 score=0.979
+SEARCH k=8 c=6 rep=1 epochs=50 score=0.993
+SEARCH k=9 c=5 rep=1 epochs=50 score=0.996
+SEARCH k=10 c=4 rep=1 epochs=50 score=0.94
+SEARCH k=12 c=5 rep=1 epochs=50 score=1.0
+SEARCH k=14 c=4 rep=1 epochs=50 score=1.0
+SEARCH k=1 c=1 rep=2 epochs=50 score=0.393
+SEARCH k=2 c=2 rep=2 epochs=50 score=0.446
+SEARCH k=2 c=4 rep=2 epochs=50 score=0.786
+SEARCH k=2 c=6 rep=2 epochs=50 score=0.909
+SEARCH k=3 c=3 rep=2 epochs=50 score=0.719
+SEARCH k=3 c=5 rep=2 epochs=50 score=0.786
+SEARCH k=4 c=3 rep=2 epochs=50 score=0.821
+SEARCH k=4 c=4 rep=2 epochs=50 score=0.674
+SEARCH k=4 c=6 rep=2 epochs=50 score=0.951
+SEARCH k=5 c=4 rep=2 epochs=50 score=0.902
+SEARCH k=6 c=3 rep=2 epochs=50 score=0.709
+SEARCH k=6 c=4 rep=2 epochs=50 score=0.909
+SEARCH k=6 c=6 rep=2 epochs=50 score=0.972
+SEARCH k=7 c=5 rep=2 epochs=50 score=0.996
+SEARCH k=8 c=4 rep=2 epochs=50 score=0.881
+SEARCH k=8 c=6 rep=2 epochs=50 score=0.993
+SEARCH k=9 c=5 rep=2 epochs=50 score=1.0
+SEARCH k=10 c=4 rep=2 epochs=50 score=0.832
+SEARCH k=12 c=5 rep=2 epochs=50 score=1.0
+SEARCH k=14 c=4 rep=2 epochs=50 score=0.993
+TRAIN k=1 c=1 rep=0 best_val=0.7474 float=0.6667 int8_trunc=0.3625 int8_round=0.5208
+TRAIN k=2 c=2 rep=0 best_val=0.5789 float=0.6000 int8_trunc=0.4167 int8_round=0.5917
+TRAIN k=2 c=4 rep=0 best_val=1.0000 float=0.9917 int8_trunc=0.9917 int8_round=0.9708
+TRAIN k=2 c=6 rep=0 best_val=1.0000 float=0.9458 int8_trunc=0.6708 int8_round=0.9292
+TRAIN k=3 c=3 rep=0 best_val=0.9895 float=0.9708 int8_trunc=0.8000 int8_round=0.9125
+TRAIN k=3 c=5 rep=0 best_val=0.9895 float=0.9667 int8_trunc=0.7667 int8_round=0.9458
+TRAIN k=4 c=3 rep=0 best_val=0.9789 float=0.9750 int8_trunc=0.7708 int8_round=0.8542
+TRAIN k=4 c=4 rep=0 best_val=1.0000 float=1.0000 int8_trunc=0.9667 int8_round=1.0000
+TRAIN k=4 c=6 rep=0 best_val=1.0000 float=0.9875 int8_trunc=0.9083 int8_round=0.9833
+TRAIN k=5 c=4 rep=0 best_val=1.0000 float=0.9917 int8_trunc=0.6458 int8_round=0.9208
+TRAIN k=6 c=3 rep=0 best_val=1.0000 float=0.9958 int8_trunc=0.8667 int8_round=0.9708
+TRAIN k=6 c=4 rep=0 best_val=1.0000 float=1.0000 int8_trunc=0.8125 int8_round=0.7750
+TRAIN k=6 c=6 rep=0 best_val=1.0000 float=0.9875 int8_trunc=0.9667 int8_round=0.9875
+TRAIN k=7 c=5 rep=0 best_val=1.0000 float=0.9958 int8_trunc=0.8375 int8_round=0.9292
+TRAIN k=8 c=4 rep=0 best_val=1.0000 float=0.9583 int8_trunc=0.7083 int8_round=0.7375
+TRAIN k=8 c=6 rep=0 best_val=1.0000 float=0.9500 int8_trunc=0.8250 int8_round=0.9042
+TRAIN k=9 c=5 rep=0 best_val=1.0000 float=0.9708 int8_trunc=0.8208 int8_round=0.9333
+TRAIN k=10 c=4 rep=0 best_val=1.0000 float=0.9833 int8_trunc=0.8583 int8_round=0.9625
+TRAIN k=12 c=5 rep=0 best_val=1.0000 float=0.9958 int8_trunc=0.8750 int8_round=0.9750
+TRAIN k=14 c=4 rep=0 best_val=1.0000 float=0.9917 int8_trunc=0.9583 int8_round=0.9917
+TRAIN k=1 c=1 rep=1 best_val=0.6947 float=0.6583 int8_trunc=0.6083 int8_round=0.6042
+TRAIN k=2 c=2 rep=1 best_val=0.5368 float=0.6000 int8_trunc=0.4917 int8_round=0.5458
+TRAIN k=2 c=4 rep=1 best_val=0.9895 float=0.9333 int8_trunc=0.8583 int8_round=0.9250
+TRAIN k=2 c=6 rep=1 best_val=1.0000 float=0.9458 int8_trunc=0.6250 int8_round=0.7875
+TRAIN k=3 c=3 rep=1 best_val=1.0000 float=0.9958 int8_trunc=1.0000 int8_round=0.9958
+TRAIN k=3 c=5 rep=1 best_val=1.0000 float=0.9917 int8_trunc=0.8583 int8_round=0.9542
+TRAIN k=4 c=3 rep=1 best_val=0.9895 float=0.9833 int8_trunc=0.9167 int8_round=0.9875
+TRAIN k=4 c=4 rep=1 best_val=1.0000 float=0.9833 int8_trunc=0.8875 int8_round=0.9417
+TRAIN k=4 c=6 rep=1 best_val=1.0000 float=0.9625 int8_trunc=0.4917 int8_round=0.9333
+TRAIN k=5 c=4 rep=1 best_val=0.9895 float=0.9958 int8_trunc=0.9583 int8_round=0.9583
+TRAIN k=6 c=3 rep=1 best_val=1.0000 float=0.9917 int8_trunc=0.9875 int8_round=1.0000
+TRAIN k=6 c=4 rep=1 best_val=1.0000 float=0.9750 int8_trunc=0.6917 int8_round=0.9042
+TRAIN k=6 c=6 rep=1 best_val=0.9895 float=0.9917 int8_trunc=0.7417 int8_round=0.8917
+TRAIN k=7 c=5 rep=1 best_val=1.0000 float=0.9958 int8_trunc=0.8750 int8_round=0.9250
+TRAIN k=8 c=4 rep=1 best_val=1.0000 float=0.9667 int8_trunc=0.7458 int8_round=0.9125
+TRAIN k=8 c=6 rep=1 best_val=1.0000 float=1.0000 int8_trunc=0.9458 int8_round=0.8542
+TRAIN k=9 c=5 rep=1 best_val=1.0000 float=0.9958 int8_trunc=0.9125 int8_round=0.9958
+TRAIN k=10 c=4 rep=1 best_val=1.0000 float=0.9958 int8_trunc=0.7917 int8_round=0.8250
+TRAIN k=12 c=5 rep=1 best_val=1.0000 float=0.9917 int8_trunc=0.7667 int8_round=0.8625
+TRAIN k=14 c=4 rep=1 best_val=1.0000 float=0.9750 int8_trunc=0.9125 int8_round=0.9583
+TRAIN k=1 c=1 rep=2 best_val=0.6947 float=0.6667 int8_trunc=0.4917 int8_round=0.6542
+TRAIN k=2 c=2 rep=2 best_val=0.7895 float=0.8208 int8_trunc=0.6875 int8_round=0.9333
+TRAIN k=2 c=4 rep=2 best_val=1.0000 float=0.9792 int8_trunc=0.5792 int8_round=0.9417
+TRAIN k=2 c=6 rep=2 best_val=1.0000 float=0.9333 int8_trunc=0.8875 int8_round=0.9083
+TRAIN k=3 c=3 rep=2 best_val=0.9895 float=0.9833 int8_trunc=0.9833 int8_round=0.9583
+TRAIN k=3 c=5 rep=2 best_val=1.0000 float=0.9708 int8_trunc=0.7208 int8_round=0.9833
+TRAIN k=4 c=3 rep=2 best_val=1.0000 float=0.9833 int8_trunc=0.9625 int8_round=0.9583
+TRAIN k=4 c=4 rep=2 best_val=1.0000 float=0.9750 int8_trunc=0.6375 int8_round=0.8708
+TRAIN k=4 c=6 rep=2 best_val=0.9895 float=0.9458 int8_trunc=0.8375 int8_round=0.9667
+TRAIN k=5 c=4 rep=2 best_val=1.0000 float=1.0000 int8_trunc=0.8042 int8_round=0.9500
+TRAIN k=6 c=3 rep=2 best_val=1.0000 float=0.9875 int8_trunc=0.8000 int8_round=0.8542
+TRAIN k=6 c=4 rep=2 best_val=1.0000 float=0.9958 int8_trunc=0.9333 int8_round=0.9958
+TRAIN k=6 c=6 rep=2 best_val=1.0000 float=0.9500 int8_trunc=0.8750 int8_round=0.9750
+TRAIN k=7 c=5 rep=2 best_val=1.0000 float=0.9958 int8_trunc=0.8292 int8_round=0.9708
+TRAIN k=8 c=4 rep=2 best_val=1.0000 float=1.0000 int8_trunc=0.8500 int8_round=0.9667
+TRAIN k=8 c=6 rep=2 best_val=1.0000 float=0.9458 int8_trunc=0.5583 int8_round=0.9625
+TRAIN k=9 c=5 rep=2 best_val=1.0000 float=0.9792 int8_trunc=0.8292 int8_round=0.9750
+TRAIN k=10 c=4 rep=2 best_val=1.0000 float=1.0000 int8_trunc=0.8875 int8_round=0.9000
+TRAIN k=12 c=5 rep=2 best_val=1.0000 float=0.9875 int8_trunc=0.7458 int8_round=0.9083
+TRAIN k=14 c=4 rep=2 best_val=1.0000 float=0.9708 int8_trunc=0.9208 int8_round=1.0000
