@@ -1,0 +1,2835 @@
+1/1 [==============================] - ETA: 0s - loss: 1.3991 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3991 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 1, 'c': 0, 'RAM': 8192, 'Flash': 2952, 'MACC': 27650, 'params': 36}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3988 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.3988 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 1, 'c': 1, 'RAM': 8704, 'Flash': 3976, 'MACC': 32260, 'params': 66}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5657 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.5657 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 1, 'c': 2, 'RAM': 9216, 'Flash': 5040, 'MACC': 35718, 'params': 137}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3937 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3937 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 1, 'c': 3, 'RAM': 9728, 'Flash': 6184, 'MACC': 37448, 'params': 267}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5648 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.5648 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 1, 'c': 4, 'RAM': 10240, 'Flash': 7424, 'MACC': 38170, 'params': 474}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 1, 'c': 5, 'RAM': 10752, 'Flash': 8376, 'MACC': 38442, 'params': 776}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 10s 10s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 1, 'c': '6 (Not feasible)', 'RAM': 10752, 'Flash': 8784, 'MACC': 38442, 'params': 776}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4640 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.4640 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 2, 'c': 0, 'RAM': 8192, 'Flash': 3016, 'MACC': 55300, 'params': 70}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4736 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4736 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 2, 'c': 1, 'RAM': 8704, 'Flash': 4152, 'MACC': 73736, 'params': 166}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.7716 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.7716 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 2, 'c': 2, 'RAM': 9216, 'Flash': 5464, 'MACC': 87564, 'params': 416}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3872 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3872 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 2, 'c': 3, 'RAM': 9728, 'Flash': 7040, 'MACC': 94480, 'params': 892}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4081 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4081 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 2, 'c': 4, 'RAM': 10240, 'Flash': 8864, 'MACC': 97074, 'params': 1587}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 2, 'c': 5, 'RAM': 10752, 'Flash': 10880, 'MACC': 97886, 'params': 2449}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 2, 'c': '6 (Not feasible)', 'RAM': 10752, 'Flash': 10880, 'MACC': 97886, 'params': 2449}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3882 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3882 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 3, 'c': 0, 'RAM': 8192, 'Flash': 3064, 'MACC': 82950, 'params': 104}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4061 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4061 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 3, 'c': 1, 'RAM': 8704, 'Flash': 4352, 'MACC': 124428, 'params': 302}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4472 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4472 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 3, 'c': 2, 'RAM': 9216, 'Flash': 6024, 'MACC': 155538, 'params': 839}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5299 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.5299 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 3, 'c': 3, 'RAM': 9728, 'Flash': 8256, 'MACC': 171096, 'params': 1877}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4597 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.4597 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 3, 'c': 4, 'RAM': 10240, 'Flash': 11080, 'MACC': 177148, 'params': 3463}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 3, 'c': 5, 'RAM': 11264, 'Flash': 14320, 'MACC': 179040, 'params': 5430}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 3, 'c': '6 (Not feasible)', 'RAM': 11264, 'Flash': 14320, 'MACC': 179040, 'params': 5430}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3911 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3911 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 4, 'c': 0, 'RAM': 9216, 'Flash': 3128, 'MACC': 110600, 'params': 138}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4590 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4590 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 4, 'c': 1, 'RAM': 9728, 'Flash': 4600, 'MACC': 184336, 'params': 474}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4709 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4709 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 4, 'c': 2, 'RAM': 10240, 'Flash': 6728, 'MACC': 239640, 'params': 1406}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4198 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4198 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 4, 'c': 3, 'RAM': 10752, 'Flash': 9696, 'MACC': 265566, 'params': 3107}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4744 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.4744 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 4, 'c': 4, 'RAM': 11776, 'Flash': 13392, 'MACC': 274750, 'params': 5491}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 4, 'c': 5, 'RAM': 12288, 'Flash': 17752, 'MACC': 277661, 'params': 8497}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 4, 'c': '6 (Not feasible)', 'RAM': 12288, 'Flash': 17752, 'MACC': 277661, 'params': 8497}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3864 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3864 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 5, 'c': 0, 'RAM': 10240, 'Flash': 3176, 'MACC': 138250, 'params': 172}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5384 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.5384 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 5, 'c': 1, 'RAM': 10752, 'Flash': 4872, 'MACC': 253460, 'params': 682}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.9206 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.9206 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 5, 'c': 2, 'RAM': 11776, 'Flash': 7576, 'MACC': 339870, 'params': 2117}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5513 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.5513 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 5, 'c': 3, 'RAM': 12288, 'Flash': 11600, 'MACC': 380918, 'params': 4785}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.6467 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.6467 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 5, 'c': 4, 'RAM': 12800, 'Flash': 16904, 'MACC': 395972, 'params': 8663}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 5, 'c': 5, 'RAM': 13312, 'Flash': 23256, 'MACC': 400728, 'params': 13539}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 5, 'c': '6 (Not feasible)', 'RAM': 13312, 'Flash': 23256, 'MACC': 400728, 'params': 13539}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4107 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4107 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 6, 'c': 0, 'RAM': 11264, 'Flash': 3240, 'MACC': 165900, 'params': 206}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.7626 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.7626 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 6, 'c': 1, 'RAM': 11776, 'Flash': 5192, 'MACC': 331800, 'params': 926}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4264 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4264 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 6, 'c': 2, 'RAM': 12800, 'Flash': 8568, 'MACC': 456228, 'params': 2972}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3920 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3920 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 6, 'c': 3, 'RAM': 13312, 'Flash': 13872, 'MACC': 515854, 'params': 6823}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4069 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.4069 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 6, 'c': 4, 'RAM': 13824, 'Flash': 20912, 'MACC': 537388, 'params': 12341}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 6, 'c': 5, 'RAM': 14336, 'Flash': 29168, 'MACC': 543944, 'params': 19037}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 6, 'c': '6 (Not feasible)', 'RAM': 14336, 'Flash': 29168, 'MACC': 543944, 'params': 19037}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4023 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4023 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 7, 'c': 0, 'RAM': 12288, 'Flash': 3296, 'MACC': 193550, 'params': 240}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3873 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.3873 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 7, 'c': 1, 'RAM': 13312, 'Flash': 5536, 'MACC': 419356, 'params': 1206}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3881 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3881 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 7, 'c': 2, 'RAM': 13824, 'Flash': 9704, 'MACC': 588714, 'params': 3971}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4195 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4195 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 7, 'c': 3, 'RAM': 14336, 'Flash': 16496, 'MACC': 670374, 'params': 9221}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4594 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.4594 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 7, 'c': 4, 'RAM': 14848, 'Flash': 25832, 'MACC': 700514, 'params': 16917}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 7, 'c': 5, 'RAM': 15872, 'Flash': 36888, 'MACC': 709725, 'params': 26293}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 7, 'c': '6 (Not feasible)', 'RAM': 15872, 'Flash': 36888, 'MACC': 709725, 'params': 26293}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5008 - accuracy: 0.0000e+001/1 [==============================] - 6s 6s/step - loss: 1.5008 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 8, 'c': 0, 'RAM': 13312, 'Flash': 3352, 'MACC': 221200, 'params': 274}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3983 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3983 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 8, 'c': 1, 'RAM': 14336, 'Flash': 5920, 'MACC': 516128, 'params': 1522}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.6099 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.6099 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 8, 'c': 2, 'RAM': 14848, 'Flash': 10984, 'MACC': 737328, 'params': 5114}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3951 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3951 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 8, 'c': 3, 'RAM': 15360, 'Flash': 19240, 'MACC': 841020, 'params': 11756}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4895 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.4895 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 8, 'c': 4, 'RAM': 15872, 'Flash': 30296, 'MACC': 877748, 'params': 21114}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 8, 'c': 5, 'RAM': 16896, 'Flash': 43584, 'MACC': 889076, 'params': 32627}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 8, 'c': '6 (Not feasible)', 'RAM': 16896, 'Flash': 43584, 'MACC': 889076, 'params': 32627}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 6s 6s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 9, 'c': 0, 'RAM': 14848, 'Flash': 3408, 'MACC': 248850, 'params': 308}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.6059 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.6059 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 9, 'c': 1, 'RAM': 15360, 'Flash': 6336, 'MACC': 622116, 'params': 1874}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4564 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4564 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 9, 'c': 2, 'RAM': 15872, 'Flash': 12408, 'MACC': 902070, 'params': 6401}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4133 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4133 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 9, 'c': 3, 'RAM': 16384, 'Flash': 22560, 'MACC': 1034276, 'params': 14847}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.8877 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.8877 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 9, 'c': 4, 'RAM': 17408, 'Flash': 36520, 'MACC': 1082022, 'params': 26986}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 9, 'c': 5, 'RAM': 17920, 'Flash': 53360, 'MACC': 1096770, 'params': 41944}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 9, 'c': '6 (Not feasible)', 'RAM': 17920, 'Flash': 53360, 'MACC': 1096770, 'params': 41944}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4594 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4594 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 10, 'c': 0, 'RAM': 15872, 'Flash': 3472, 'MACC': 276500, 'params': 342}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3888 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3888 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 10, 'c': 1, 'RAM': 16384, 'Flash': 6800, 'MACC': 737320, 'params': 2262}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 2.4626 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 2.4626 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 10, 'c': 2, 'RAM': 16896, 'Flash': 13984, 'MACC': 1082940, 'params': 7832}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4197 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.4197 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 10, 'c': 3, 'RAM': 17408, 'Flash': 26240, 'MACC': 1247116, 'params': 18298}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5521 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.5521 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 10, 'c': 4, 'RAM': 18432, 'Flash': 43088, 'MACC': 1305950, 'params': 33229}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 10, 'c': 5, 'RAM': 19456, 'Flash': 63104, 'MACC': 1323758, 'params': 51267}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 10, 'c': '6 (Not feasible)', 'RAM': 19456, 'Flash': 63104, 'MACC': 1323758, 'params': 51267}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4126 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4126 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 11, 'c': 0, 'RAM': 16896, 'Flash': 3520, 'MACC': 304150, 'params': 376}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4024 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4024 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 11, 'c': 1, 'RAM': 17408, 'Flash': 7288, 'MACC': 861740, 'params': 2686}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5433 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.5433 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 11, 'c': 2, 'RAM': 17920, 'Flash': 15696, 'MACC': 1279938, 'params': 9407}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4130 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.4130 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 11, 'c': 3, 'RAM': 18944, 'Flash': 30280, 'MACC': 1479540, 'params': 22109}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4641 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.4641 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 11, 'c': 4, 'RAM': 19456, 'Flash': 50704, 'MACC': 1552128, 'params': 40505}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 11, 'c': 5, 'RAM': 20480, 'Flash': 75088, 'MACC': 1574166, 'params': 62798}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 11, 'c': '6 (Not feasible)', 'RAM': 20480, 'Flash': 75088, 'MACC': 1574166, 'params': 62798}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4840 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4840 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 12, 'c': 0, 'RAM': 17920, 'Flash': 3584, 'MACC': 331800, 'params': 410}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5737 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.5737 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 12, 'c': 1, 'RAM': 18432, 'Flash': 7824, 'MACC': 995376, 'params': 3146}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.6142 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.6142 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 12, 'c': 2, 'RAM': 18944, 'Flash': 17552, 'MACC': 1493064, 'params': 11126}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5408 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.5408 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 12, 'c': 3, 'RAM': 19968, 'Flash': 34328, 'MACC': 1726362, 'params': 25949}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4522 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.4522 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 12, 'c': 4, 'RAM': 20480, 'Flash': 57344, 'MACC': 1808994, 'params': 46871}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 12, 'c': 5, 'RAM': 21504, 'Flash': 85064, 'MACC': 1834247, 'params': 72399}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 12, 'c': '6 (Not feasible)', 'RAM': 21504, 'Flash': 85064, 'MACC': 1834247, 'params': 72399}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4622 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4622 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 13, 'c': 0, 'RAM': 18944, 'Flash': 3632, 'MACC': 359450, 'params': 444}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3937 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3937 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 13, 'c': 1, 'RAM': 19456, 'Flash': 8384, 'MACC': 1138228, 'params': 3642}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5024 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.5024 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 13, 'c': 2, 'RAM': 20480, 'Flash': 19552, 'MACC': 1722318, 'params': 12989}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4166 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4166 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 13, 'c': 3, 'RAM': 20992, 'Flash': 39064, 'MACC': 1997522, 'params': 30453}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3880 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.3880 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 13, 'c': 4, 'RAM': 22016, 'Flash': 66256, 'MACC': 2096320, 'params': 55443}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 13, 'c': 5, 'RAM': 23040, 'Flash': 99104, 'MACC': 2126568, 'params': 85991}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 13, 'c': '6 (Not feasible)', 'RAM': 23040, 'Flash': 99104, 'MACC': 2126568, 'params': 85991}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3876 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3876 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 14, 'c': 0, 'RAM': 19968, 'Flash': 3696, 'MACC': 387100, 'params': 478}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3904 - accuracy: 0.0000e+001/1 [==============================] - 6s 6s/step - loss: 1.3904 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 14, 'c': 1, 'RAM': 20992, 'Flash': 8992, 'MACC': 1290296, 'params': 4174}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5322 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.5322 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 14, 'c': 2, 'RAM': 21504, 'Flash': 21696, 'MACC': 1967700, 'params': 14996}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 14, 'c': 3, 'RAM': 22528, 'Flash': 44160, 'MACC': 2288266, 'params': 35317}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4918 - accuracy: 0.0000e+001/1 [==============================] - 9s 9s/step - loss: 1.4918 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 14, 'c': 4, 'RAM': 23552, 'Flash': 75392, 'MACC': 2402760, 'params': 64251}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 14, 'c': 5, 'RAM': 24064, 'Flash': 112672, 'MACC': 2437328, 'params': 99139}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 14, 'c': '6 (Not feasible)', 'RAM': 24064, 'Flash': 112672, 'MACC': 2437328, 'params': 99139}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4109 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4109 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 15, 'c': 0, 'RAM': 20992, 'Flash': 3752, 'MACC': 414750, 'params': 512}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4097 - accuracy: 0.0000e+001/1 [==============================] - 6s 6s/step - loss: 1.4097 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 15, 'c': 1, 'RAM': 22016, 'Flash': 9624, 'MACC': 1451580, 'params': 4742}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3918 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3918 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 15, 'c': 2, 'RAM': 23040, 'Flash': 23984, 'MACC': 2229210, 'params': 17147}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5630 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.5630 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 15, 'c': 3, 'RAM': 24064, 'Flash': 49616, 'MACC': 2598594, 'params': 40541}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3869 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.3869 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 13 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 15, 'c': 4, 'RAM': 24576, 'Flash': 85720, 'MACC': 2731990, 'params': 74227}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 9s 9s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 15 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 15, 'c': 5, 'RAM': 25600, 'Flash': 129560, 'MACC': '2772950 (Outside the upper bound of 32950 MAC)', 'params': 115537}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3874 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3874 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 16, 'c': 0, 'RAM': 22016, 'Flash': 3808, 'MACC': 442400, 'params': 546}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4353 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4353 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 16, 'c': 1, 'RAM': 23552, 'Flash': 10296, 'MACC': 1622080, 'params': 5346}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3995 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.3995 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 16, 'c': 2, 'RAM': 24064, 'Flash': 26416, 'MACC': 2506848, 'params': 19442}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4739 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4739 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 11 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 16, 'c': 3, 'RAM': 25088, 'Flash': 54960, 'MACC': '2921592 (Outside the upper bound of 181592 MAC)', 'params': 45686}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4194 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4194 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 17, 'c': 0, 'RAM': 23040, 'Flash': 3864, 'MACC': 470050, 'params': 580}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3882 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.3882 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 17, 'c': 1, 'RAM': 24576, 'Flash': 11000, 'MACC': 1801796, 'params': 5986}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5062 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.5062 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 17, 'c': 2, 'RAM': 25600, 'Flash': 28992, 'MACC': '2800614 (Outside the upper bound of 60614 MAC)', 'params': 21881}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3880 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3880 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 18, 'c': 0, 'RAM': 24064, 'Flash': 3928, 'MACC': 497700, 'params': 614}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4222 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4222 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 18, 'c': 1, 'RAM': 26112, 'Flash': 11752, 'MACC': 1990728, 'params': 6662}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4300 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.4300 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 18, 'c': 2, 'RAM': 27136, 'Flash': 31720, 'MACC': '3110508 (Outside the upper bound of 370508 MAC)', 'params': 24464}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3968 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3968 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 19, 'c': 0, 'RAM': 25088, 'Flash': 3976, 'MACC': 525350, 'params': 648}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3864 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3864 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 19, 'c': 1, 'RAM': 27136, 'Flash': 12528, 'MACC': 2188876, 'params': 7374}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.8856 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.8856 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 19, 'c': 2, 'RAM': 28160, 'Flash': 34584, 'MACC': '3436530 (Outside the upper bound of 696530 MAC)', 'params': 27191}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.7369 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.7369 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 20, 'c': 0, 'RAM': 26112, 'Flash': 4040, 'MACC': 553000, 'params': 682}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3928 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3928 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 20, 'c': 1, 'RAM': 28672, 'Flash': 13352, 'MACC': 2396240, 'params': 8122}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4146 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4146 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 20, 'c': 2, 'RAM': 29696, 'Flash': 37592, 'MACC': '3778680 (Outside the upper bound of 1038680 MAC)', 'params': 30062}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3868 - accuracy: 1.00001/1 [==============================] - 6s 6s/step - loss: 1.3868 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 21, 'c': 0, 'RAM': 27136, 'Flash': 4088, 'MACC': 580650, 'params': 716}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4655 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4655 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 21, 'c': 1, 'RAM': 29696, 'Flash': 14200, 'MACC': 2612820, 'params': 8906}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4172 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4172 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 9 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 21, 'c': 2, 'RAM': 30720, 'Flash': 40744, 'MACC': '4136958 (Outside the upper bound of 1396958 MAC)', 'params': 33077}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4017 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4017 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 22, 'c': 0, 'RAM': 28160, 'Flash': 4152, 'MACC': 608300, 'params': 750}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4478 - accuracy: 0.0000e+001/1 [==============================] - 6s 6s/step - loss: 1.4478 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 22, 'c': 1, 'RAM': 31232, 'Flash': 15096, 'MACC': '2838616 (Outside the upper bound of 98616 MAC)', 'params': 9726}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 23, 'c': 0, 'RAM': 29184, 'Flash': 4208, 'MACC': 635950, 'params': 784}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.6520 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.6520 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 23, 'c': 1, 'RAM': 32768, 'Flash': 16016, 'MACC': '3073628 (Outside the upper bound of 333628 MAC)', 'params': 10582}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 0.0000e+001/1 [==============================] - 6s 6s/step - loss: 1.3863 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 24, 'c': 0, 'RAM': 30208, 'Flash': 4264, 'MACC': 663600, 'params': 818}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3869 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3869 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 24, 'c': 1, 'RAM': 33792, 'Flash': 16976, 'MACC': '3317856 (Outside the upper bound of 577856 MAC)', 'params': 11474}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4184 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.4184 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 25, 'c': 0, 'RAM': 31232, 'Flash': 4320, 'MACC': 691250, 'params': 852}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4044 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4044 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 25, 'c': 1, 'RAM': 35328, 'Flash': 17968, 'MACC': '3571300 (Outside the upper bound of 831300 MAC)', 'params': 12402}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4136 - accuracy: 1.00001/1 [==============================] - 6s 6s/step - loss: 1.4136 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 26, 'c': 0, 'RAM': 32256, 'Flash': 4384, 'MACC': 718900, 'params': 886}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.9953 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.9953 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 26, 'c': 1, 'RAM': 36352, 'Flash': 19008, 'MACC': '3833960 (Outside the upper bound of 1093960 MAC)', 'params': 13366}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3869 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3869 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 27, 'c': 0, 'RAM': 33280, 'Flash': 4432, 'MACC': 746550, 'params': 920}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 2.3149 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 2.3149 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 27, 'c': 1, 'RAM': 37888, 'Flash': 20072, 'MACC': '4105836 (Outside the upper bound of 1365836 MAC)', 'params': 14366}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4949 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4949 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 28, 'c': 0, 'RAM': 34304, 'Flash': 4496, 'MACC': 774200, 'params': 954}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4400 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4400 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 28, 'c': 1, 'RAM': 38912, 'Flash': 21184, 'MACC': '4386928 (Outside the upper bound of 1646928 MAC)', 'params': 15402}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4621 - accuracy: 0.0000e+001/1 [==============================] - 6s 6s/step - loss: 1.4621 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 29, 'c': 0, 'RAM': 35328, 'Flash': 4544, 'MACC': 801850, 'params': 988}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3912 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3912 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 29, 'c': 1, 'RAM': 40448, 'Flash': 22320, 'MACC': '4677236 (Outside the upper bound of 1937236 MAC)', 'params': 16474}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4355 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.4355 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 30, 'c': 0, 'RAM': 36352, 'Flash': 4608, 'MACC': 829500, 'params': 1022}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.4018 - accuracy: 1.00001/1 [==============================] - 6s 6s/step - loss: 1.4018 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 30, 'c': 1, 'RAM': '41472 (Outside the upper bound of 512 Byte)', 'Flash': 23504, 'MACC': '4976760 (Outside the upper bound of 2236760 MAC)', 'params': 17582}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3864 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3864 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 31, 'c': 0, 'RAM': 37376, 'Flash': 4664, 'MACC': 857150, 'params': 1056}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3941 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3941 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 31, 'c': 1, 'RAM': '43008 (Outside the upper bound of 2048 Byte)', 'Flash': 24712, 'MACC': '5285500 (Outside the upper bound of 2545500 MAC)', 'params': 18726}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3863 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3863 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 32, 'c': 0, 'RAM': 38400, 'Flash': 4720, 'MACC': 884800, 'params': 1090}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5451 - accuracy: 1.00001/1 [==============================] - 7s 7s/step - loss: 1.5451 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 32, 'c': 1, 'RAM': '44032 (Outside the upper bound of 3072 Byte)', 'Flash': 25960, 'MACC': '5603456 (Outside the upper bound of 2863456 MAC)', 'params': 19906}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3878 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3878 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 33, 'c': 0, 'RAM': 39424, 'Flash': 4776, 'MACC': 912450, 'params': 1124}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3884 - accuracy: 1.00001/1 [==============================] - 8s 8s/step - loss: 1.3884 - accuracy: 1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 33, 'c': 1, 'RAM': '45568 (Outside the upper bound of 4608 Byte)', 'Flash': 27240, 'MACC': '5930628 (Outside the upper bound of 3190628 MAC)', 'params': 21122}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3866 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3866 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 34, 'c': 0, 'RAM': 40448, 'Flash': 4840, 'MACC': 940100, 'params': 1158}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.5438 - accuracy: 0.0000e+001/1 [==============================] - 7s 7s/step - loss: 1.5438 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 7 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 34, 'c': 1, 'RAM': '47104 (Outside the upper bound of 6144 Byte)', 'Flash': 28568, 'MACC': '6267016 (Outside the upper bound of 3527016 MAC)', 'params': 22374}
+
+
+
+
+1/1 [==============================] - ETA: 0s - loss: 1.3902 - accuracy: 0.0000e+001/1 [==============================] - 8s 8s/step - loss: 1.3902 - accuracy: 0.0000e+00
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+ * Accepted dialects: tfl, builtin, func
+ * 5 ARITH ops
+
+
+
+
+
+
+
+
+{'k': 35, 'c': 0, 'RAM': '41472 (Outside the upper bound of 512 Byte)', 'Flash': 4888, 'MACC': 967750, 'params': 1192}
+
+
+
+
+[(1, 0), (1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (2, 0), (2, 1), (2, 2), (2, 3), (2, 4), (2, 5), (3, 0), (3, 1), (3, 2), (3, 3), (3, 4), (3, 5), (4, 0), (4, 1), (4, 2), (4, 3), (4, 4), (4, 5), (5, 0), (5, 1), (5, 2), (5, 3), (5, 4), (5, 5), (6, 0), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (7, 5), (8, 0), (8, 1), (8, 2), (8, 3), (8, 4), (8, 5), (9, 0), (9, 1), (9, 2), (9, 3), (9, 4), (9, 5), (10, 0), (10, 1), (10, 2), (10, 3), (10, 4), (10, 5), (11, 0), (11, 1), (11, 2), (11, 3), (11, 4), (11, 5), (12, 0), (12, 1), (12, 2), (12, 3), (12, 4), (12, 5), (13, 0), (13, 1), (13, 2), (13, 3), (13, 4), (13, 5), (14, 0), (14, 1), (14, 2), (14, 3), (14, 4), (14, 5), (15, 0), (15, 1), (15, 2), (15, 3), (15, 4), (16, 0), (16, 1), (16, 2), (17, 0), (17, 1), (18, 0), (18, 1), (19, 0), (19, 1), (20, 0), (20, 1), (21, 0), (21, 1), (22, 0), (23, 0), (24, 0), (25, 0), (26, 0), (27, 0), (28, 0), (29, 0), (30, 0), (31, 0), (32, 0), (33, 0), (34, 0)]
+len: 115
+[(1, 0), (1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (2, 0), (2, 1), (2, 2), (2, 3), (2, 4), (2, 5), (3, 0), (3, 1), (3, 2), (3, 3), (3, 4), (3, 5), (4, 0), (4, 1), (4, 2), (4, 3), (4, 4), (4, 5), (5, 0), (5, 1), (5, 2), (5, 3), (5, 4), (5, 5), (6, 0), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (7, 5), (8, 0), (8, 1), (8, 2), (8, 3), (8, 4), (8, 5), (9, 0), (9, 1), (9, 2), (9, 3), (9, 4), (9, 5), (10, 0), (10, 1), (10, 2), (10, 3), (10, 4), (10, 5), (11, 0), (11, 1), (11, 2), (11, 3), (11, 4), (11, 5), (12, 0), (12, 1), (12, 2), (12, 3), (12, 4), (12, 5), (13, 0), (13, 1), (13, 2), (13, 3), (13, 4), (13, 5), (14, 0), (14, 1), (14, 2), (14, 3), (14, 4), (14, 5), (15, 0), (15, 1), (15, 2), (15, 3), (15, 4), (16, 0), (16, 1), (16, 2), (17, 0), (17, 1), (18, 0), (18, 1), (19, 0), (19, 1), (20, 0), (20, 1), (21, 0), (21, 1), (22, 0), (23, 0), (24, 0), (25, 0), (26, 0), (27, 0), (28, 0), (29, 0), (30, 0), (31, 0), (32, 0), (33, 0), (34, 0)]
+
+
+k: 14, c: 5
+
+
+Found 9605 files belonging to 2 classes.
+Using 6724 files for training.
+Found 9605 files belonging to 2 classes.
+Using 2881 files for validation.
+  1/421 [..............................] - ETA: 1:03:11 - loss: 0.8749 - accuracy: 0.4375  4/421 [..............................] - ETA: 10s - loss: 0.6125 - accuracy: 0.7188      7/421 [..............................] - ETA: 9s - loss: 0.6100 - accuracy: 0.7411  10/421 [..............................] - ETA: 9s - loss: 0.6290 - accuracy: 0.7375 13/421 [..............................] - ETA: 9s - loss: 0.5832 - accuracy: 0.7596 16/421 [>.............................] - ETA: 9s - loss: 0.5469 - accuracy: 0.7734 19/421 [>.............................] - ETA: 9s - loss: 0.5392 - accuracy: 0.7697 22/421 [>.............................] - ETA: 9s - loss: 0.5262 - accuracy: 0.7727 25/421 [>.............................] - ETA: 9s - loss: 0.5245 - accuracy: 0.7725 28/421 [>.............................] - ETA: 9s - loss: 0.5004 - accuracy: 0.7790 31/421 [=>............................] - ETA: 9s - loss: 0.4876 - accuracy: 0.7823 34/421 [=>............................] - ETA: 8s - loss: 0.4777 - accuracy: 0.7849 37/421 [=>............................] - ETA: 8s - loss: 0.4815 - accuracy: 0.7855 40/421 [=>............................] - ETA: 8s - loss: 0.4750 - accuracy: 0.7875 43/421 [==>...........................] - ETA: 8s - loss: 0.4692 - accuracy: 0.7878 46/421 [==>...........................] - ETA: 8s - loss: 0.4706 - accuracy: 0.7880 49/421 [==>...........................] - ETA: 8s - loss: 0.4804 - accuracy: 0.7883 52/421 [==>...........................] - ETA: 8s - loss: 0.4823 - accuracy: 0.7849 55/421 [==>...........................] - ETA: 8s - loss: 0.4758 - accuracy: 0.7886 58/421 [===>..........................] - ETA: 8s - loss: 0.4712 - accuracy: 0.7920 61/421 [===>..........................] - ETA: 8s - loss: 0.4699 - accuracy: 0.7910 64/421 [===>..........................] - ETA: 8s - loss: 0.4751 - accuracy: 0.7871 67/421 [===>..........................] - ETA: 8s - loss: 0.4690 - accuracy: 0.7892 70/421 [===>..........................] - ETA: 8s - loss: 0.4596 - accuracy: 0.7920 73/421 [====>.........................] - ETA: 8s - loss: 0.4546 - accuracy: 0.7954 76/421 [====>.........................] - ETA: 7s - loss: 0.4492 - accuracy: 0.7969 79/421 [====>.........................] - ETA: 7s - loss: 0.4393 - accuracy: 0.8006 82/421 [====>.........................] - ETA: 7s - loss: 0.4348 - accuracy: 0.8049 85/421 [=====>........................] - ETA: 7s - loss: 0.4342 - accuracy: 0.8066 88/421 [=====>........................] - ETA: 7s - loss: 0.4326 - accuracy: 0.8061 91/421 [=====>........................] - ETA: 7s - loss: 0.4367 - accuracy: 0.8056 94/421 [=====>........................] - ETA: 7s - loss: 0.4423 - accuracy: 0.8045 97/421 [=====>........................] - ETA: 7s - loss: 0.4434 - accuracy: 0.8041100/421 [======>.......................] - ETA: 7s - loss: 0.4422 - accuracy: 0.8037103/421 [======>.......................] - ETA: 7s - loss: 0.4436 - accuracy: 0.8040106/421 [======>.......................] - ETA: 7s - loss: 0.4419 - accuracy: 0.8048109/421 [======>.......................] - ETA: 7s - loss: 0.4402 - accuracy: 0.8050112/421 [======>.......................] - ETA: 6s - loss: 0.4382 - accuracy: 0.8058115/421 [=======>......................] - ETA: 6s - loss: 0.4338 - accuracy: 0.8082118/421 [=======>......................] - ETA: 6s - loss: 0.4317 - accuracy: 0.8083121/421 [=======>......................] - ETA: 6s - loss: 0.4290 - accuracy: 0.8094124/421 [=======>......................] - ETA: 6s - loss: 0.4254 - accuracy: 0.8120127/421 [========>.....................] - ETA: 6s - loss: 0.4232 - accuracy: 0.8125130/421 [========>.....................] - ETA: 6s - loss: 0.4199 - accuracy: 0.8139133/421 [========>.....................] - ETA: 6s - loss: 0.4156 - accuracy: 0.8163136/421 [========>.....................] - ETA: 6s - loss: 0.4127 - accuracy: 0.8171139/421 [========>.....................] - ETA: 6s - loss: 0.4108 - accuracy: 0.8170142/421 [=========>....................] - ETA: 6s - loss: 0.4082 - accuracy: 0.8187145/421 [=========>....................] - ETA: 6s - loss: 0.4079 - accuracy: 0.8190148/421 [=========>....................] - ETA: 6s - loss: 0.4079 - accuracy: 0.8197151/421 [=========>....................] - ETA: 5s - loss: 0.4082 - accuracy: 0.8208154/421 [=========>....................] - ETA: 5s - loss: 0.4078 - accuracy: 0.8210157/421 [==========>...................] - ETA: 5s - loss: 0.4054 - accuracy: 0.8213160/421 [==========>...................] - ETA: 5s - loss: 0.4031 - accuracy: 0.8223163/421 [==========>...................] - ETA: 5s - loss: 0.4044 - accuracy: 0.8225166/421 [==========>...................] - ETA: 5s - loss: 0.4043 - accuracy: 0.8227169/421 [===========>..................] - ETA: 5s - loss: 0.4070 - accuracy: 0.8210172/421 [===========>..................] - ETA: 5s - loss: 0.4093 - accuracy: 0.8194175/421 [===========>..................] - ETA: 5s - loss: 0.4086 - accuracy: 0.8193178/421 [===========>..................] - ETA: 5s - loss: 0.4081 - accuracy: 0.8199181/421 [===========>..................] - ETA: 5s - loss: 0.4068 - accuracy: 0.8208184/421 [============>.................] - ETA: 5s - loss: 0.4052 - accuracy: 0.8220187/421 [============>.................] - ETA: 5s - loss: 0.4050 - accuracy: 0.8215190/421 [============>.................] - ETA: 5s - loss: 0.4034 - accuracy: 0.8214193/421 [============>.................] - ETA: 4s - loss: 0.4064 - accuracy: 0.8216196/421 [============>.................] - ETA: 4s - loss: 0.4041 - accuracy: 0.8233199/421 [=============>................] - ETA: 4s - loss: 0.4047 - accuracy: 0.8226202/421 [=============>................] - ETA: 4s - loss: 0.4037 - accuracy: 0.8221205/421 [=============>................] - ETA: 4s - loss: 0.4022 - accuracy: 0.8223208/421 [=============>................] - ETA: 4s - loss: 0.4035 - accuracy: 0.8221211/421 [==============>...............] - ETA: 4s - loss: 0.4027 - accuracy: 0.8226214/421 [==============>...............] - ETA: 4s - loss: 0.4024 - accuracy: 0.8227217/421 [==============>...............] - ETA: 4s - loss: 0.4017 - accuracy: 0.8232220/421 [==============>...............] - ETA: 4s - loss: 0.4011 - accuracy: 0.8233223/421 [==============>...............] - ETA: 4s - loss: 0.4003 - accuracy: 0.8243226/421 [===============>..............] - ETA: 4s - loss: 0.3980 - accuracy: 0.8247229/421 [===============>..............] - ETA: 4s - loss: 0.3980 - accuracy: 0.8251232/421 [===============>..............] - ETA: 4s - loss: 0.3965 - accuracy: 0.8252235/421 [===============>..............] - ETA: 4s - loss: 0.3968 - accuracy: 0.8258238/421 [===============>..............] - ETA: 3s - loss: 0.3961 - accuracy: 0.8264240/421 [================>.............] - ETA: 3s - loss: 0.3950 - accuracy: 0.8271243/421 [================>.............] - ETA: 3s - loss: 0.3955 - accuracy: 0.8266246/421 [================>.............] - ETA: 3s - loss: 0.3940 - accuracy: 0.8272249/421 [================>.............] - ETA: 3s - loss: 0.3931 - accuracy: 0.8276252/421 [================>.............] - ETA: 3s - loss: 0.3913 - accuracy: 0.8281255/421 [=================>............] - ETA: 3s - loss: 0.3936 - accuracy: 0.8275258/421 [=================>............] - ETA: 3s - loss: 0.3942 - accuracy: 0.8263261/421 [=================>............] - ETA: 3s - loss: 0.3924 - accuracy: 0.8276264/421 [=================>............] - ETA: 3s - loss: 0.3918 - accuracy: 0.8277267/421 [==================>...........] - ETA: 3s - loss: 0.3905 - accuracy: 0.8282270/421 [==================>...........] - ETA: 3s - loss: 0.3896 - accuracy: 0.8282273/421 [==================>...........] - ETA: 3s - loss: 0.3905 - accuracy: 0.8278276/421 [==================>...........] - ETA: 3s - loss: 0.3923 - accuracy: 0.8274279/421 [==================>...........] - ETA: 3s - loss: 0.3923 - accuracy: 0.8275282/421 [===================>..........] - ETA: 3s - loss: 0.3910 - accuracy: 0.8285285/421 [===================>..........] - ETA: 2s - loss: 0.3898 - accuracy: 0.8289288/421 [===================>..........] - ETA: 2s - loss: 0.3886 - accuracy: 0.8296291/421 [===================>..........] - ETA: 2s - loss: 0.3875 - accuracy: 0.8301294/421 [===================>..........] - ETA: 2s - loss: 0.3870 - accuracy: 0.8301297/421 [====================>.........] - ETA: 2s - loss: 0.3862 - accuracy: 0.8306300/421 [====================>.........] - ETA: 2s - loss: 0.3861 - accuracy: 0.8300303/421 [====================>.........] - ETA: 2s - loss: 0.3867 - accuracy: 0.8294306/421 [====================>.........] - ETA: 2s - loss: 0.3879 - accuracy: 0.8288309/421 [=====================>........] - ETA: 2s - loss: 0.3882 - accuracy: 0.8289312/421 [=====================>........] - ETA: 2s - loss: 0.3884 - accuracy: 0.8291315/421 [=====================>........] - ETA: 2s - loss: 0.3889 - accuracy: 0.8286318/421 [=====================>........] - ETA: 2s - loss: 0.3890 - accuracy: 0.8286321/421 [=====================>........] - ETA: 2s - loss: 0.3893 - accuracy: 0.8290324/421 [======================>.......] - ETA: 2s - loss: 0.3881 - accuracy: 0.8297327/421 [======================>.......] - ETA: 2s - loss: 0.3878 - accuracy: 0.8299329/421 [======================>.......] - ETA: 1s - loss: 0.3873 - accuracy: 0.8305332/421 [======================>.......] - ETA: 1s - loss: 0.3872 - accuracy: 0.8311335/421 [======================>.......] - ETA: 1s - loss: 0.3877 - accuracy: 0.8302338/421 [=======================>......] - ETA: 1s - loss: 0.3876 - accuracy: 0.8306341/421 [=======================>......] - ETA: 1s - loss: 0.3862 - accuracy: 0.8316344/421 [=======================>......] - ETA: 1s - loss: 0.3866 - accuracy: 0.8314347/421 [=======================>......] - ETA: 1s - loss: 0.3861 - accuracy: 0.8321350/421 [=======================>......] - ETA: 1s - loss: 0.3852 - accuracy: 0.8325353/421 [========================>.....] - ETA: 1s - loss: 0.3837 - accuracy: 0.8334356/421 [========================>.....] - ETA: 1s - loss: 0.3823 - accuracy: 0.8341359/421 [========================>.....] - ETA: 1s - loss: 0.3816 - accuracy: 0.8341362/421 [========================>.....] - ETA: 1s - loss: 0.3813 - accuracy: 0.8343365/421 [=========================>....] - ETA: 1s - loss: 0.3812 - accuracy: 0.8346368/421 [=========================>....] - ETA: 1s - loss: 0.3805 - accuracy: 0.8349371/421 [=========================>....] - ETA: 1s - loss: 0.3798 - accuracy: 0.8357374/421 [=========================>....] - ETA: 1s - loss: 0.3792 - accuracy: 0.8359377/421 [=========================>....] - ETA: 0s - loss: 0.3794 - accuracy: 0.8354380/421 [==========================>...] - ETA: 0s - loss: 0.3788 - accuracy: 0.8355383/421 [==========================>...] - ETA: 0s - loss: 0.3790 - accuracy: 0.8355386/421 [==========================>...] - ETA: 0s - loss: 0.3777 - accuracy: 0.8361389/421 [==========================>...] - ETA: 0s - loss: 0.3770 - accuracy: 0.8366392/421 [==========================>...] - ETA: 0s - loss: 0.3765 - accuracy: 0.8371395/421 [===========================>..] - ETA: 0s - loss: 0.3763 - accuracy: 0.8373421/421 [==============================] - 18s 22ms/step - loss: 0.3716 - accuracy: 0.8397 - val_loss: 0.6644 - val_accuracy: 0.7744
+Esteemed energy cost: 158.1519492, Updated energy budget: 3624884.312196
+Esteemed time cost: 56.482839, Updated time budget: 1294601.54007
+Esteemed energy cost: 316.3038984, Updated energy budget: 3624884.312196
+Esteemed time cost: 112.965678, Updated time budget: 1294601.54007
+Esteemed energy cost: 474.45584759999997, Updated energy budget: 3624884.312196
+Esteemed time cost: 169.44851699999998, Updated time budget: 1294601.54007
+Esteemed energy cost: 632.6077968, Updated energy budget: 3624884.312196
+Esteemed time cost: 225.931356, Updated time budget: 1294601.54007
+Esteemed energy cost: 790.759746, Updated energy budget: 3624884.312196
+Esteemed time cost: 282.414195, Updated time budget: 1294601.54007
+Esteemed energy cost: 948.9116951999999, Updated energy budget: 3624884.312196
+Esteemed time cost: 338.89703399999996, Updated time budget: 1294601.54007
+Esteemed energy cost: 1107.0636444, Updated energy budget: 3624884.312196
+Esteemed time cost: 395.379873, Updated time budget: 1294601.54007
+Esteemed energy cost: 1265.2155936, Updated energy budget: 3624884.312196
+Esteemed time cost: 451.862712, Updated time budget: 1294601.54007
+Esteemed energy cost: 1423.3675428, Updated energy budget: 3624884.312196
+Esteemed time cost: 508.345551, Updated time budget: 1294601.54007
+Esteemed energy cost: 1581.519492, Updated energy budget: 3624884.312196
+Esteemed time cost: 564.82839, Updated time budget: 1294601.54007
+Esteemed energy cost: 1739.6714412, Updated energy budget: 3624884.312196
+Esteemed time cost: 621.311229, Updated time budget: 1294601.54007
+Esteemed energy cost: 1897.8233903999999, Updated energy budget: 3624884.312196
+Esteemed time cost: 677.7940679999999, Updated time budget: 1294601.54007
+Esteemed energy cost: 2055.9753395999996, Updated energy budget: 3624884.312196
+Esteemed time cost: 734.2769069999999, Updated time budget: 1294601.54007
+Esteemed energy cost: 2214.1272888, Updated energy budget: 3624884.312196
+Esteemed time cost: 790.759746, Updated time budget: 1294601.54007
+Esteemed energy cost: 2372.279238, Updated energy budget: 3624884.312196
+Esteemed time cost: 847.242585, Updated time budget: 1294601.54007
+Esteemed energy cost: 2530.4311872, Updated energy budget: 3624884.312196
+Esteemed time cost: 903.725424, Updated time budget: 1294601.54007
+Esteemed energy cost: 2688.5831363999996, Updated energy budget: 3624884.312196
+Esteemed time cost: 960.208263, Updated time budget: 1294601.54007
+Esteemed energy cost: 2846.7350856, Updated energy budget: 3624884.312196
+Esteemed time cost: 1016.691102, Updated time budget: 1294601.54007
+Esteemed energy cost: 3004.8870348, Updated energy budget: 3624884.312196
+Esteemed time cost: 1073.173941, Updated time budget: 1294601.54007
+Esteemed energy cost: 3163.038984, Updated energy budget: 3624884.312196
+Esteemed time cost: 1129.65678, Updated time budget: 1294601.54007
+Esteemed energy cost: 3321.1909331999996, Updated energy budget: 3624884.312196
+Esteemed time cost: 1186.139619, Updated time budget: 1294601.54007
+Esteemed energy cost: 3479.3428824, Updated energy budget: 3624884.312196
+Esteemed time cost: 1242.622458, Updated time budget: 1294601.54007
+Esteemed energy cost: 3637.4948316, Updated energy budget: 3624884.312196
+Esteemed time cost: 1299.105297, Updated time budget: 1294601.54007
+Esteemed energy cost: 3795.6467807999998, Updated energy budget: 3624884.312196
+Esteemed time cost: 1355.5881359999998, Updated time budget: 1294601.54007
+Esteemed energy cost: 3953.7987299999995, Updated energy budget: 3624884.312196
+Esteemed time cost: 1412.0709749999999, Updated time budget: 1294601.54007
+Esteemed energy cost: 4111.950679199999, Updated energy budget: 3624884.312196
+Esteemed time cost: 1468.5538139999999, Updated time budget: 1294601.54007
+Esteemed energy cost: 4270.1026284, Updated energy budget: 3624884.312196
+Esteemed time cost: 1525.036653, Updated time budget: 1294601.54007
+Esteemed energy cost: 4428.2545776, Updated energy budget: 3624884.312196
+Esteemed time cost: 1581.519492, Updated time budget: 1294601.54007
+Esteemed energy cost: 4586.4065267999995, Updated energy budget: 3624884.312196
+Esteemed time cost: 1638.002331, Updated time budget: 1294601.54007
+Esteemed energy cost: 4744.558476, Updated energy budget: 3624884.312196
+Esteemed time cost: 1694.48517, Updated time budget: 1294601.54007
+Esteemed energy cost: 4902.7104252, Updated energy budget: 3624884.312196
+Esteemed time cost: 1750.968009, Updated time budget: 1294601.54007
+Esteemed energy cost: 5060.8623744, Updated energy budget: 3624884.312196
+Esteemed time cost: 1807.450848, Updated time budget: 1294601.54007
+Esteemed energy cost: 5219.014323599999, Updated energy budget: 3624884.312196
+Esteemed time cost: 1863.933687, Updated time budget: 1294601.54007
+Esteemed energy cost: 5377.166272799999, Updated energy budget: 3624884.312196
+Esteemed time cost: 1920.416526, Updated time budget: 1294601.54007
+Esteemed energy cost: 5535.318222, Updated energy budget: 3624884.312196
+Esteemed time cost: 1976.899365, Updated time budget: 1294601.54007
+Esteemed energy cost: 5693.4701712, Updated energy budget: 3624884.312196
+Esteemed time cost: 2033.382204, Updated time budget: 1294601.54007
+Esteemed energy cost: 5851.622120399999, Updated energy budget: 3624884.312196
+Esteemed time cost: 2089.865043, Updated time budget: 1294601.54007
+Esteemed energy cost: 6009.7740696, Updated energy budget: 3624884.312196
+Esteemed time cost: 2146.347882, Updated time budget: 1294601.54007
+Esteemed energy cost: 6167.9260188, Updated energy budget: 3624884.312196
+Esteemed time cost: 2202.830721, Updated time budget: 1294601.54007
+Esteemed energy cost: 6326.077968, Updated energy budget: 3624884.312196
+Esteemed time cost: 2259.31356, Updated time budget: 1294601.54007
+Esteemed energy cost: 6484.229917199999, Updated energy budget: 3624884.312196
+Esteemed time cost: 2315.796399, Updated time budget: 1294601.54007
+Esteemed energy cost: 6642.381866399999, Updated energy budget: 3624884.312196
+Esteemed time cost: 2372.279238, Updated time budget: 1294601.54007
+Esteemed energy cost: 6800.5338156, Updated energy budget: 3624884.312196
+Esteemed time cost: 2428.762077, Updated time budget: 1294601.54007
+Esteemed energy cost: 6958.6857648, Updated energy budget: 3624884.312196
+Esteemed time cost: 2485.244916, Updated time budget: 1294601.54007
+Esteemed energy cost: 7116.837713999999, Updated energy budget: 3624884.312196
+Esteemed time cost: 2541.727755, Updated time budget: 1294601.54007
+Esteemed energy cost: 7274.9896632, Updated energy budget: 3624884.312196
+Esteemed time cost: 2598.210594, Updated time budget: 1294601.54007
+Esteemed energy cost: 7433.1416124, Updated energy budget: 3624884.312196
+Esteemed time cost: 2654.693433, Updated time budget: 1294601.54007
+Esteemed energy cost: 7591.2935615999995, Updated energy budget: 3624884.312196
+Esteemed time cost: 2711.1762719999997, Updated time budget: 1294601.54007
+Esteemed energy cost: 7749.445510799999, Updated energy budget: 3624884.312196
+Esteemed time cost: 2767.659111, Updated time budget: 1294601.54007
+Esteemed energy cost: 7907.597459999999, Updated energy budget: 3624884.312196
+Esteemed time cost: 2824.1419499999997, Updated time budget: 1294601.54007
+Esteemed energy cost: 8065.7494092, Updated energy budget: 3624884.312196
+Esteemed time cost: 2880.624789, Updated time budget: 1294601.54007
+Esteemed energy cost: 8223.901358399999, Updated energy budget: 3624884.312196
+Esteemed time cost: 2937.1076279999997, Updated time budget: 1294601.54007
+Esteemed energy cost: 8382.0533076, Updated energy budget: 3624884.312196
+Esteemed time cost: 2993.590467, Updated time budget: 1294601.54007
+Esteemed energy cost: 8540.2052568, Updated energy budget: 3624884.312196
+Esteemed time cost: 3050.073306, Updated time budget: 1294601.54007
+Esteemed energy cost: 8698.357205999999, Updated energy budget: 3624884.312196
+Esteemed time cost: 3106.556145, Updated time budget: 1294601.54007
+Esteemed energy cost: 8856.5091552, Updated energy budget: 3624884.312196
+Esteemed time cost: 3163.038984, Updated time budget: 1294601.54007
+Esteemed energy cost: 9014.6611044, Updated energy budget: 3624884.312196
+Esteemed time cost: 3219.521823, Updated time budget: 1294601.54007
+Esteemed energy cost: 9172.813053599999, Updated energy budget: 3624884.312196
+Esteemed time cost: 3276.004662, Updated time budget: 1294601.54007
+Esteemed energy cost: 9330.9650028, Updated energy budget: 3624884.312196
+Esteemed time cost: 3332.487501, Updated time budget: 1294601.54007
+Esteemed energy cost: 9489.116952, Updated energy budget: 3624884.312196
+Esteemed time cost: 3388.97034, Updated time budget: 1294601.54007
+Esteemed energy cost: 9647.2689012, Updated energy budget: 3624884.312196
+Esteemed time cost: 3445.453179, Updated time budget: 1294601.54007
+Esteemed energy cost: 9805.4208504, Updated energy budget: 3624884.312196
+Esteemed time cost: 3501.936018, Updated time budget: 1294601.54007
+Esteemed energy cost: 9963.572799599999, Updated energy budget: 3624884.312196
+Esteemed time cost: 3558.418857, Updated time budget: 1294601.54007
+Esteemed energy cost: 10121.7247488, Updated energy budget: 3624884.312196
+Esteemed time cost: 3614.901696, Updated time budget: 1294601.54007
+Esteemed energy cost: 10279.876698, Updated energy budget: 3624884.312196
+Esteemed time cost: 3671.3845349999997, Updated time budget: 1294601.54007
+Esteemed energy cost: 10438.028647199999, Updated energy budget: 3624884.312196
+Esteemed time cost: 3727.867374, Updated time budget: 1294601.54007
+Esteemed energy cost: 10596.1805964, Updated energy budget: 3624884.312196
+Esteemed time cost: 3784.3502129999997, Updated time budget: 1294601.54007
+Esteemed energy cost: 10754.332545599998, Updated energy budget: 3624884.312196
+Esteemed time cost: 3840.833052, Updated time budget: 1294601.54007
+Esteemed energy cost: 10912.484494799999, Updated energy budget: 3624884.312196
+Esteemed time cost: 3897.3158909999997, Updated time budget: 1294601.54007
+Esteemed energy cost: 11070.636444, Updated energy budget: 3624884.312196
+Esteemed time cost: 3953.79873, Updated time budget: 1294601.54007
+Esteemed energy cost: 11228.788393199999, Updated energy budget: 3624884.312196
+Esteemed time cost: 4010.2815689999998, Updated time budget: 1294601.54007
+Esteemed energy cost: 11386.9403424, Updated energy budget: 3624884.312196
+Esteemed time cost: 4066.764408, Updated time budget: 1294601.54007
+Esteemed energy cost: 11545.0922916, Updated energy budget: 3624884.312196
+Esteemed time cost: 4123.247247, Updated time budget: 1294601.54007
+Esteemed energy cost: 11703.244240799999, Updated energy budget: 3624884.312196
+Esteemed time cost: 4179.730086, Updated time budget: 1294601.54007
+Esteemed energy cost: 11861.39619, Updated energy budget: 3624884.312196
+Esteemed time cost: 4236.212925, Updated time budget: 1294601.54007
+Esteemed energy cost: 12019.5481392, Updated energy budget: 3624884.312196
+Esteemed time cost: 4292.695764, Updated time budget: 1294601.54007
+Esteemed energy cost: 12177.700088399999, Updated energy budget: 3624884.312196
+Esteemed time cost: 4349.178603, Updated time budget: 1294601.54007
+Esteemed energy cost: 12335.8520376, Updated energy budget: 3624884.312196
+Esteemed time cost: 4405.661442, Updated time budget: 1294601.54007
+Esteemed energy cost: 12494.003986799999, Updated energy budget: 3624884.312196
+Esteemed time cost: 4462.144281, Updated time budget: 1294601.54007
+Esteemed energy cost: 12652.155936, Updated energy budget: 3624884.312196
+Esteemed time cost: 4518.62712, Updated time budget: 1294601.54007
+Esteemed energy cost: 12810.3078852, Updated energy budget: 3624884.312196
+Esteemed time cost: 4575.109958999999, Updated time budget: 1294601.54007
+Esteemed energy cost: 12968.459834399999, Updated energy budget: 3624884.312196
+Esteemed time cost: 4631.592798, Updated time budget: 1294601.54007
+Esteemed energy cost: 13126.6117836, Updated energy budget: 3624884.312196
+Esteemed time cost: 4688.075637, Updated time budget: 1294601.54007
+Esteemed energy cost: 13284.763732799998, Updated energy budget: 3624884.312196
+Esteemed time cost: 4744.558476, Updated time budget: 1294601.54007
+Esteemed energy cost: 13442.915681999999, Updated energy budget: 3624884.312196
+Esteemed time cost: 4801.0413149999995, Updated time budget: 1294601.54007
+Esteemed energy cost: 13601.0676312, Updated energy budget: 3624884.312196
+Esteemed time cost: 4857.524154, Updated time budget: 1294601.54007
+Esteemed energy cost: 13759.219580399998, Updated energy budget: 3624884.312196
+Esteemed time cost: 4914.006993, Updated time budget: 1294601.54007
+Esteemed energy cost: 13917.3715296, Updated energy budget: 3624884.312196
+Esteemed time cost: 4970.489832, Updated time budget: 1294601.54007
+Esteemed energy cost: 14075.5234788, Updated energy budget: 3624884.312196
+Esteemed time cost: 5026.9726709999995, Updated time budget: 1294601.54007
+Esteemed energy cost: 14233.675427999999, Updated energy budget: 3624884.312196
+Esteemed time cost: 5083.45551, Updated time budget: 1294601.54007
+Esteemed energy cost: 14391.8273772, Updated energy budget: 3624884.312196
+Esteemed time cost: 5139.938349, Updated time budget: 1294601.54007
+Esteemed energy cost: 14549.9793264, Updated energy budget: 3624884.312196
+Esteemed time cost: 5196.421188, Updated time budget: 1294601.54007
+Esteemed energy cost: 14708.131275599999, Updated energy budget: 3624884.312196
+Esteemed time cost: 5252.904027, Updated time budget: 1294601.54007
+Esteemed energy cost: 14866.2832248, Updated energy budget: 3624884.312196
+Esteemed time cost: 5309.386866, Updated time budget: 1294601.54007
+Esteemed energy cost: 15024.435173999998, Updated energy budget: 3624884.312196
+Esteemed time cost: 5365.869705, Updated time budget: 1294601.54007
+Esteemed energy cost: 15182.587123199999, Updated energy budget: 3624884.312196
+Esteemed time cost: 5422.352543999999, Updated time budget: 1294601.54007
+Esteemed energy cost: 15340.7390724, Updated energy budget: 3624884.312196
+Esteemed time cost: 5478.835383, Updated time budget: 1294601.54007
+Esteemed energy cost: 15498.891021599999, Updated energy budget: 3624884.312196
+Esteemed time cost: 5535.318222, Updated time budget: 1294601.54007
+Esteemed energy cost: 15657.0429708, Updated energy budget: 3624884.312196
+Esteemed time cost: 5591.801061, Updated time budget: 1294601.54007
+Esteemed energy cost: 15815.194919999998, Updated energy budget: 3624884.312196
+Esteemed time cost: 5648.283899999999, Updated time budget: 1294601.54007
+Esteemed energy cost: 15973.346869199999, Updated energy budget: 3624884.312196
+Esteemed time cost: 5704.766739, Updated time budget: 1294601.54007
+Esteemed energy cost: 16131.4988184, Updated energy budget: 3624884.312196
+Esteemed time cost: 5761.249578, Updated time budget: 1294601.54007
+Esteemed energy cost: 16289.650767599998, Updated energy budget: 3624884.312196
+Esteemed time cost: 5817.732417, Updated time budget: 1294601.54007
+Esteemed energy cost: 16447.802716799997, Updated energy budget: 3624884.312196
+Esteemed time cost: 5874.2152559999995, Updated time budget: 1294601.54007
+Esteemed energy cost: 16605.954665999998, Updated energy budget: 3624884.312196
+Esteemed time cost: 5930.698095, Updated time budget: 1294601.54007
+Esteemed energy cost: 16764.1066152, Updated energy budget: 3624884.312196
+Esteemed time cost: 5987.180934, Updated time budget: 1294601.54007
+Esteemed energy cost: 16922.2585644, Updated energy budget: 3624884.312196
+Esteemed time cost: 6043.663773, Updated time budget: 1294601.54007
+Esteemed energy cost: 17080.4105136, Updated energy budget: 3624884.312196
+Esteemed time cost: 6100.146612, Updated time budget: 1294601.54007
+Esteemed energy cost: 17238.5624628, Updated energy budget: 3624884.312196
+Esteemed time cost: 6156.629451, Updated time budget: 1294601.54007
+Esteemed energy cost: 17396.714411999998, Updated energy budget: 3624884.312196
+Esteemed time cost: 6213.11229, Updated time budget: 1294601.54007
+Esteemed energy cost: 17554.8663612, Updated energy budget: 3624884.312196
+Esteemed time cost: 6269.595129, Updated time budget: 1294601.54007
+Esteemed energy cost: 17713.0183104, Updated energy budget: 3624884.312196
+Esteemed time cost: 6326.077968, Updated time budget: 1294601.54007
+Esteemed energy cost: 17871.1702596, Updated energy budget: 3624884.312196
+Esteemed time cost: 6382.560807, Updated time budget: 1294601.54007
+Esteemed energy cost: 18029.3222088, Updated energy budget: 3624884.312196
+Esteemed time cost: 6439.043646, Updated time budget: 1294601.54007
+Esteemed energy cost: 18187.474157999997, Updated energy budget: 3624884.312196
+Esteemed time cost: 6495.526484999999, Updated time budget: 1294601.54007
+
+
+Number of architectures to evaluate: 114
+
+
+Trimmered search space: [(1, 0), (1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (2, 0), (2, 1), (2, 2), (2, 3), (2, 4), (2, 5), (3, 0), (3, 1), (3, 2), (3, 3), (3, 4), (3, 5), (4, 0), (4, 1), (4, 2), (4, 3), (4, 4), (4, 5), (5, 0), (5, 1), (5, 2), (5, 3), (5, 4), (5, 5), (6, 0), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (7, 5), (8, 0), (8, 1), (8, 2), (8, 3), (8, 4), (8, 5), (9, 0), (9, 1), (9, 2), (9, 3), (9, 4), (9, 5), (10, 0), (10, 1), (10, 2), (10, 3), (10, 4), (10, 5), (11, 0), (11, 1), (11, 2), (11, 3), (11, 4), (11, 5), (12, 0), (12, 1), (12, 2), (12, 3), (12, 4), (12, 5), (13, 0), (13, 1), (13, 2), (13, 3), (13, 4), (13, 5), (14, 0), (14, 1), (14, 2), (14, 3), (14, 4), (14, 5), (15, 0), (15, 1), (15, 2), (15, 3), (15, 4), (16, 0), (16, 1), (16, 2), (17, 0), (17, 1), (18, 0), (18, 1), (19, 0), (19, 1), (20, 0), (20, 1), (21, 0), (21, 1), (22, 0), (23, 0), (24, 0), (25, 0), (26, 0), (27, 0), (28, 0), (29, 0), (30, 0), (31, 0), (32, 0), (33, 0)]
+len: 114
+constraints: {'ram_upper_bound': 40960, 'flash_upper_bound': 131072, 'MACC_upper_bound': 2740000, 'peak_power_consumption': 2.8, 'time_budget': 1296000, 'energy_budget': 3628800.0}
+search space: 114 cells, k from 1 to 33
+  k=  1: c in [0, 1, 2, 3, 4, 5]
+  k=  2: c in [0, 1, 2, 3, 4, 5]
+  k=  3: c in [0, 1, 2, 3, 4, 5]
+  k=  4: c in [0, 1, 2, 3, 4, 5]
+  k=  5: c in [0, 1, 2, 3, 4, 5]
+  k=  6: c in [0, 1, 2, 3, 4, 5]
+  k=  7: c in [0, 1, 2, 3, 4, 5]
+  k=  8: c in [0, 1, 2, 3, 4, 5]
+  k=  9: c in [0, 1, 2, 3, 4, 5]
+  k= 10: c in [0, 1, 2, 3, 4, 5]
+  k= 11: c in [0, 1, 2, 3, 4, 5]
+  k= 12: c in [0, 1, 2, 3, 4, 5]
+  k= 13: c in [0, 1, 2, 3, 4, 5]
+  k= 14: c in [0, 1, 2, 3, 4, 5]
+  k= 15: c in [0, 1, 2, 3, 4]
+  k= 16: c in [0, 1, 2]
+  k= 17: c in [0, 1]
+  k= 18: c in [0, 1]
+  k= 19: c in [0, 1]
+  k= 20: c in [0, 1]
+  k= 21: c in [0, 1]
+  k= 22: c in [0]
+  k= 23: c in [0]
+  k= 24: c in [0]
+  k= 25: c in [0]
+  k= 26: c in [0]
+  k= 27: c in [0]
+  k= 28: c in [0]
+  k= 29: c in [0]
+  k= 30: c in [0]
+  k= 31: c in [0]
+  k= 32: c in [0]
+  k= 33: c in [0]

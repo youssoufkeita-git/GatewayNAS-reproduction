@@ -1,0 +1,61 @@
+search space: 114 cells; exactly 5 evaluations per cell
+noise of the search score between repeats of the same cell: mean std = 0.0134, max 0.0911
+time budget of the search script: 1296000 s (not binding if the simulated search is shorter)
+
+simulated worlds: 2000 (each world is shared by all variants, paired comparison)
+
+=== patience 0 (official search) ===
+mean evaluations: 42.4 (min 12, max 45); mean simulated search time: 20.1 min
+selected cell : probability | mean search score | final test acc (n trainings) | val last10
+  (k=15, c=4)    0.200 | 0.904 | not trained | n/a
+  (k=12, c=5)    0.180 | 0.898 | not trained | n/a
+  (k=12, c=4)    0.087 | 0.900 | 0.9130 (3) | 0.8857
+  (k= 8, c=5)    0.078 | 0.894 | 0.9173 (3) | 0.8908
+  (k=13, c=4)    0.066 | 0.901 | not trained | n/a
+  (k=10, c=5)    0.051 | 0.897 | not trained | n/a
+  (k=15, c=3)    0.037 | 0.895 | not trained | n/a
+  (k= 9, c=3)    0.036 | 0.888 | 0.9053 (3) | 0.8829
+expected final accuracy (test) of the selected cell: 0.9130 (worlds with a known truth: 0.25)
+expected final accuracy (val last10) of the selected cell: 0.8866 (worlds with a known truth: 0.25)
+
+=== patience 1 ===
+mean evaluations: 44.0 (min 35, max 46); mean simulated search time: 20.7 min
+selected cell : probability | mean search score | final test acc (n trainings) | val last10
+  (k=15, c=4)    0.204 | 0.904 | not trained | n/a
+  (k=12, c=5)    0.185 | 0.898 | not trained | n/a
+  (k=12, c=4)    0.090 | 0.900 | 0.9130 (3) | 0.8857
+  (k= 8, c=5)    0.079 | 0.894 | 0.9173 (3) | 0.8908
+  (k=13, c=4)    0.069 | 0.901 | not trained | n/a
+  (k=10, c=5)    0.053 | 0.897 | not trained | n/a
+  (k= 9, c=3)    0.037 | 0.888 | 0.9053 (3) | 0.8829
+  (k=15, c=3)    0.037 | 0.895 | not trained | n/a
+expected final accuracy (test) of the selected cell: 0.9130 (worlds with a known truth: 0.25)
+expected final accuracy (val last10) of the selected cell: 0.8867 (worlds with a known truth: 0.25)
+
+=== patience 2 ===
+mean evaluations: 44.1 (min 35, max 46); mean simulated search time: 20.7 min
+selected cell : probability | mean search score | final test acc (n trainings) | val last10
+  (k=15, c=4)    0.204 | 0.904 | not trained | n/a
+  (k=12, c=5)    0.185 | 0.898 | not trained | n/a
+  (k=12, c=4)    0.090 | 0.900 | 0.9130 (3) | 0.8857
+  (k= 8, c=5)    0.079 | 0.894 | 0.9173 (3) | 0.8908
+  (k=13, c=4)    0.069 | 0.901 | not trained | n/a
+  (k=10, c=5)    0.053 | 0.897 | not trained | n/a
+  (k= 9, c=3)    0.037 | 0.888 | 0.9053 (3) | 0.8829
+  (k=15, c=3)    0.037 | 0.895 | not trained | n/a
+expected final accuracy (test) of the selected cell: 0.9130 (worlds with a known truth: 0.25)
+expected final accuracy (val last10) of the selected cell: 0.8867 (worlds with a known truth: 0.25)
+
+--- paired comparison, patience 1 against official ---
+probability that the selected cell is the same: 0.974
+final accuracy (test), patience 1 minus official, paired: mean +0.0000, std 0.0001, share of worlds with a gain 0.004, share with a loss 0.000 (worlds with both truths known: 0.25)
+final accuracy (val last10), patience 1 minus official, paired: mean +0.0000, std 0.0000, share of worlds with a gain 0.004, share with a loss 0.000 (worlds with both truths known: 0.25)
+
+--- paired comparison, patience 2 against official ---
+probability that the selected cell is the same: 0.974
+final accuracy (test), patience 2 minus official, paired: mean +0.0000, std 0.0001, share of worlds with a gain 0.004, share with a loss 0.000 (worlds with both truths known: 0.25)
+final accuracy (val last10), patience 2 minus official, paired: mean +0.0000, std 0.0000, share of worlds with a gain 0.004, share with a loss 0.000 (worlds with both truths known: 0.25)
+
+cells selected with probability >= 0.02 and without final training: 8
+train them with (h0_run.py, same protocol as pass 2, 3 trainings each):
+  python h0_run.py run --candidates 6:4,8:4,10:5,11:4,12:5,13:4,15:3,15:4 --search-reps 0 --train-reps 3 --out /home/youss/workspace/GatewayNAS/repro/docs/improvement-h0-search-criterion/results/h2
