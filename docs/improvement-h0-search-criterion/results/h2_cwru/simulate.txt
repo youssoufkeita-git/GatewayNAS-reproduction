@@ -1,0 +1,54 @@
+search space: 128 cells; exactly 5 evaluations per cell
+noise of the search score between repeats of the same cell: mean std = 0.0665, max 0.1951
+time budget of the search script: 216000 s (not binding if the simulated search is shorter)
+
+simulated worlds: 2000 (each world is shared by all variants, paired comparison)
+
+=== patience 0 (official search) ===
+mean evaluations: 52.6 (min 20, max 55); mean simulated search time: 41.2 min
+selected cell : probability | mean search score | final test float acc (n trainings)
+  (k= 9, c=5)    0.476 | 0.996 | 0.9819 (3)
+  (k= 8, c=5)    0.343 | 0.996 | 0.9931 (3)
+  (k= 2, c=4)    0.064 | 0.866 | 0.9681 (3)
+  (k= 8, c=6)    0.032 | 0.992 | 0.9653 (3)
+  (k= 3, c=5)    0.024 | 0.850 | 0.9764 (3)
+  (k= 9, c=4)    0.019 | 0.961 | 0.9917 (3)
+  (k= 1, c=5)    0.012 | 0.814 | not trained
+  (k= 3, c=3)    0.007 | 0.758 | 0.9833 (3)
+expected final accuracy (test float) of the selected cell: 0.9844 (worlds with a known truth: 0.97)
+expected final accuracy (test int8 trunc) of the selected cell: 0.8669 (worlds with a known truth: 0.97)
+expected final accuracy (val last10) of the selected cell: 0.9143 (worlds with a known truth: 0.97)
+
+=== patience 1 ===
+mean evaluations: 55.9 (min 55, max 56); mean simulated search time: 43.0 min
+selected cell : probability | mean search score | final test float acc (n trainings)
+  (k= 9, c=5)    0.543 | 0.996 | 0.9819 (3)
+  (k= 8, c=5)    0.402 | 0.996 | 0.9931 (3)
+  (k= 8, c=6)    0.035 | 0.992 | 0.9653 (3)
+  (k= 9, c=4)    0.021 | 0.961 | 0.9917 (3)
+expected final accuracy (test float) of the selected cell: 0.9860 (worlds with a known truth: 1.00)
+expected final accuracy (test int8 trunc) of the selected cell: 0.8736 (worlds with a known truth: 1.00)
+expected final accuracy (val last10) of the selected cell: 0.9179 (worlds with a known truth: 1.00)
+
+=== patience 2 ===
+mean evaluations: 56.0 (min 56, max 56); mean simulated search time: 43.1 min
+selected cell : probability | mean search score | final test float acc (n trainings)
+  (k= 9, c=5)    0.543 | 0.996 | 0.9819 (3)
+  (k= 8, c=5)    0.402 | 0.996 | 0.9931 (3)
+  (k= 8, c=6)    0.035 | 0.992 | 0.9653 (3)
+  (k= 9, c=4)    0.021 | 0.961 | 0.9917 (3)
+expected final accuracy (test float) of the selected cell: 0.9860 (worlds with a known truth: 1.00)
+expected final accuracy (test int8 trunc) of the selected cell: 0.8736 (worlds with a known truth: 1.00)
+expected final accuracy (val last10) of the selected cell: 0.9179 (worlds with a known truth: 1.00)
+
+--- paired comparison, patience 1 against official ---
+probability that the selected cell is the same: 0.870
+final accuracy (test float), patience 1 minus official, paired: mean +0.0016, std 0.0055, share of worlds with a gain 0.093, share with a loss 0.006 (worlds with both truths known: 0.97)
+final accuracy (test int8 trunc), patience 1 minus official, paired: mean +0.0066, std 0.0252, share of worlds with a gain 0.090, share with a loss 0.009 (worlds with both truths known: 0.97)
+final accuracy (val last10), patience 1 minus official, paired: mean +0.0036, std 0.0269, share of worlds with a gain 0.082, share with a loss 0.017 (worlds with both truths known: 0.97)
+
+--- paired comparison, patience 2 against official ---
+probability that the selected cell is the same: 0.870
+final accuracy (test float), patience 2 minus official, paired: mean +0.0016, std 0.0055, share of worlds with a gain 0.093, share with a loss 0.006 (worlds with both truths known: 0.97)
+final accuracy (test int8 trunc), patience 2 minus official, paired: mean +0.0066, std 0.0252, share of worlds with a gain 0.090, share with a loss 0.009 (worlds with both truths known: 0.97)
+final accuracy (val last10), patience 2 minus official, paired: mean +0.0036, std 0.0269, share of worlds with a gain 0.082, share with a loss 0.017 (worlds with both truths known: 0.97)

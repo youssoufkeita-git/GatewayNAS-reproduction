@@ -1,0 +1,238 @@
+2026-11-28 07:22:00.381644: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-28 07:22:00.382021: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-28 07:22:00.504836: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+k=8 c=5 epoch 50/500 val_acc=0.1053 best=0.1789
+k=8 c=5 epoch 100/500 val_acc=0.9474 best=0.9789
+k=8 c=5 epoch 150/500 val_acc=0.9789 best=1.0000
+k=8 c=5 epoch 200/500 val_acc=0.8737 best=1.0000
+k=8 c=5 epoch 250/500 val_acc=0.6211 best=1.0000
+k=8 c=5 epoch 300/500 val_acc=0.9895 best=1.0000
+k=8 c=5 epoch 350/500 val_acc=0.8842 best=1.0000
+k=8 c=5 epoch 400/500 val_acc=1.0000 best=1.0000
+k=8 c=5 epoch 450/500 val_acc=1.0000 best=1.0000
+k=8 c=5 epoch 500/500 val_acc=1.0000 best=1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 15, Total Ops 32, % non-converted = 46.88 %
+ * 15 ARITH ops
+
+- arith.constant:   15 occurrences  (f32: 14, i32: 1)
+
+
+
+  (f32: 6)
+  (f32: 1)
+  (f32: 5)
+  (f32: 1)
+  (f32: 1)
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+TRAIN k=8 c=5 rep=0 best_val=1.0000 float=0.9917 int8_trunc=0.9167 int8_round=0.9958
+2026-11-28 07:24:30.889631: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-28 07:24:30.889723: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-28 07:24:30.891033: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+k=9 c=4 epoch 50/500 val_acc=0.0947 best=0.2000
+k=9 c=4 epoch 100/500 val_acc=0.8632 best=0.9789
+k=9 c=4 epoch 150/500 val_acc=0.8842 best=0.9789
+k=9 c=4 epoch 200/500 val_acc=0.8211 best=1.0000
+k=9 c=4 epoch 250/500 val_acc=0.8316 best=1.0000
+k=9 c=4 epoch 300/500 val_acc=1.0000 best=1.0000
+k=9 c=4 epoch 350/500 val_acc=0.9474 best=1.0000
+k=9 c=4 epoch 400/500 val_acc=0.7579 best=1.0000
+k=9 c=4 epoch 450/500 val_acc=0.7579 best=1.0000
+k=9 c=4 epoch 500/500 val_acc=0.8211 best=1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 13, Total Ops 28, % non-converted = 46.43 %
+ * 13 ARITH ops
+
+- arith.constant:   13 occurrences  (f32: 12, i32: 1)
+
+
+
+  (f32: 5)
+  (f32: 1)
+  (f32: 4)
+  (f32: 1)
+  (f32: 1)
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+TRAIN k=9 c=4 rep=0 best_val=1.0000 float=1.0000 int8_trunc=0.9292 int8_round=0.9958
+2026-11-28 07:27:06.182638: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-28 07:27:06.182743: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-28 07:27:06.183958: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+k=8 c=5 epoch 50/500 val_acc=0.1053 best=0.2000
+k=8 c=5 epoch 100/500 val_acc=0.9684 best=0.9684
+k=8 c=5 epoch 150/500 val_acc=1.0000 best=1.0000
+k=8 c=5 epoch 200/500 val_acc=0.9895 best=1.0000
+k=8 c=5 epoch 250/500 val_acc=1.0000 best=1.0000
+k=8 c=5 epoch 300/500 val_acc=1.0000 best=1.0000
+k=8 c=5 epoch 350/500 val_acc=1.0000 best=1.0000
+k=8 c=5 epoch 400/500 val_acc=1.0000 best=1.0000
+k=8 c=5 epoch 450/500 val_acc=1.0000 best=1.0000
+k=8 c=5 epoch 500/500 val_acc=1.0000 best=1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 15, Total Ops 32, % non-converted = 46.88 %
+ * 15 ARITH ops
+
+- arith.constant:   15 occurrences  (f32: 14, i32: 1)
+
+
+
+  (f32: 6)
+  (f32: 1)
+  (f32: 5)
+  (f32: 1)
+  (f32: 1)
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+TRAIN k=8 c=5 rep=1 best_val=1.0000 float=0.9917 int8_trunc=0.9875 int8_round=0.9125
+2026-11-28 07:29:32.100833: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-28 07:29:32.100931: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-28 07:29:32.103344: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+k=9 c=4 epoch 50/500 val_acc=0.1158 best=0.1158
+k=9 c=4 epoch 100/500 val_acc=0.4211 best=0.5789
+k=9 c=4 epoch 150/500 val_acc=0.9158 best=0.9158
+k=9 c=4 epoch 200/500 val_acc=0.5684 best=1.0000
+k=9 c=4 epoch 250/500 val_acc=0.8105 best=1.0000
+k=9 c=4 epoch 300/500 val_acc=0.7368 best=1.0000
+k=9 c=4 epoch 350/500 val_acc=0.8737 best=1.0000
+k=9 c=4 epoch 400/500 val_acc=0.8737 best=1.0000
+k=9 c=4 epoch 450/500 val_acc=1.0000 best=1.0000
+k=9 c=4 epoch 500/500 val_acc=0.7579 best=1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 13, Total Ops 28, % non-converted = 46.43 %
+ * 13 ARITH ops
+
+- arith.constant:   13 occurrences  (f32: 12, i32: 1)
+
+
+
+  (f32: 5)
+  (f32: 1)
+  (f32: 4)
+  (f32: 1)
+  (f32: 1)
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+TRAIN k=9 c=4 rep=1 best_val=1.0000 float=0.9917 int8_trunc=0.8792 int8_round=0.9792
+2026-11-28 07:32:08.505929: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-28 07:32:08.506053: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-28 07:32:08.507363: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+k=8 c=5 epoch 50/500 val_acc=0.1053 best=0.2000
+k=8 c=5 epoch 100/500 val_acc=0.3263 best=0.8105
+k=8 c=5 epoch 150/500 val_acc=0.5895 best=0.9579
+k=8 c=5 epoch 200/500 val_acc=0.9368 best=1.0000
+k=8 c=5 epoch 250/500 val_acc=0.9053 best=1.0000
+k=8 c=5 epoch 300/500 val_acc=1.0000 best=1.0000
+k=8 c=5 epoch 350/500 val_acc=0.8421 best=1.0000
+k=8 c=5 epoch 400/500 val_acc=0.8632 best=1.0000
+k=8 c=5 epoch 450/500 val_acc=0.7474 best=1.0000
+k=8 c=5 epoch 500/500 val_acc=0.9895 best=1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 15, Total Ops 32, % non-converted = 46.88 %
+ * 15 ARITH ops
+
+- arith.constant:   15 occurrences  (f32: 14, i32: 1)
+
+
+
+  (f32: 6)
+  (f32: 1)
+  (f32: 5)
+  (f32: 1)
+  (f32: 1)
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+TRAIN k=8 c=5 rep=2 best_val=1.0000 float=0.9958 int8_trunc=0.8208 int8_round=0.9542
+2026-11-28 07:34:29.149827: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-28 07:34:29.149926: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-28 07:34:29.152533: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+k=9 c=4 epoch 50/500 val_acc=0.1053 best=0.1053
+k=9 c=4 epoch 100/500 val_acc=0.7158 best=0.7158
+k=9 c=4 epoch 150/500 val_acc=0.6105 best=0.9895
+k=9 c=4 epoch 200/500 val_acc=0.7263 best=0.9895
+k=9 c=4 epoch 250/500 val_acc=0.8526 best=0.9895
+k=9 c=4 epoch 300/500 val_acc=0.9895 best=0.9895
+k=9 c=4 epoch 350/500 val_acc=0.8947 best=1.0000
+k=9 c=4 epoch 400/500 val_acc=0.9684 best=1.0000
+k=9 c=4 epoch 450/500 val_acc=0.6947 best=1.0000
+k=9 c=4 epoch 500/500 val_acc=0.8211 best=1.0000
+/home/youss/miniconda3/envs/gatewaynas/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 13, Total Ops 28, % non-converted = 46.43 %
+ * 13 ARITH ops
+
+- arith.constant:   13 occurrences  (f32: 12, i32: 1)
+
+
+
+  (f32: 5)
+  (f32: 1)
+  (f32: 4)
+  (f32: 1)
+  (f32: 1)
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+TRAIN k=9 c=4 rep=2 best_val=1.0000 float=0.9833 int8_trunc=0.8125 int8_round=0.9542
+
+22 candidates, sorted by float test accuracy (best first); means over repeats
+  k   c   params | off3 | off50 | best val | float | int8 trunc | int8 round | sd float | n search/train
+  5   4     3309 | 0.107 | 0.841 |   0.9965 | 0.9958 |     0.8028 |     0.9431 |   0.0042 | 5/3
+  7   5     9483 | 0.111 | 0.989 |   1.0000 | 0.9958 |     0.8472 |     0.9417 |   0.0000 | 5/3
+  8   5    11679 | 0.101 | 0.996 |   1.0000 | 0.9931 |     0.9083 |     0.9542 |   0.0024 | 5/3
+ 10   4    11897 | 0.108 | 0.924 |   1.0000 | 0.9931 |     0.8458 |     0.8958 |   0.0087 | 3/3
+  9   4     9738 | 0.103 | 0.961 |   1.0000 | 0.9917 |     0.8736 |     0.9764 |   0.0083 | 5/3
+ 12   5    25327 | 0.103 | 0.998 |   1.0000 | 0.9917 |     0.7958 |     0.9153 |   0.0042 | 3/3
+  6   3     2659 | 0.106 | 0.700 |   1.0000 | 0.9917 |     0.8847 |     0.9417 |   0.0042 | 5/3
+  6   4     4613 | 0.117 | 0.867 |   1.0000 | 0.9903 |     0.8125 |     0.8917 |   0.0134 | 5/3
+  4   4     2161 | 0.108 | 0.710 |   1.0000 | 0.9861 |     0.8306 |     0.9375 |   0.0127 | 5/3
+  3   3      829 | 0.105 | 0.758 |   0.9930 | 0.9833 |     0.9278 |     0.9556 |   0.0125 | 5/3
+  9   5    14892 | 0.109 | 0.996 |   1.0000 | 0.9819 |     0.8542 |     0.9681 |   0.0127 | 5/3
+  4   3     1291 | 0.102 | 0.730 |   0.9895 | 0.9806 |     0.8833 |     0.9333 |   0.0048 | 5/3
+ 14   4    22559 | 0.118 | 0.995 |   1.0000 | 0.9792 |     0.9306 |     0.9833 |   0.0110 | 3/3
+  6   6     9548 | 0.104 | 0.977 |   0.9965 | 0.9764 |     0.8611 |     0.9514 |   0.0229 | 5/3
+  3   5     2138 | 0.102 | 0.850 |   0.9965 | 0.9764 |     0.7819 |     0.9611 |   0.0134 | 5/3
+  8   4     7690 | 0.112 | 0.946 |   1.0000 | 0.9750 |     0.7681 |     0.8722 |   0.0220 | 5/3
+  2   4      707 | 0.105 | 0.866 |   0.9965 | 0.9681 |     0.8097 |     0.9458 |   0.0307 | 5/3
+  4   6     4495 | 0.103 | 0.890 |   0.9965 | 0.9653 |     0.7458 |     0.9611 |   0.0210 | 5/3
+  8   6    16223 | 0.104 | 0.992 |   1.0000 | 0.9653 |     0.7764 |     0.9069 |   0.0301 | 5/3
+  2   6     1432 | 0.114 | 0.856 |   1.0000 | 0.9417 |     0.7278 |     0.8750 |   0.0072 | 5/3
+  2   2      232 | 0.101 | 0.556 |   0.6351 | 0.6736 |     0.5319 |     0.6903 |   0.1275 | 5/3
+  1   1       54 | 0.102 | 0.400 |   0.7123 | 0.6639 |     0.4875 |     0.5931 |   0.0048 | 5/3
+
+Spearman rank correlation (criterion vs final accuracy)
+                                                      best val acc (95 samples)    mean val acc last 10 ep       test acc float (240)        test acc int8 trunc        test acc int8 round
+official score (max val acc, 3 ep)                                        0.584                      0.233                      0.192                      0.167                      0.010
+val acc epoch 3                                                           0.083                      0.202                      0.402                      0.369                      0.225
+TSE E=1 (minus train loss ep 3)                                           0.734                      0.659                      0.492                      0.347                      0.318
+TSE E=3 (minus sum last 3 train losses, ep 3)                             0.723                      0.663                      0.493                      0.360                      0.332
+official score (max val acc, 50 ep)                                       0.613                      0.710                      0.289                      0.267                      0.391
+val acc epoch 50                                                          0.623                      0.758                      0.292                      0.244                      0.389
+TSE E=1 (minus train loss ep 50)                                          0.673                      0.713                      0.404                      0.325                      0.328
+TSE E=3 (minus sum last 3 train losses, ep 50)                            0.673                      0.713                      0.404                      0.325                      0.328
+number of parameters (reference)                                          0.724                      0.682                      0.428                      0.327                      0.319
+Noise of the official score (3 ep) between repeats of the same (k,c): mean std = 0.0176
+Noise of the official score (50 ep) between repeats of the same (k,c): mean std = 0.0657
+Noise of the float test accuracy between final trainings: mean std = 0.0172

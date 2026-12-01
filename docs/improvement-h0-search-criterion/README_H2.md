@@ -86,3 +86,29 @@ The 8 untrained cells were not trained: the paired difference is zero by constru
 - H3: consistent QAT and a controlled test of truncating versus rounding in the int8 conversion, one change per experiment.
 - Optional: run the same simulation on the CWRU space.
 - A second dataset for H0 with a larger test set.
+
+## H2 on CWRU
+
+Same protocol as on Melanoma, applied to the CWRU search space (STM32L412KB constraints: 20480 B RAM, 131072 B flash, 750000 MACC). The script was committed before any measurement.
+
+- Search space: 128 (k, c) cells, exactly 5 search-score evaluations per cell.
+- Simulation: 2000 paired worlds (one measured score per cell, shared by all variants).
+- Patience P: number of failed doubling rounds tolerated before refinement. P = 0 is the official search, P = 1 the main hypothesis, P = 2 a sensitivity check. P was never chosen from test accuracy.
+- Final-accuracy truths: 3 trainings per cell (float 500 epochs, then the official integer quantization). (8, 5) and (9, 4) were trained for this study; the other trained cells come from the H0 CWRU study. Cell (1, 5) has no truth.
+
+Results (results/h2_cwru/simulate.txt):
+
+| | P = 0 (official) | P = 1 | P = 2 |
+|---|---|---|---|
+| Mean evaluations | 52.6 | 55.9 | 56.0 |
+| Mean simulated search time | 41.2 min | 43.0 min | 43.1 min |
+| Most selected cell | (9, 5) 47.6 % | (9, 5) 54.3 % | (9, 5) 54.3 % |
+| Second | (8, 5) 34.3 % | (8, 5) 40.2 % | (8, 5) 40.2 % |
+| Expected test accuracy, float | 0.9844 | 0.9860 | 0.9860 |
+| Expected test accuracy, int8 truncated | 0.8669 | 0.8736 | 0.8736 |
+
+Paired comparison, P = 1 minus official (97 % of worlds with both truths known): the same cell is selected in 87.0 % of worlds. Test float accuracy +0.0016 (std 0.0055, gain in 9.3 % of worlds, loss in 0.6 %). Test int8 truncated accuracy +0.0066 (std 0.0252, gain in 9.0 %, loss in 0.9 %).
+
+Reading: H2 is not supported as an improvement on CWRU. The mean gain in float accuracy (0.16 point) is far below the noise between final trainings (std 0.0172). The direction is slightly positive but the size is negligible. Together with Melanoma, the greedy search is not the bottleneck. Note that for the cell chosen by the official search, the expected int8 accuracy with truncation (0.867) is about 12 points below float (0.984), which is the subject of the next study.
+
+Limits: one search space; 5 measurements per cell; truths trained for 8 cells only; test set of 240 images; final validation of 95 samples; float accuracy close to its ceiling. The Spearman table in results/h2_cwru/h0_spearman.csv is not used for this conclusion.

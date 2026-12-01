@@ -1,0 +1,9 @@
+criterion,best val acc (95 samples),mean val acc last 10 ep,test acc float (240),test acc int8 trunc,test acc int8 round
+official score (max val acc, 3 ep),0.5843,0.2328,0.1922,0.1667,0.0096
+val acc epoch 3,0.0827,0.2020,0.4021,0.3694,0.2250
+TSE E=1 (minus train loss ep 3),0.7344,0.6589,0.4915,0.3473,0.3180
+TSE E=3 (minus sum last 3 train losses, ep 3),0.7229,0.6635,0.4932,0.3597,0.3315
+official score (max val acc, 50 ep),0.6132,0.7098,0.2890,0.2671,0.3914
+val acc epoch 50,0.6234,0.7583,0.2919,0.2445,0.3892
+TSE E=1 (minus train loss ep 50),0.6731,0.7132,0.4038,0.3247,0.3276
+TSE E=3 (minus sum last 3 train losses, ep 50),0.6731,0.7132,0.4038,0.3247,0.3276
