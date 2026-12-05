@@ -1,0 +1,25 @@
+3 model(s), cell k=9 c=5, epochs=500, TensorFlow 2.15.0
+
+float accuracy, random split (step 1):        0.9694 +- 0.0071 | 0.9667 0.9625 0.9792
+float accuracy, chronological split (step 4): 0.9847 +- 0.0086 | 0.9958 0.9750 0.9833
+train accuracy (chronological train windows): 0.9989 +- 0.0015 | 1.0000 0.9968 1.0000
+best validation accuracy, best epoch:         1.0000 (epoch 117) | 1.0000 (epoch 105) | 1.0000 (epoch 196)
+
+naive Bayes (step 3), mean + std: random 0.9625, chronological 0.8917
+
+mean float accuracy on the chronological split: 0.9847 -> P2 holds (>= 0.95)
+
+per-class accuracy (mean over models; classes of P3 marked *):
+  class 0  | 1.000 | 1.000 1.000 1.000
+  class 1  | 1.000 | 1.000 1.000 1.000
+  class 2* | 1.000 | 1.000 1.000 1.000
+  class 3  | 1.000 | 1.000 1.000 1.000
+  class 4  | 0.931 | 1.000 0.833 0.958
+  class 5  | 1.000 | 1.000 1.000 1.000
+  class 6* | 0.931 | 0.958 0.958 0.875
+  class 7  | 1.000 | 1.000 1.000 1.000
+  class 8* | 1.000 | 1.000 1.000 1.000
+  class 9  | 0.986 | 1.000 0.958 1.000
+
+errors over the 3 models: 11; share in classes [6, 2, 8] (P3): 0.455
+most frequent confusions (true -> predicted: count over models): 4->6: 5, 6->9: 1, 6->4: 1, 9->6: 1, 6->5: 1, 6->2: 1, 6->0: 1

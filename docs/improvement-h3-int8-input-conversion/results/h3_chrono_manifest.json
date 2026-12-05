@@ -1,0 +1,23 @@
+{
+ "windows_per_class": 119,
+ "n_train": 950,
+ "n_test": 240,
+ "train_min": -3.3717472553253174,
+ "train_max": 3.7465662956237793,
+ "test_min": 0.030064469203352928,
+ "test_max": 0.9649723172187805,
+ "train_fraction": 0.8,
+ "train_per_class": 95,
+ "class_names": [
+  "Normal",
+  "IR_0.007",
+  "IR_0.014",
+  "IR_0.021",
+  "Ball_0.007",
+  "Ball_0.014",
+  "Ball_0.021",
+  "OR_0.007_at3",
+  "OR_0.007_at6",
+  "OR_0.007_at12"
+ ]
+}
