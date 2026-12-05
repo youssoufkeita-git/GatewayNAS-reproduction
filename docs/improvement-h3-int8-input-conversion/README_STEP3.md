@@ -1,4 +1,4 @@
-# H3, step 3: do the window statistics of the CWRU data identify the recording through time?
+# H3, step 3: do the window statistics of the CWRU data keep their class information through time?
 
 Data analysis only: no model is trained, nothing in the method or the official code is changed. Follows step 2 (`README_STEP2.md`), which found that two numbers per window (mean and standard deviation) give a Gaussian naive Bayes accuracy of 0.9625 on the CWRU test set, close to the network (0.9694).
 
@@ -8,7 +8,7 @@ Data analysis only: no model is trained, nothing in the method or the official c
 
 ## Question
 
-Is the 0.9625 of the naive Bayes due to windows that are close in time (slow drift inside a recording), or do the statistics identify the recording through the whole recording?
+Is the 0.9625 of the naive Bayes due to windows that are close in time (slow drift inside a recording), or do the statistics keep their class information through the whole recording?
 
 ## Protocol
 
@@ -18,7 +18,7 @@ Is the 0.9625 of the naive Bayes due to windows that are close in time (slow dri
 - Block cross-validation (interpolation, a more lenient test, reported separately): each class is cut into 5 contiguous blocks; each block is the test set once. Except for the first and the last block, train windows lie on both sides of the test windows.
 - Naive Bayes on the window mean only, the window standard deviation only, and both. Drift of the window mean per class (in input levels, 1 level = 1/255).
 
-Decision rule fixed before the measurement, read separately for each of the two splits and, if they disagree, the chronological one first: accuracy with both statistics at least 0.85 means the statistics identify the recording through time (the random-split score is not mainly due to neighbouring windows); below 0.70 means a large part of it came from windows close in time; in between is a mixed result.
+Decision rule fixed before the measurement, read separately for each of the two splits and, if they disagree, the chronological one first: accuracy with both statistics at least 0.85 means the statistics keep their class information through time (the random-split score is not mainly due to neighbouring windows); below 0.70 means a large part of it came from windows close in time; in between is a mixed result.
 
 ## Results
 
@@ -38,7 +38,7 @@ Drift of the window mean inside each recording, slope in levels per 100 windows 
 
 ## Reading
 
-- By the decision rule, both splits are at or above 0.85 (0.8917 chronological, 0.9484 block cross-validation): the two statistics identify the recording through time, and the random-split score is not mainly due to neighbouring windows.
+- By the decision rule, both splits are at or above 0.85 (0.8917 chronological, 0.9484 block cross-validation): the two statistics keep their class information through time, and the random-split score is not mainly due to neighbouring windows.
 - The score does drop when the test windows are the last ones: 0.9625 to 0.8917 for both statistics, 0.5875 to 0.3458 for the mean alone, while the standard deviation alone does not drop (0.6792 to 0.7042). The part of the identification that depends on time proximity is the mean level, not the standard deviation.
 - The window mean drifts inside most recordings by less than 0.5 level over the whole recording, but the class means differ by only a fraction of a level to 1.4 levels (step 2), so a drift of 0.2 to 0.5 level is enough to move windows between classes. Ball_0.021 is the largest case (+1.00 level per 100 windows, +0.53 level between train and test).
 - The block cross-validation, read alone, would have hidden this: the interior blocks are interpolated (0.96 to 0.975), the two end blocks are not (0.9292 and 0.9043). This is why the two analyses are reported separately.
