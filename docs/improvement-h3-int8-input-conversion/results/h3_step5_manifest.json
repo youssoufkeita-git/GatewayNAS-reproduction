@@ -1,0 +1,179 @@
+{
+ "x_test_sha256": "b8521e257043af81fc3d8651a1c812bd9f50ff2c70990629121a4c91f5bc014b",
+ "y_test_sha256": "f87f3c047ff9131169714649c05e964c08228309d81cbbeae450841f7ce75d75",
+ "n_windows": 240,
+ "tf_version": "2.15.0",
+ "models": [
+  {
+   "file": "tmp_h3_9_5_0.tflite",
+   "k": 9,
+   "c": 5,
+   "rep": 0,
+   "sha256": "6e0d58df7be92309beb02bd475daa025fa8075ef5c5e25ade5c43a34fe733570",
+   "input_scale": 0.0038158793468028307,
+   "input_zero_point": 0,
+   "variants": {
+    "trunc_noclip": {
+     "pc_acc": 0.6958333333333333,
+     "pc_correct": 167,
+     "u8_file": "rep0_trunc_noclip_u8.npy",
+     "u8_sha256": "16fae79fb904b06ac6320497b18057c63c1ea4e96d636a898bd6d397b82d7bb2",
+     "pc_pred_file": "rep0_trunc_noclip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "step1_recorded_acc": 0.6958333333333333,
+     "step1_epochs": 500
+    },
+    "trunc_clip": {
+     "pc_acc": 0.6958333333333333,
+     "pc_correct": 167,
+     "u8_file": "rep0_trunc_clip_u8.npy",
+     "u8_sha256": "16fae79fb904b06ac6320497b18057c63c1ea4e96d636a898bd6d397b82d7bb2",
+     "pc_pred_file": "rep0_trunc_clip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "f32grid_file": "rep0_trunc_clip_f32grid.npy",
+     "step1_recorded_acc": 0.6958333333333333,
+     "step1_epochs": 500
+    },
+    "round_noclip": {
+     "pc_acc": 0.9541666666666667,
+     "pc_correct": 229,
+     "u8_file": "rep0_round_noclip_u8.npy",
+     "u8_sha256": "013c61706f21a4154bf4a288b4ba6bca804adc9a524d774f6c4d8b77492c8ed7",
+     "pc_pred_file": "rep0_round_noclip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "step1_recorded_acc": 0.9541666666666667,
+     "step1_epochs": 500
+    },
+    "round_clip": {
+     "pc_acc": 0.9541666666666667,
+     "pc_correct": 229,
+     "u8_file": "rep0_round_clip_u8.npy",
+     "u8_sha256": "013c61706f21a4154bf4a288b4ba6bca804adc9a524d774f6c4d8b77492c8ed7",
+     "pc_pred_file": "rep0_round_clip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "f32grid_file": "rep0_round_clip_f32grid.npy",
+     "step1_recorded_acc": 0.9541666666666667,
+     "step1_epochs": 500
+    }
+   }
+  },
+  {
+   "file": "tmp_h3_9_5_1.tflite",
+   "k": 9,
+   "c": 5,
+   "rep": 1,
+   "sha256": "2dbc1fe9683ecf4ab58af3676194865141be5b63552d650b9c7ec1b2fdd3138a",
+   "input_scale": 0.0038158793468028307,
+   "input_zero_point": 0,
+   "variants": {
+    "trunc_noclip": {
+     "pc_acc": 0.7958333333333333,
+     "pc_correct": 191,
+     "u8_file": "rep1_trunc_noclip_u8.npy",
+     "u8_sha256": "16fae79fb904b06ac6320497b18057c63c1ea4e96d636a898bd6d397b82d7bb2",
+     "pc_pred_file": "rep1_trunc_noclip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "step1_recorded_acc": 0.7958333333333333,
+     "step1_epochs": 500
+    },
+    "trunc_clip": {
+     "pc_acc": 0.7958333333333333,
+     "pc_correct": 191,
+     "u8_file": "rep1_trunc_clip_u8.npy",
+     "u8_sha256": "16fae79fb904b06ac6320497b18057c63c1ea4e96d636a898bd6d397b82d7bb2",
+     "pc_pred_file": "rep1_trunc_clip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "f32grid_file": "rep1_trunc_clip_f32grid.npy",
+     "step1_recorded_acc": 0.7958333333333333,
+     "step1_epochs": 500
+    },
+    "round_noclip": {
+     "pc_acc": 0.9625,
+     "pc_correct": 231,
+     "u8_file": "rep1_round_noclip_u8.npy",
+     "u8_sha256": "013c61706f21a4154bf4a288b4ba6bca804adc9a524d774f6c4d8b77492c8ed7",
+     "pc_pred_file": "rep1_round_noclip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "step1_recorded_acc": 0.9625,
+     "step1_epochs": 500
+    },
+    "round_clip": {
+     "pc_acc": 0.9625,
+     "pc_correct": 231,
+     "u8_file": "rep1_round_clip_u8.npy",
+     "u8_sha256": "013c61706f21a4154bf4a288b4ba6bca804adc9a524d774f6c4d8b77492c8ed7",
+     "pc_pred_file": "rep1_round_clip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "f32grid_file": "rep1_round_clip_f32grid.npy",
+     "step1_recorded_acc": 0.9625,
+     "step1_epochs": 500
+    }
+   }
+  },
+  {
+   "file": "tmp_h3_9_5_2.tflite",
+   "k": 9,
+   "c": 5,
+   "rep": 2,
+   "sha256": "49494beb28b73c8581145a14dff1861aba6f02aa2c5a5260281c003da2bfc75c",
+   "input_scale": 0.0038158793468028307,
+   "input_zero_point": 0,
+   "variants": {
+    "trunc_noclip": {
+     "pc_acc": 0.9625,
+     "pc_correct": 231,
+     "u8_file": "rep2_trunc_noclip_u8.npy",
+     "u8_sha256": "16fae79fb904b06ac6320497b18057c63c1ea4e96d636a898bd6d397b82d7bb2",
+     "pc_pred_file": "rep2_trunc_noclip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "step1_recorded_acc": 0.9625,
+     "step1_epochs": 500
+    },
+    "trunc_clip": {
+     "pc_acc": 0.9625,
+     "pc_correct": 231,
+     "u8_file": "rep2_trunc_clip_u8.npy",
+     "u8_sha256": "16fae79fb904b06ac6320497b18057c63c1ea4e96d636a898bd6d397b82d7bb2",
+     "pc_pred_file": "rep2_trunc_clip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "f32grid_file": "rep2_trunc_clip_f32grid.npy",
+     "step1_recorded_acc": 0.9625,
+     "step1_epochs": 500
+    },
+    "round_noclip": {
+     "pc_acc": 0.9833333333333333,
+     "pc_correct": 236,
+     "u8_file": "rep2_round_noclip_u8.npy",
+     "u8_sha256": "013c61706f21a4154bf4a288b4ba6bca804adc9a524d774f6c4d8b77492c8ed7",
+     "pc_pred_file": "rep2_round_noclip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "step1_recorded_acc": 0.9833333333333333,
+     "step1_epochs": 500
+    },
+    "round_clip": {
+     "pc_acc": 0.9833333333333333,
+     "pc_correct": 236,
+     "u8_file": "rep2_round_clip_u8.npy",
+     "u8_sha256": "013c61706f21a4154bf4a288b4ba6bca804adc9a524d774f6c4d8b77492c8ed7",
+     "pc_pred_file": "rep2_round_clip_pc_pred.npy",
+     "min": 0,
+     "max": 255,
+     "f32grid_file": "rep2_round_clip_f32grid.npy",
+     "step1_recorded_acc": 0.9833333333333333,
+     "step1_epochs": 500
+    }
+   }
+  }
+ ]
+}

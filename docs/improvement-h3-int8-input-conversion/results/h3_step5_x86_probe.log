@@ -1,0 +1,15 @@
+rep0 x_test_float               x86 c-model 95.42% X-cross 100.00% 
+rep0 rep0_trunc_noclip_u8       x86 c-model 69.58% X-cross 100.00% 
+rep0 rep0_trunc_clip_u8         x86 c-model 69.58% X-cross 100.00% 
+rep0 rep0_round_noclip_u8       x86 c-model 95.42% X-cross 100.00% 
+rep0 rep0_round_clip_u8         x86 c-model 95.42% X-cross 100.00% 
+rep1 x_test_float               x86 c-model 96.25% X-cross 100.00% 
+rep1 rep1_trunc_noclip_u8       x86 c-model 79.58% X-cross 100.00% 
+rep1 rep1_trunc_clip_u8         x86 c-model 79.58% X-cross 100.00% 
+rep1 rep1_round_noclip_u8       x86 c-model 96.25% X-cross 100.00% 
+rep1 rep1_round_clip_u8         x86 c-model 96.25% X-cross 100.00% 
+rep2 x_test_float               x86 c-model 98.33% X-cross 100.00% 
+rep2 rep2_trunc_noclip_u8       x86 c-model 96.25% X-cross 100.00% 
+rep2 rep2_trunc_clip_u8         x86 c-model 96.25% X-cross 100.00% 
+rep2 rep2_round_noclip_u8       x86 c-model 98.33% X-cross 100.00% 
+rep2 rep2_round_clip_u8         x86 c-model 98.33% X-cross 100.00% 
