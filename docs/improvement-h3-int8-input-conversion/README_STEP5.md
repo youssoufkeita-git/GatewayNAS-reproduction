@@ -1,6 +1,6 @@
 # H3, step 5: does the board reproduce the PC result under each input conversion?
 
-Status: design and predictions written BEFORE any board measurement. Results are added below in a separate section after the run.
+Status: design and predictions written BEFORE any board measurement. Results were added in a separate section after the run (24 December 2026). The board run is complete for the three repetitions.
 
 ## Question
 
@@ -65,4 +65,64 @@ Made after the x86 probe and before any board measurement. The rule for P2 says 
 
 ## Results
 
-To be filled after the board run.
+Run on 24 December 2026. Board: NUCLEO-F401RE (STM32F401xD/E, Cortex-M4 at 84 MHz, ST-LINK firmware V2J47M34). Tool: X-CUBE-AI 8.1.0 (stm.ai v8.1.0-19520), Windows `stm32ai.exe`, `validate --mode stm32`, serial link at 115200 baud on COM7. The validation firmware holds one model, so each repetition has its own CubeMX project (`GatewayNAS_H3_rep<r>`, Validation application, network name `network`, compression none, inputs and outputs allocated in the activation buffer), built and flashed with STM32CubeIDE before its five runs.
+
+| rep | model_hash | firmware compiled |
+|---|---|---|
+| 0 | ac678a3af11267722b391096832305a7 | 24 Dec 2026 10:22:11 |
+| 1 | 84a9999eca5a58c2e432211df333e9f3 | 24 Dec 2026 19:08:06 |
+| 2 | 4208bf37385c5e1dfaf46fdf4f512501 | 24 Dec 2026 19:30:38 |
+
+Script `scripts/h3_board_validate.ps1` (commit e810cf3, committed before the first counted measurement). Raw logs: `results/h3_step5_board/` (commits f52dea2 with 7ee01d9 for rep 0, 7731f9f for rep 1, 2692d37 for rep 2). The logs are UTF-16 text files as written by PowerShell, so Git shows them as binary.
+
+### Accuracy on the 240 windows, board against PC
+
+Counts are correct windows out of 240. PC counts come from `scripts/h3_board_prepare.py` (same as the x86 probe above).
+
+| rep | input | PC | board | difference (windows) | X-cross |
+|---|---|---|---|---|---|
+| 0 | trunc_noclip | 167 (69.58%) | 167 (69.58%) | 0 | 100% |
+| 0 | trunc_clip | 167 (69.58%) | 167 (69.58%) | 0 | 100% |
+| 0 | round_noclip | 229 (95.42%) | 229 (95.42%) | 0 | 100% |
+| 0 | round_clip | 229 (95.42%) | 229 (95.42%) | 0 | 100% |
+| 0 | float (tool converts) | - | 229 (95.42%) | - | 100% |
+| 1 | trunc_noclip | 191 (79.58%) | 191 (79.58%) | 0 | 100% |
+| 1 | trunc_clip | 191 (79.58%) | 191 (79.58%) | 0 | 100% |
+| 1 | round_noclip | 231 (96.25%) | 231 (96.25%) | 0 | 100% |
+| 1 | round_clip | 231 (96.25%) | 231 (96.25%) | 0 | 100% |
+| 1 | float (tool converts) | - | 231 (96.25%) | - | 100% |
+| 2 | trunc_noclip | 231 (96.25%) | 231 (96.25%) | 0 | 100% |
+| 2 | trunc_clip | 231 (96.25%) | 231 (96.25%) | 0 | 100% |
+| 2 | round_noclip | 236 (98.33%) | 236 (98.33%) | 0 | 100% |
+| 2 | round_clip | 236 (98.33%) | 236 (98.33%) | 0 | 100% |
+| 2 | float (tool converts) | - | 236 (98.33%) | - | 100% |
+
+Mean over the three models, on the board: truncated 589/720 = 0.8181, rounded 696/720 = 0.9667. These are the step 1 values obtained on the PC (0.8181 and 0.9667).
+
+X-cross is the agreement of the predicted class between the board (c-model) and the original TFLite model run by the tool on the PC. It is 100% in all 15 runs. For rep 0 the output values are identical. For rep 1 (truncated inputs) and rep 2 (all inputs) they differ slightly: the RMSE between the dequantised board outputs and the original model outputs is at most 0.0010, against an output quantisation step of 0.0039, and no predicted class changes.
+
+### Resources and speed (same for the three models, same architecture)
+
+- Flash 57,489 B (56.14 KiB, about 11% of 512 KiB): weights 14,764 B, X-CUBE-AI runtime 42,725 B.
+- RAM 17,028 B (16.63 KiB, about 17% of 96 KiB): activations 11,036 B, runtime 5,992 B.
+- 725,601 MACC per inference; 3.73 cycles per MACC (rep 0 link test).
+- Latency per inference on the board: 32.215 ms (rep 0), 32.213 ms (rep 1), 32.213 ms (rep 2), identical for all five inputs of a repetition within 0.002 ms.
+
+### Judgement against the predictions
+
+- P1 holds in all 12 uint8 cases: the board accuracy equals the PC accuracy (0 windows of difference, threshold 2). For the second part of P1, the class agreement is measured by X-cross (board against the tool's TFLite run), 100% in every run. The board predictions were not exported, so the direct window-by-window comparison with the PC predictions of `h3_board_prepare.py` was not made. Since the accuracy counts are equal and the X-cross is 100%, this is a consequence and not a direct measurement.
+- P2, in the amended reading (truncation versus rounding): in arm A the board accuracy of the float input is within 0 windows of the rounded pair and 62, 40 and 5 windows away from the truncated pair (rep 0, 1, 2). The tool applies rounding. In addition, all output metrics of the float run are identical, value by value, to those of the rounded variants. This holds for the three models, including rep 2 where the two pairs are only 5 windows apart.
+- Clipping is not distinguishable from no clipping, as in step 1.
+
+### Incidents and deviations
+
+- The PC has seven serial ports, six of them Bluetooth. With "Automatic" port selection the tool tried a wrong port (COM3) and waited without an answer. Choosing COM7 (the ST-LINK virtual COM port) solved it. The script was changed for this before any counted measurement (commit e810cf3): it finds the ST-LINK port by its name, and passes `--desc COMx:115200` as CubeMX does.
+- A link test with 10 random inputs on rep 0 (CubeMX "Validate on target") gave X-cross 100% and 32.211 ms. It is not part of the counted results.
+- `Select-Object -Last 30` in the script did not show the metrics (progress bars fill the end of the output). The metrics were read afterwards from the saved logs. The measurement itself was not affected.
+- The check that the right firmware was on the board for each repetition is the X-cross of 100% on every run, since the model passed with `-m` is compared with what the board computes.
+
+### What this shows and what it does not
+
+On this board and with this tool, the on-board result reproduces the PC result for the four uint8 conversions of step 1, on three models. The int8 accuracy loss seen on CWRU in step 1 is therefore not an effect of the PC interpreter: it is carried by the truncating conversion of the input, and the board gives the same loss. When the validation tool receives the float input, it rounds it, and it therefore does not suffer from the truncation of the official test routine.
+
+Limits: one cell (k=9, c=5), one dataset, three repetitions, 240 windows, one board and one tool version, validate mode with the PC sending the inputs. It does not test a deployed application with its own input conversion, and it says nothing about image datasets.
