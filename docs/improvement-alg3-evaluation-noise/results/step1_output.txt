@@ -1,0 +1,67 @@
+records: 40 cells: 20 replays: [0, 1]
+completeness check passed: one record per cell and per replay
+max |stored score - recomputed max val acc| = 0.0005 (0.0005 expected from rounding)
+
+=== STABILITY: noise and rank agreement between the two replays ===
+acc_max (official)   mean std 0.0114  median 0.0082  max 0.0474  | Spearman rep0 vs rep1 0.645
+acc_last             mean std 0.0379  median 0.0209  max 0.1352  | Spearman rep0 vs rep1 0.189
+loss_min             mean std 0.0245  median 0.0204  max 0.0830  | Spearman rep0 vs rep1 0.615
+loss_at_best_acc_epoch mean std 0.0285  median 0.0209  max 0.0966  | Spearman rep0 vs rep1 0.496
+loss_last            mean std 0.0602  median 0.0312  max 0.2123  | Spearman rep0 vs rep1 0.024
+
+=== SELECTION: cell chosen by each score (global argmax over the 20 cells) ===
+(a different cell is a difference of selection, not an improvement)
+acc_max (official)   argmax: rep0=(7, 3)  rep1=(9, 4)  mean=(12, 4)
+acc_last             argmax: rep0=(10, 4)  rep1=(6, 3)  mean=(12, 4)
+loss_min             argmax: rep0=(16, 4)  rep1=(10, 4)  mean=(10, 4)
+loss_at_best_acc_epoch argmax: rep0=(16, 4)  rep1=(10, 4)  mean=(9, 4)
+loss_last            argmax: rep0=(16, 4)  rep1=(12, 4)  mean=(12, 4)
+
+=== Raw gaps and tolerance sensitivity (mean of the two replays) ===
+acc_max (official)       top5 [((12, 4), 0.8981), ((9, 4), 0.8974), ((10, 4), 0.8969), ((7, 3), 0.8931), ((9, 3), 0.8921)]
+                         gap best-to-j (j=2..5): [0.0007, 0.0012, 0.005, 0.0061]
+                         within 0.5 x mean std (0.0114): n=4
+                         within 1.0 x mean std (0.0114): n=10
+                         within 2.0 x mean std (0.0114): n=12
+acc_last                 top5 [((12, 4), 0.8926), ((6, 3), 0.886), ((8, 3), 0.8855), ((10, 4), 0.8849), ((8, 5), 0.8837)]
+                         gap best-to-j (j=2..5): [0.0066, 0.0071, 0.0076, 0.0089]
+                         within 0.5 x mean std (0.0379): n=7
+                         within 1.0 x mean std (0.0379): n=10
+                         within 2.0 x mean std (0.0379): n=14
+loss_min                 top5 [((10, 4), 0.2547), ((9, 4), 0.2553), ((12, 4), 0.2571), ((8, 5), 0.2596), ((16, 4), 0.2604)]
+                         gap best-to-j (j=2..5): [0.0006, 0.0023, 0.0048, 0.0057]
+                         within 0.5 x mean std (0.0245): n=5
+                         within 1.0 x mean std (0.0245): n=10
+                         within 2.0 x mean std (0.0245): n=12
+loss_at_best_acc_epoch   top5 [((9, 4), 0.2553), ((10, 4), 0.2583), ((8, 5), 0.2596), ((12, 4), 0.2635), ((9, 3), 0.2674)]
+                         gap best-to-j (j=2..5): [0.0029, 0.0042, 0.0081, 0.0121]
+                         within 0.5 x mean std (0.0285): n=7
+                         within 1.0 x mean std (0.0285): n=10
+                         within 2.0 x mean std (0.0285): n=13
+loss_last                top5 [((12, 4), 0.2571), ((8, 3), 0.2882), ((10, 4), 0.2952), ((6, 3), 0.2953), ((8, 5), 0.2956)]
+                         gap best-to-j (j=2..5): [0.0311, 0.0381, 0.0382, 0.0385]
+                         within 0.5 x mean std (0.0602): n=1
+                         within 1.0 x mean std (0.0602): n=7
+                         within 2.0 x mean std (0.0602): n=14
+
+=== Ties on the official (rounded) score inside one replay ===
+rep0 rounded to 3 decimals  best 0.8980 shared by 2 cell(s): [(7, 3), (12, 4)]
+rep0 unrounded              best 0.8983 shared by 1 cell(s): [(7, 3)]
+rep1 rounded to 3 decimals  best 0.8990 shared by 1 cell(s): [(9, 4)]
+rep1 unrounded              best 0.8986 shared by 1 cell(s): [(9, 4)]
+
+=== Link with model size (Spearman with parameters, mean of replays) ===
+acc_max (official)   Spearman with params 0.692
+acc_last             Spearman with params 0.502
+loss_min             Spearman with params 0.776
+loss_at_best_acc_epoch Spearman with params 0.767
+loss_last            Spearman with params 0.576
+
+=== Reference: mean test accuracy of the full trainings (h0_train.jsonl) ===
+keys of the first record: ['best_epoch', 'best_val_acc', 'c', 'k', 'params', 'rep', 'seconds', 'test_acc', 'truth_model', 'val_last10']
+test key used: 'test_acc', 20 cells with a test value
+acc_max (official)   Spearman with mean test 0.551
+acc_last             Spearman with mean test 0.533
+loss_min             Spearman with mean test 0.637
+loss_at_best_acc_epoch Spearman with mean test 0.657
+loss_last            Spearman with mean test 0.579
