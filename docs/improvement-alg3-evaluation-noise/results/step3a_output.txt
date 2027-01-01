@@ -1,0 +1,62 @@
+10 cells x 5 seeds from step 2; reference = mean test accuracy of 3 H0 trainings per cell
+
+REFERENCE (test accuracy of the full training)
+   k   c   params | test mean   std | regret if chosen | within 0.005 of best
+   8   5    32627 | 0.9173  0.0025 | 0.0000           | True
+  10   4    33229 | 0.9173  0.0032 | 0.0000           | True
+  14   5    99139 | 0.9167  0.0021 | 0.0007           | True
+   4   4     5491 | 0.9147  0.0084 | 0.0027           | True
+  12   4    46871 | 0.9130  0.0072 | 0.0043           | True
+  16   4    82762 | 0.9113  0.0074 | 0.0060           | False
+   7   3     9221 | 0.9110  0.0062 | 0.0063           | False
+   8   3    11756 | 0.9107  0.0059 | 0.0067           | False
+   9   4    26986 | 0.9097  0.0051 | 0.0077           | False
+  11   5    62798 | 0.9090  0.0095 | 0.0083           | False
+best cell among the 10 studied (reference): (8, 5); std of the mean of 3 trainings is about 0.0033
+
+20000 simulated searches (seed 20270102). R1 draws with a tie at the top of the rounded score: 0.047
+
+R1 official score, 1 evaluation  (cost 1 evaluation(s) per cell)
+  selected cells: (12,4) 0.274, (14,5) 0.180, (11,5) 0.159, (10,4) 0.130, (16,4) 0.089, (8,3) 0.084
+  most frequent cell (12, 4) selected in 0.274 of searches; 9 different cells selected
+  estimated regret (test acc, vs best of the 10): mean 0.0044  std over draws 0.0030; share above 0.005: 0.416; share within 0.005 of the best: 0.584; selects the best of the 10: 0.130
+  mean parameters of the selected cell: 55621
+
+R2 minimum val loss, 1 evaluation  (cost 1 evaluation(s) per cell)
+  selected cells: (12,4) 0.290, (14,5) 0.164, (11,5) 0.153, (16,4) 0.149, (10,4) 0.132, (9,4) 0.105
+  most frequent cell (12, 4) selected in 0.290 of searches; 10 different cells selected
+  estimated regret (test acc, vs best of the 10): mean 0.0044  std over draws 0.0030; share above 0.005: 0.414; share within 0.005 of the best: 0.586; selects the best of the 10: 0.132
+  mean parameters of the selected cell: 59116
+
+R3 official score, mean of 3 evaluations  (cost 3 evaluation(s) per cell)
+  selected cells: (12,4) 0.460, (9,4) 0.155, (16,4) 0.135, (10,4) 0.105, (11,5) 0.100, (14,5) 0.044
+  most frequent cell (12, 4) selected in 0.460 of searches; 7 different cells selected
+  estimated regret (test acc, vs best of the 10): mean 0.0049  std over draws 0.0024; share above 0.005: 0.392; share within 0.005 of the best: 0.608; selects the best of the 10: 0.105
+  mean parameters of the selected cell: 51001
+
+R4 official score, mean of 5 evaluations (single result)  (cost 5 evaluation(s) per cell)
+  selected cells: (12,4) 1.000
+  most frequent cell (12, 4) selected in 1.000 of searches; 1 different cells selected
+  estimated regret (test acc, vs best of the 10): mean 0.0043  std over draws nan; share above 0.005: 0.000; share within 0.005 of the best: 1.000; selects the best of the 10: 0.000
+  mean parameters of the selected cell: 46871
+
+R5 smallest cell within 0.0087 of the best R1 score  (cost 1 evaluation(s) per cell)
+  selected cells: (9,4) 0.349, (8,3) 0.247, (10,4) 0.137, (12,4) 0.100, (7,3) 0.077, (4,4) 0.033
+  most frequent cell (9, 4) selected in 0.349 of searches; 9 different cells selected
+  estimated regret (test acc, vs best of the 10): mean 0.0057  std over draws 0.0027; share above 0.005: 0.713; share within 0.005 of the best: 0.287; selects the best of the 10: 0.137
+  mean parameters of the selected cell: 26757
+
+GATE FOR STEP 3b (against R1: share of the most frequent cell +0.15, or mean regret -0.003)
+  R2 minimum val loss, 1 evaluation            share +0.016  regret reduction -0.0000  cost 1  -> dropped
+  R3 official score, mean of 3 evaluations     share +0.186  regret reduction -0.0005  cost 3  -> GOES TO 3b
+  R5 smallest cell within 0.0087 of the best R share +0.075  regret reduction -0.0013  cost 1  -> dropped
+  R4 is reported only, not gated: one deterministic result from the 5 observed evaluations, no spread, so its share of 1.000 says nothing about stability. It shows where the mean of 5 lands, at cost 5.
+
+PREDICTIONS
+  P1 R1 most frequent cell < 0.50          : True  (0.274)
+  P2 R3 above R1 and below 0.70            : True  (0.460)
+  P3 R2 gain over R1 not above 0.10        : True  (+0.016)
+  P4 R1 mean regret < 0.01                 : True  (0.0044)
+  P5 R5 fewer params and regret <= R1+0.005: True  (params 26757 vs 55621; regret 0.0057 vs 0.0044)
+
+LIMITS: the reference is the best of the 10 studied cells, not of the whole grid; regret is an estimate (reference noise about 0.003); one dataset; 10 cells chosen from step 1, not the GatewayNAS path; 5 observed values per cell (draws are not true repetitions); reference noise about 0.003; random tie-break, official tie rule unverified; R5 threshold measured on the same data.
