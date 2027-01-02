@@ -1,0 +1,46 @@
+10 cells x 5 seeds = 50 evaluations read from /home/youss/workspace/GatewayNAS/repro/docs/improvement-alg3-evaluation-noise/results/cifar10/step2_search.jsonl
+
+OFFICIAL SCORE (max val acc over 3 epochs, 3 decimals), cells ranked by 5-seed mean
+ rank   k   c   params |   mean    std |    min    max | scores by seed [0, 1, 2, 3, 4]
+    1  16   4    83314 | 0.6718 0.0137 | 0.659 0.690 | 0.659 0.659 0.681 0.690 0.670
+    2  15   4    74755 | 0.6586 0.0162 | 0.635 0.672 | 0.672 0.649 0.665 0.672 0.635
+    3  12   4    47287 | 0.6462 0.0219 | 0.617 0.673 | 0.638 0.673 0.662 0.617 0.641
+    4  10   4    33581 | 0.6292 0.0129 | 0.613 0.643 | 0.643 0.632 0.613 0.619 0.639
+    5  14   5    99659 | 0.6258 0.0241 | 0.602 0.663 | 0.618 0.663 0.611 0.635 0.602
+    6  11   5    63214 | 0.6056 0.0303 | 0.574 0.642 | 0.590 0.574 0.588 0.634 0.642
+    7   8   5    32931 | 0.5776 0.0256 | 0.536 0.604 | 0.590 0.575 0.583 0.604 0.536
+    8   6   3     7015 | 0.5142 0.0174 | 0.486 0.530 | 0.486 0.524 0.530 0.521 0.510
+    9   4   4     5635 | 0.5014 0.0422 | 0.429 0.533 | 0.533 0.429 0.523 0.522 0.500
+   10   2   2      472 | 0.3322 0.0163 | 0.311 0.352 | 0.311 0.323 0.331 0.344 0.352
+
+sigma (mean per-cell std)          : 0.0220   (std of the two best cells: 0.0137, 0.0162)
+gap between the two best cells     : 0.0132   half gap = 0.0066
+corr (mean Spearman between seeds) : 0.814   min 0.685
+
+BEST CELL IN EACH SEED
+  seed 0: rounded best 0.672 shared by [(15, 4)]; unrounded best (15, 4) (0.67220)
+  seed 1: rounded best 0.673 shared by [(12, 4)]; unrounded best (12, 4) (0.67293)
+  seed 2: rounded best 0.681 shared by [(16, 4)]; unrounded best (16, 4) (0.68147)
+  seed 3: rounded best 0.690 shared by [(16, 4)]; unrounded best (16, 4) (0.68980)
+  seed 4: rounded best 0.670 shared by [(16, 4)]; unrounded best (16, 4) (0.66973)
+  distinct unrounded winners over 5 seeds: 3
+
+DATA ORDER FINGERPRINT: 1 distinct value(s) over 50 evaluations (identical order in every run)
+
+ARITHMETIC ONLY (assumes independent seeds, not measured): std of a mean of n evaluations
+  n=1: 0.0220   (half gap 0.0066)
+  n=3: 0.0127   (half gap 0.0066)
+  n=5: 0.0099   (half gap 0.0066)
+
+INFORMATION ONLY (not part of the decision): val_loss minimum over 3 epochs, mean Spearman between seeds 0.813
+
+VERDICT (rule fixed in the plan): WORRYING
+
+PREDICTIONS
+  P1 sigma in [0.005, 0.020]       : False  (0.0220)
+  P2 gap < 0.010                   : False  (0.0132)
+  P3 sigma > gap/2                 : True
+  P4 corr >= 0.7                   : True  (0.814)
+  P5 at least 2 distinct winners   : True  (3)
+
+LIMITS: one dataset (CIFAR-10); 10 cells chosen from a one-seed pilot (the winner's curse is avoided by using a different seed, 100);  5 seeds per cell (a std from 5 values is itself uncertain by about 35%, the mean over 10 cells is steadier); the gap is estimated from 5-seed means and is itself uncertain; seeded runs, whereas the real search is unseeded; the original search visits cells along a path, not all cells.
